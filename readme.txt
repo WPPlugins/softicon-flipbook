@@ -1,10 +1,10 @@
-=== SoftIcon Flipbook ===
+=== SoftIcon Flipbook – PDF Flipbook & Magazine Viewer ===
 Contributors: alamincmt
-Tags: flipbook, pdf flipbook, pdf viewer, magazine, catalog
+Tags: flipbook, pdf flipbook, flip book, pdf viewer, pdf embed
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.1
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -43,6 +43,10 @@ Turn any PDF or set of images into a page-turning flipbook with a block editor b
 
 The unminified source of this plugin is in the src folder, with package.json and webpack.config.js. Build it with `npm install` and `npm run build`; the build copies the pdf.js files from node_modules/pdfjs-dist.
 
+= Development =
+
+The plugin is developed on GitHub: [github.com/alamingitpailot/softicon-flipbook](https://github.com/alamingitpailot/softicon-flipbook). Bug reports and pull requests are welcome there; for help, use the support forum here on WordPress.org.
+
 == Installation ==
 
 1. Install and activate the plugin.
@@ -67,6 +71,18 @@ The front end loads a 13 KB script. The PDF engine is loaded only when a flipboo
 
 Yes. The block tells its script where the plugin's files are, so combining or moving scripts does not break the flipbook.
 
+= Does it work with the Classic Editor or page builders? =
+
+The flipbook is a block, so you add it in the block editor (Gutenberg). It works with any theme, including classic themes, on the pages and posts you build with blocks.
+
+= Can visitors download the PDF? =
+
+Yes, from the download button in the toolbar. You can hide the button in the block settings.
+
+= Is the PDF text readable on phones? =
+
+On small screens the book shows one page at a time at the full width of the screen, and fullscreen redraws the pages at a higher resolution.
+
 == Screenshots ==
 
 1. A realistic page turn – drag a corner or use the toolbar.
@@ -77,6 +93,10 @@ Yes. The block tells its script where the plugin's files are, so combining or mo
 6. Set the maximum height and the colors of the background and toolbar.
 
 == Changelog ==
+
+= 1.0.2 =
+* Longer plugin name and better readme tags, so the plugin is easier to find.
+* Link to the GitHub repository and new FAQ entries.
 
 = 1.0.1 =
 * PDF.js CMaps and standard fonts now ship as JSON data files.

@@ -1,9 +1,9 @@
 <?php
 /*
 *
-* Plugin Name: SoftIcon Flipbook
+* Plugin Name: SoftIcon Flipbook – PDF Flipbook & Magazine Viewer
 * Description: Turn any PDF or set of images into a page-turning flipbook with a block editor block. Single page on phones, two-page spreads on desktop.
-* Version: 1.0.1
+* Version: 1.0.2
 * Requires at least: 6.5
 * Requires PHP: 7.1
 * Author: Al Amin
@@ -38,7 +38,7 @@ class ALFB_Flipbook{
     }
 
     public function defined_constants() {
-        define('ALFB_PLUGIN_VERSION', '1.0.1');
+        define('ALFB_PLUGIN_VERSION', '1.0.2');
         define('ALFB_PLUGIN_PATH', plugin_dir_path(__FILE__));
         define('ALFB_PLUGIN_URL', plugin_dir_url(__FILE__));
     }
