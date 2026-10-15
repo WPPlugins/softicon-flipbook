@@ -1,0 +1,206 @@
+.alfb_wrapper {
+	position: relative;
+	box-sizing: border-box;
+	padding: 16px 16px 0;
+	border-radius: 8px;
+	background: var(--alfb-bg, #f0f0f1);
+
+	&:focus-visible {
+		outline: 2px solid currentColor;
+		outline-offset: 2px;
+	}
+
+	.alfb_stage {
+		position: relative;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 240px;
+	}
+
+	&.alfb_ready .alfb_stage {
+		display: block;
+		min-height: 0;
+	}
+
+	.alfb_book {
+		margin: 0 auto;
+	}
+
+	.alfb_page {
+		overflow: hidden;
+		background: #fff;
+
+		img {
+			display: block;
+			width: 100%;
+			height: 100%;
+			object-fit: contain;
+		}
+	}
+
+	&:not(.alfb_js) .alfb_loading {
+		display: none;
+	}
+
+	.alfb_spinner {
+		display: block;
+		width: 32px;
+		height: 32px;
+		border: 3px solid rgba(0, 0, 0, 0.15);
+		border-top-color: rgba(0, 0, 0, 0.6);
+		border-radius: 50%;
+		animation: alfb_spin 0.8s linear infinite;
+	}
+
+	.alfb_message {
+		max-width: 420px;
+		margin: 0;
+		padding: 24px;
+		text-align: center;
+	}
+
+	.alfb_toolbar {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 8px;
+		margin: 0 -16px;
+		padding: 8px 16px;
+		border-radius: 0 0 8px 8px;
+		color: var(--alfb-bar-color, #1e1e1e);
+		background: var(--alfb-bar-bg, transparent);
+	}
+
+	.alfb_nav,
+	.alfb_tools {
+		display: flex;
+		align-items: center;
+		gap: 4px;
+	}
+
+	.alfb_counter {
+		min-width: 72px;
+		font-size: 14px;
+		font-variant-numeric: tabular-nums;
+		text-align: center;
+	}
+
+	.alfb_btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 36px;
+		height: 36px;
+		margin: 0;
+		padding: 0;
+		border: 0;
+		border-radius: 6px;
+		color: inherit;
+		background: transparent;
+		box-shadow: none;
+		cursor: pointer;
+		text-decoration: none;
+
+		&:hover,
+		&:focus-visible {
+			background: rgba(127, 127, 127, 0.18);
+		}
+
+		&:disabled {
+			opacity: 0.35;
+			cursor: default;
+			background: transparent;
+		}
+
+		svg {
+			display: block;
+		}
+	}
+
+	.alfb_fallback {
+		display: block;
+		padding: 8px 0 16px;
+		text-align: center;
+	}
+
+	&.alfb_js .alfb_fallback {
+		display: none;
+	}
+
+	&.alfb_error .alfb_fallback {
+		display: block;
+	}
+
+	// real fullscreen, or the iPhone fallback that covers the viewport
+	&:fullscreen,
+	&.alfb_overlay {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		width: 100%;
+		max-width: none;
+		height: 100%;
+		margin: 0;
+		border-radius: 0;
+		overflow: auto;
+	}
+
+	&.alfb_overlay {
+		position: fixed;
+		inset: 0;
+		z-index: 999999;
+	}
+}
+
+@keyframes alfb_spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+// page-flip injects these into the main document only, the editor canvas is an iframe
+.stf__parent {
+	position: relative;
+	display: block;
+	box-sizing: border-box;
+	transform: translateZ(0);
+	touch-action: pan-y;
+}
+
+.stf__wrapper {
+	position: relative;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.stf__parent canvas {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	left: 0;
+	top: 0;
+}
+
+.stf__block {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	box-sizing: border-box;
+	perspective: 2000px;
+}
+
+.stf__item {
+	display: none;
+	position: absolute;
+	transform-style: preserve-3d;
+}
+
+.stf__outerShadow,
+.stf__innerShadow,
+.stf__hardShadow,
+.stf__hardInnerShadow {
+	position: absolute;
+	left: 0;
+	top: 0;
+}

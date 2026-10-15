@@ -1,0 +1,102 @@
+<?php
+namespace ALFB_Flipbook;
+if ( !defined('ABSPATH') ) { exit;}
+
+class block {
+
+    public function __construct()
+    {
+        add_action('init', array( $this, 'register' ));
+    }
+
+    public function register() {
+        register_block_type( ALFB_PLUGIN_PATH . 'build' );
+
+        // the real build url for the lazy chunks and pdf.js files, JS combine plugins move view.js elsewhere
+        $build_url = 'window.alfbBuildUrl = ' . wp_json_encode( ALFB_PLUGIN_URL . 'build/' ) . ';';
+        foreach ( array( 'viewScript', 'editorScript' ) as $field ) {
+            wp_add_inline_script( generate_block_asset_handle( 'softicon/flipbook', $field ), $build_url, 'before' );
+        }
+    }
+
+    // the PDF url, preferring the media library file so a changed site url still works
+    public static function pdf_url( $attributes ) {
+        $id = isset( $attributes['pdfId'] ) ? absint( $attributes['pdfId'] ) : 0;
+        if ( $id && 'application/pdf' === get_post_mime_type( $id ) ) {
+            $url = wp_get_attachment_url( $id );
+            if ( $url ) {
+                return $url;
+            }
+        }
+
+        return isset( $attributes['pdfUrl'] ) ? esc_url_raw( $attributes['pdfUrl'] ) : '';
+    }
+
+    public static function images( $attributes ) {
+        $images = array();
+        $items  = isset( $attributes['images'] ) && is_array( $attributes['images'] ) ? $attributes['images'] : array();
+
+        // one query for every page's alt text instead of one per image
+        $ids = array_filter( array_map( function ( $item ) { return isset( $item['id'] ) ? absint( $item['id'] ) : 0; }, $items ) );
+        if ( $ids ) {
+            update_meta_cache( 'post', $ids );
+        }
+
+        foreach ( $items as $item ) {
+            $id = isset( $item['id'] ) ? absint( $item['id'] ) : 0;
+            if ( $id && wp_attachment_is_image( $id ) ) {
+                $src = wp_get_attachment_image_src( $id, 'full' );
+                if ( $src ) {
+                    $images[] = array(
+                        'url'    => $src[0],
+                        'width'  => (int) $src[1],
+                        'height' => (int) $src[2],
+                        'alt'    => (string) get_post_meta( $id, '_wp_attachment_image_alt', true ),
+                    );
+                }
+                continue;
+            }
+
+            if ( ! empty( $item['url'] ) ) {
+                $images[] = array(
+                    'url'    => esc_url_raw( $item['url'] ),
+                    'width'  => isset( $item['width'] ) ? absint( $item['width'] ) : 0,
+                    'height' => isset( $item['height'] ) ? absint( $item['height'] ) : 0,
+                    'alt'    => isset( $item['alt'] ) ? sanitize_text_field( $item['alt'] ) : '',
+                );
+            }
+        }
+
+        return $images;
+    }
+
+    // hex, rgb(a), hsl(a) or a preset var(), anything else is dropped
+    public static function color( $value ) {
+        $value = is_string( $value ) ? trim( $value ) : '';
+        if ( preg_match( '/^(#[0-9a-f]{3,8}|(rgb|hsl)a?\([0-9.,%\s\/]+\)|var\(--[a-z0-9-]+\))$/i', $value ) ) {
+            return $value;
+        }
+        return '';
+    }
+
+    // settings read by view.js, the same shape the editor preview builds in JS
+    public static function config( $attributes ) {
+        $source = ( isset( $attributes['source'] ) && 'images' === $attributes['source'] ) ? 'images' : 'pdf';
+        $mode   = isset( $attributes['pageMode'] ) && in_array( $attributes['pageMode'], array( 'auto', 'double', 'single' ), true ) ? $attributes['pageMode'] : 'auto';
+
+        $config = array(
+            'source'         => $source,
+            'pdf'            => 'pdf' === $source ? self::pdf_url( $attributes ) : '',
+            'images'         => 'images' === $source ? self::images( $attributes ) : array(),
+            'pageMode'       => $mode,
+            'showCover'      => ! isset( $attributes['showCover'] ) || (bool) $attributes['showCover'],
+            'startPage'      => isset( $attributes['startPage'] ) ? max( 1, absint( $attributes['startPage'] ) ) : 1,
+            'maxHeight'      => isset( $attributes['maxHeight'] ) ? min( 2000, max( 200, absint( $attributes['maxHeight'] ) ) ) : 700,
+            'showDownload'   => ! isset( $attributes['showDownload'] ) || (bool) $attributes['showDownload'],
+            'showFullscreen' => ! isset( $attributes['showFullscreen'] ) || (bool) $attributes['showFullscreen'],
+            'flipSound'      => ! isset( $attributes['flipSound'] ) || (bool) $attributes['flipSound'],
+        );
+
+        return apply_filters( 'alfb_config', $config, $attributes );
+    }
+}
