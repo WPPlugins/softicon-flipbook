@@ -1,5 +1,5 @@
 import './public-path';
-import Flipbook from './viewer/Flipbook';
+import Flipbook, { linkedPage } from './viewer/Flipbook';
 
 const start = el => {
 	if (el.alfb) {
@@ -21,6 +21,21 @@ const boot = () => {
 	}
 	// shows the spinner, a page without JavaScript keeps only the PDF link
 	books.forEach(el => el.classList.add('alfb_js'));
+
+	// a #page=5 link: bring the first flipbook into view, it opens at that page when it starts,
+	// later links on the same page turn it there
+	if (linkedPage(window)) {
+		books[0].scrollIntoView({ block: 'center' });
+	}
+	window.addEventListener('hashchange', () => {
+		const page = linkedPage(window);
+		if (page) {
+			books[0].scrollIntoView({ block: 'center', behavior: 'smooth' });
+			if (books[0].alfb?.flip) {
+				books[0].alfb.go(page - 1);
+			}
+		}
+	});
 
 	// pdf.js and the page-flip engine load only when a flipbook gets near the screen
 	if (!('IntersectionObserver' in window)) {

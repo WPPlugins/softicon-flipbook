@@ -1,10 +1,10 @@
 === SoftIcon Flipbook – PDF Flipbook & Magazine Viewer ===
-Contributors: alamincmt
+Contributors: softiconai
 Tags: flipbook, pdf flipbook, flip book, pdf viewer, pdf embed
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.1
-Stable tag: 1.0.2
+Stable tag: 1.1.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -28,8 +28,10 @@ Turn any PDF or set of images into a page-turning flipbook with a block editor b
 * Image flipbook from any set of images
 * Auto, always-two-pages or always-one-page layout
 * Hard cover: first and last pages turn on their own
-* Open at any page
-* Toolbar with page counter, previous/next, download, fullscreen and a page-turn sound visitors can mute
+* Open at any page, jump to a page from the page counter, or link straight to a page with #page=5
+* Thumbnails of all pages: a click opens that page
+* Zoom with the toolbar buttons, a pinch on phones or Ctrl + scroll on computers; drag to move around a zoomed page
+* Toolbar with page counter, previous/next, thumbnails, zoom, download, fullscreen and a page-turn sound visitors can mute
 * Keyboard arrows turn the pages, the toolbar works with screen readers
 * Fullscreen that fits the book to the screen, with an iPhone fallback
 * Maximum height and colors for background, toolbar and icons
@@ -65,7 +67,7 @@ The plugin adds no limit of its own; your site's upload limit still applies. Pag
 
 = Does it slow down my pages? =
 
-The front end loads a 13 KB script. The PDF engine is loaded only when a flipbook comes near the screen.
+The front end loads a 24 KB script (9 KB compressed). The PDF engine is loaded only when a flipbook comes near the screen.
 
 = Does it work with caching and minify plugins? =
 
@@ -75,13 +77,17 @@ Yes. The block tells its script where the plugin's files are, so combining or mo
 
 The flipbook is a block, so you add it in the block editor (Gutenberg). It works with any theme, including classic themes, on the pages and posts you build with blocks.
 
+= How do I link to a specific page? =
+
+Add #page= and the page number to the address of the page with the flipbook, for example https://example.com/catalog/#page=12. The first flipbook on the page opens at that page. Links like `<a href="#page=8">` on the same page turn the book to that page, so you can write your own table of contents.
+
 = Can visitors download the PDF? =
 
 Yes, from the download button in the toolbar. You can hide the button in the block settings.
 
 = Is the PDF text readable on phones? =
 
-On small screens the book shows one page at a time at the full width of the screen, and fullscreen redraws the pages at a higher resolution.
+On small screens the book shows one page at a time at the full width of the screen. Visitors can pinch to zoom into a page and drag to move around it, and fullscreen redraws the pages at a higher resolution.
 
 == Screenshots ==
 
@@ -93,6 +99,13 @@ On small screens the book shows one page at a time at the full width of the scre
 6. Set the maximum height and the colors of the background and toolbar.
 
 == Changelog ==
+
+= 1.1.0 =
+* New: zoom with the toolbar buttons, a pinch on phones, or Ctrl + scroll and trackpad pinch on computers. Drag to move around a zoomed page.
+* New: thumbnails of all pages; a click opens that page.
+* New: click the page counter and type a page number to jump there.
+* New: link straight to a page with #page=5, and links on the same page turn the book.
+* Toolbar fits narrow columns and small phones.
 
 = 1.0.2 =
 * Longer plugin name and better readme tags, so the plugin is easier to find.

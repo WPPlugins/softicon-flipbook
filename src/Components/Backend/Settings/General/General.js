@@ -4,7 +4,7 @@ import { Button, PanelBody, SelectControl, TextControl, ToggleControl } from '@w
 import { pageModes, sources } from '../../../../utils/options';
 
 const General = ({ attributes, setAttributes, onSelectPdf, onSelectImages }) => {
-	const { source, pdfId, pdfUrl, images, pageMode, showCover, startPage, showDownload, showFullscreen, flipSound } = attributes;
+	const { source, pdfId, pdfUrl, images, pageMode, showCover, startPage, showDownload, showFullscreen, showZoom, showThumbnails, flipSound } = attributes;
 	const set = key => val => setAttributes({ [key]: val });
 	const fileName = (() => {
 		const name = pdfUrl ? pdfUrl.split('/').pop().split('?')[0] : '';
@@ -51,6 +51,10 @@ const General = ({ attributes, setAttributes, onSelectPdf, onSelectImages }) => 
 			{'pdf' === source && <ToggleControl label={__('Download button', 'softicon-flipbook')} checked={showDownload} onChange={set('showDownload')} __nextHasNoMarginBottom />}
 
 			<ToggleControl className='alfbMt' label={__('Fullscreen button', 'softicon-flipbook')} checked={showFullscreen} onChange={set('showFullscreen')} __nextHasNoMarginBottom />
+
+			<ToggleControl className='alfbMt' label={__('Thumbnails', 'softicon-flipbook')} help={__('A button that shows all pages, a click opens one.', 'softicon-flipbook')} checked={showThumbnails} onChange={set('showThumbnails')} __nextHasNoMarginBottom />
+
+			<ToggleControl className='alfbMt' label={__('Zoom', 'softicon-flipbook')} help={__('Zoom buttons, pinch on phones and Ctrl + scroll on computers.', 'softicon-flipbook')} checked={showZoom} onChange={set('showZoom')} __nextHasNoMarginBottom />
 
 			<ToggleControl className='alfbMt' label={__('Page turn sound', 'softicon-flipbook')} help={__('Visitors can mute it from the toolbar.', 'softicon-flipbook')} checked={flipSound} onChange={set('flipSound')} __nextHasNoMarginBottom />
 		</PanelBody>

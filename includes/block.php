@@ -47,8 +47,11 @@ class block {
             if ( $id && wp_attachment_is_image( $id ) ) {
                 $src = wp_get_attachment_image_src( $id, 'full' );
                 if ( $src ) {
+                    // smaller copy for the thumbnail panel
+                    $thumb    = wp_get_attachment_image_src( $id, 'medium' );
                     $images[] = array(
                         'url'    => $src[0],
+                        'thumb'  => $thumb ? $thumb[0] : $src[0],
                         'width'  => (int) $src[1],
                         'height' => (int) $src[2],
                         'alt'    => (string) get_post_meta( $id, '_wp_attachment_image_alt', true ),
@@ -94,6 +97,8 @@ class block {
             'maxHeight'      => isset( $attributes['maxHeight'] ) ? min( 2000, max( 200, absint( $attributes['maxHeight'] ) ) ) : 700,
             'showDownload'   => ! isset( $attributes['showDownload'] ) || (bool) $attributes['showDownload'],
             'showFullscreen' => ! isset( $attributes['showFullscreen'] ) || (bool) $attributes['showFullscreen'],
+            'showZoom'       => ! isset( $attributes['showZoom'] ) || (bool) $attributes['showZoom'],
+            'showThumbnails' => ! isset( $attributes['showThumbnails'] ) || (bool) $attributes['showThumbnails'],
             'flipSound'      => ! isset( $attributes['flipSound'] ) || (bool) $attributes['flipSound'],
         );
 

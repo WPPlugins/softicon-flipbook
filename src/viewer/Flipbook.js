@@ -1,6 +1,8 @@
 /* global __webpack_public_path__ */
 import { __, sprintf } from '@wordpress/i18n';
 import { playFlip } from './sound';
+import Zoom from './Zoom';
+import Thumbnails from './Thumbnails';
 
 const svg = path => `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="${path}"/></svg>`;
 
@@ -10,6 +12,9 @@ const icons = {
 	fullscreen: svg('M7 14H5v5h5v-2H7zm-2-4h2V7h3V5H5zm12 7h-3v2h5v-5h-2zM14 5v2h3v3h2V5z'),
 	exitFullscreen: svg('M5 16h3v3h2v-5H5zm3-8H5v2h5V5H8zm6 11h2v-3h3v-2h-5zm2-11V5h-2v5h5V8z'),
 	download: svg('M19 9h-4V3H9v6H5l7 7zM5 18v2h14v-2z'),
+	thumbnails: svg('M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm8-2h8v8h-8zm2 2v4h4v-4z'),
+	zoomIn: svg('M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 9.5 16a6.5 6.5 0 0 0 4.2-1.6l.3.3v.8l5 5 1.5-1.5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9m2.5-4h-2v2H9v-2H7V9h2V7h1v2h2z'),
+	zoomOut: svg('M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 9.5 16a6.5 6.5 0 0 0 4.2-1.6l.3.3v.8l5 5 1.5-1.5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9M7 9h5v1H7z'),
 	soundOn: svg('M3 9v6h4l5 5V4L7 9zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4M14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6'),
 	soundOff: svg('M16.5 12A4.5 4.5 0 0 0 14 8v2.2l2.5 2.5zm2.5 0a7 7 0 0 1-.6 2.8l1.5 1.5A9 9 0 0 0 14 3.2v2.1a7 7 0 0 1 5 6.7M4.3 3 3 4.3 7.7 9H3v6h4l5 5v-6.7l4.3 4.3a7 7 0 0 1-2.3 1.2v2.1a9 9 0 0 0 3.7-1.8l2 2 1.3-1.3-9-9zM12 4 9.9 6.1 12 8.2z')
 };
@@ -17,6 +22,12 @@ const icons = {
 // pages kept rendered on each side of the open spread
 const AHEAD = 4;
 const KEEP = 10;
+
+// page number from a #page=5 link, 0 when there is none
+export const linkedPage = win => {
+	const match = /(?:^#|&)page=(\d+)/.exec(win.location.hash);
+	return match ? parseInt(match[1], 10) : 0;
+};
 
 // pdf.js CMaps and standard fonts, stored as base64 JSON by webpack.config.js
 class JsonDataFactory {
@@ -109,7 +120,10 @@ export default class Flipbook {
 	}
 
 	build(PageFlip, size) {
-		const { pageMode, showCover, maxHeight, startPage } = this.config;
+		const { pageMode, showCover, maxHeight } = this.config;
+		// a #page=5 link opens the first flipbook on the page there
+		const first = this.doc.querySelector('.alfb_wrapper[data-alfb]') === this.root;
+		const startPage = (!this.editor && first && linkedPage(this.win)) || this.config.startPage;
 		const ratio = size.width / size.height;
 		const maxWidth = Math.max(100, Math.floor(maxHeight * ratio));
 		this.ratio = ratio;
@@ -169,6 +183,12 @@ export default class Flipbook {
 			}
 		});
 
+		if (this.config.showZoom && !this.editor) {
+			this.zoom = new Zoom(this);
+		}
+		if (this.config.showThumbnails && !this.editor) {
+			this.thumbs = new Thumbnails(this);
+		}
 		this.toolbar();
 		this.watch();
 
@@ -207,6 +227,45 @@ export default class Flipbook {
 		this.prevBtn.disabled = 0 === Math.min(...shown);
 		this.nextBtn.disabled = this.count - 1 === Math.max(...shown);
 		this.load(Math.min(...shown));
+		this.zoom?.update();
+	}
+
+	// jumps to a page index, animated unless zoomed
+	go(index) {
+		index = Math.min(this.count - 1, Math.max(0, index));
+		return this.zoom?.active ? this.flip.turnToPage(index) : this.flip.flip(index);
+	}
+
+	// no page-turn animation under the zoom view
+	next() {
+		return this.zoom?.active ? this.flip.turnToNextPage() : this.flip.flipNext();
+	}
+
+	prev() {
+		return this.zoom?.active ? this.flip.turnToPrevPage() : this.flip.flipPrev();
+	}
+
+	onZoom() {
+		if (this.zoomInBtn) {
+			this.zoomInBtn.disabled = this.zoom.atMax;
+			this.zoomOutBtn.disabled = !this.zoom.active;
+		}
+		this.root.classList.toggle('alfb_zoomed', this.zoom.active);
+	}
+
+	onThumbs() {
+		this.thumbsBtn.setAttribute('aria-expanded', this.thumbs.open ? 'true' : 'false');
+		this.root.classList.toggle('alfb_thumbs_open', this.thumbs.open);
+	}
+
+	// page-flip took the first finger of a pinch as the start of a tap or swipe, forget it
+	// (touchPoint is page-flip's private swipe state, userStop with isSwipe ends the touch without turning)
+	cancelTouch() {
+		const ui = this.flip.getUI();
+		if (ui) {
+			ui.touchPoint = null;
+		}
+		this.flip.userStop({ x: 0, y: 0 }, true);
 	}
 
 	// renders pages near the open spread and frees the far ones
@@ -263,6 +322,15 @@ export default class Flipbook {
 		if (this.destroyed || this.rendered[index] !== width) {
 			return;
 		}
+		const canvas = await this.drawPage(index, width);
+
+		// skip if the page was freed or re-queued while rendering
+		if (!this.destroyed && this.rendered[index] === width) {
+			this.pages[index].replaceChildren(canvas);
+		}
+	}
+
+	async drawPage(index, width) {
 		const page = await this.pdf.getPage(index + 1);
 		const viewport = page.getViewport({ scale: width / page.getViewport({ scale: 1 }).width });
 
@@ -271,11 +339,7 @@ export default class Flipbook {
 		canvas.height = Math.floor(viewport.height);
 		await page.render({ canvas, viewport }).promise;
 		page.cleanup();
-
-		// skip if the page was freed or re-queued while rendering
-		if (!this.destroyed && this.rendered[index] === width) {
-			this.pages[index].replaceChildren(canvas);
-		}
+		return canvas;
 	}
 
 	button(name, label, onClick) {
@@ -293,12 +357,17 @@ export default class Flipbook {
 		const bar = this.doc.createElement('div');
 		bar.className = 'alfb_toolbar';
 
-		this.prevBtn = this.button('prev', __('Previous page', 'softicon-flipbook'), () => this.flip.flipPrev());
-		this.nextBtn = this.button('next', __('Next page', 'softicon-flipbook'), () => this.flip.flipNext());
+		this.prevBtn = this.button('prev', __('Previous page', 'softicon-flipbook'), () => this.prev());
+		this.nextBtn = this.button('next', __('Next page', 'softicon-flipbook'), () => this.next());
 
-		this.counter = this.doc.createElement('span');
+		this.counter = this.doc.createElement(this.editor ? 'span' : 'button');
 		this.counter.className = 'alfb_counter';
 		this.counter.setAttribute('aria-live', 'polite');
+		if (!this.editor) {
+			this.counter.type = 'button';
+			this.counter.title = __('Go to page', 'softicon-flipbook');
+			this.counter.addEventListener('click', () => this.askPage());
+		}
 
 		const nav = this.doc.createElement('div');
 		nav.className = 'alfb_nav';
@@ -306,6 +375,22 @@ export default class Flipbook {
 
 		const tools = this.doc.createElement('div');
 		tools.className = 'alfb_tools';
+
+		if (this.thumbs) {
+			this.thumbsBtn = this.button('thumbnails', __('Thumbnails', 'softicon-flipbook'), () => this.thumbs.toggle());
+			this.thumbsBtn.setAttribute('aria-expanded', 'false');
+			tools.append(this.thumbsBtn);
+		}
+
+		if (this.zoom) {
+			const zoom = direction => {
+				this.thumbs?.close(false);
+				this.zoom.step(direction);
+			};
+			this.zoomOutBtn = this.button('zoomOut', __('Zoom out', 'softicon-flipbook'), () => zoom(-1));
+			this.zoomInBtn = this.button('zoomIn', __('Zoom in', 'softicon-flipbook'), () => zoom(1));
+			tools.append(this.zoomOutBtn, this.zoomInBtn);
+		}
 
 		if (this.config.flipSound && !this.editor) {
 			const toggle = this.button(this.sound ? 'soundOn' : 'soundOff', __('Page turn sound', 'softicon-flipbook'), () => {
@@ -338,6 +423,53 @@ export default class Flipbook {
 		bar.append(nav, tools);
 		this.root.appendChild(bar);
 		this.bar = bar;
+		if (this.zoom) {
+			this.onZoom();
+		}
+	}
+
+	// the counter turns into a page number field, Enter jumps, Escape cancels
+	askPage() {
+		const input = this.doc.createElement('input');
+		input.type = 'number';
+		input.className = 'alfb_page_input';
+		input.min = 1;
+		input.max = this.count;
+		input.value = Math.min(...this.visible()) + 1;
+		input.setAttribute('aria-label', __('Page number', 'softicon-flipbook'));
+
+		let open = true;
+		const close = (jump, refocus) => {
+			if (!open) {
+				return;
+			}
+			open = false;
+			const page = parseInt(input.value, 10);
+			input.replaceWith(this.counter);
+			if (jump && page) {
+				this.go(page - 1);
+			}
+			if (refocus) {
+				this.counter.focus();
+			}
+		};
+		// keep the arrow, zoom and Escape keys of the book away from the field
+		input.addEventListener('keydown', event => {
+			event.stopPropagation();
+			// preventDefault: the same Enter would otherwise click the counter that gets the focus back
+			if ('Enter' === event.key) {
+				event.preventDefault();
+				close(true, true);
+			} else if ('Escape' === event.key) {
+				event.preventDefault();
+				close(false, true);
+			}
+		});
+		input.addEventListener('blur', () => close(true, false));
+
+		this.counter.replaceWith(input);
+		input.focus();
+		input.select();
 	}
 
 	toggleFullscreen() {
@@ -385,9 +517,9 @@ export default class Flipbook {
 		this.onChange();
 	}
 
-	on(target, type, handler) {
-		target.addEventListener(type, handler);
-		this.listeners.push(() => target.removeEventListener(type, handler));
+	on(target, type, handler, options = false) {
+		target.addEventListener(type, handler, options);
+		this.listeners.push(() => target.removeEventListener(type, handler, options));
 	}
 
 	watch() {
@@ -395,10 +527,24 @@ export default class Flipbook {
 
 		if (!this.editor) {
 			this.on(this.root, 'keydown', event => {
+				// the thumbnail panel covers the book, only Escape acts on it
+				if (this.thumbs?.open) {
+					if ('Escape' === event.key) {
+						this.thumbs.close(true);
+					}
+					return;
+				}
+				const zoomKey = this.zoom && !event.ctrlKey && !event.metaKey;
 				if ('ArrowLeft' === event.key) {
-					this.flip.flipPrev();
+					this.prev();
 				} else if ('ArrowRight' === event.key) {
-					this.flip.flipNext();
+					this.next();
+				} else if (zoomKey && ('+' === event.key || '=' === event.key)) {
+					this.zoom.step(1);
+				} else if (zoomKey && '-' === event.key) {
+					this.zoom.step(-1);
+				} else if ('Escape' === event.key && this.zoom?.active) {
+					this.zoom.set(1);
 				} else if ('Escape' === event.key && this.root.classList.contains('alfb_overlay')) {
 					this.setFullscreen(false);
 				}
@@ -440,6 +586,8 @@ export default class Flipbook {
 
 	destroy() {
 		this.destroyed = true;
+		this.zoom?.close();
+		this.thumbs?.destroy();
 		this.listeners.forEach(off => off());
 		this.observer?.disconnect();
 		try {
@@ -450,6 +598,6 @@ export default class Flipbook {
 		this.task?.destroy();
 		this.bar?.remove();
 		this.book?.remove();
-		this.root.classList.remove('alfb_ready', 'alfb_error', 'alfb_overlay', 'alfb_is_fullscreen');
+		this.root.classList.remove('alfb_ready', 'alfb_error', 'alfb_overlay', 'alfb_is_fullscreen', 'alfb_zoomed', 'alfb_thumbs_open');
 	}
 }
