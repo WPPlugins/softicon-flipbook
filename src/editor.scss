@@ -1,25 +1,10 @@
-.alfbMt {
-	margin-top: 16px;
-}
+// block settings panels shared by SoftIcon blocks (copied from ../softicon-tools by npm run tools)
+@import "./vendor/softicon-tools/styles/panels";
 
 .alfbHelp {
 	margin: 8px 0 0;
 	color: #757575;
 	font-size: 12px;
-}
-
-.alfbHelpTitle {
-	margin-top: 0;
-}
-
-.alfbLinks {
-	margin: 8px 0 12px;
-	padding: 0;
-	list-style: none;
-
-	li {
-		margin: 0 0 6px;
-	}
 }
 
 .alfbPlaceholderHelp {
@@ -41,4 +26,26 @@
 		object-fit: cover;
 		border-radius: 2px;
 	}
+}
+
+// a file name, its button and a hint, kept close together
+.alfbStack {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 10px;
+
+	p {
+		margin: 0;
+		word-break: break-all;
+	}
+
+	.alfbHelp {
+		margin: 0;
+	}
+}
+
+.alfbFile {
+	color: #1e1e1e;
+	font-weight: 600;
 }
