@@ -170,6 +170,118 @@
 		}
 	}
 
+	// hard cover: room around the book for the boards and page edges
+	&.alfb_hardcover .alfb_stage {
+		padding: 18px 28px;
+
+		// phones: keep the page large, the board may reach into the block padding
+		@media (max-width: 600px) {
+			padding: 12px 12px;
+		}
+	}
+
+	.alfb_board,
+	.alfb_edge,
+	.alfb_gutter {
+		position: absolute;
+		z-index: 0;
+		pointer-events: none;
+	}
+
+	.alfb_board {
+		border-radius: 4px;
+		background: var(--alfb-cover, #4b5160);
+		box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+		transition: left 0.3s, width 0.3s;
+	}
+
+	// paper edges of the pages under the open ones
+	.alfb_edge {
+		background: repeating-linear-gradient(90deg, #fdfdfd 0 1px, #cfcfcf 1px 2px);
+		transition: left 0.3s, width 0.3s;
+	}
+
+	.alfb_gutter {
+		z-index: 1;
+		background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.06) 30%, rgba(0, 0, 0, 0.24) 50%, rgba(0, 0, 0, 0.06) 70%, rgba(0, 0, 0, 0) 100%);
+		transition: opacity 0.15s;
+
+		&.alfb_hidden {
+			opacity: 0;
+		}
+	}
+
+	.alfb_side {
+		position: absolute;
+		top: 50%;
+		z-index: 1;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 44px;
+		height: 72px;
+		margin: 0;
+		padding: 0;
+		border: 0;
+		border-radius: 6px;
+		color: var(--alfb-bar-color, #1e1e1e);
+		background: transparent;
+		box-shadow: none;
+		cursor: pointer;
+		opacity: 0.6;
+		transform: translateY(-50%);
+
+		&:hover,
+		&:focus-visible {
+			opacity: 1;
+		}
+
+		&:focus:not(:focus-visible) {
+			outline: none;
+		}
+
+		&:disabled {
+			visibility: hidden;
+		}
+
+		svg {
+			width: 40px;
+			height: 40px;
+		}
+	}
+
+	.alfb_side_prev {
+		left: 0;
+	}
+
+	.alfb_side_next {
+		right: 0;
+	}
+
+	// over the page edges when the book fills the width
+	&.alfb_side_over .alfb_side {
+		width: 40px;
+		height: 40px;
+		border-radius: 50%;
+		color: #1e1e1e;
+		background: rgba(255, 255, 255, 0.85);
+		box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+		opacity: 0.85;
+
+		svg {
+			width: 28px;
+			height: 28px;
+		}
+	}
+
+	&.alfb_side_over .alfb_side_prev {
+		left: 4px;
+	}
+
+	&.alfb_side_over .alfb_side_next {
+		right: 4px;
+	}
+
 	// zoomed copy of the open pages, over the book
 	.alfb_zoom {
 		position: absolute;

@@ -3,6 +3,7 @@ import { __, sprintf } from '@wordpress/i18n';
 import { playFlip } from './sound';
 import Zoom from './Zoom';
 import Thumbnails from './Thumbnails';
+import Hardcover from './Hardcover';
 
 const svg = path => `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="${path}"/></svg>`;
 
@@ -145,6 +146,10 @@ export default class Flipbook {
 		this.book = this.doc.createElement('div');
 		this.book.className = 'alfb_book';
 		this.stage.appendChild(this.book);
+		// before page-flip measures the stage, the cover adds padding around the book
+		if ('hardcover' === this.config.bookStyle) {
+			this.cover = new Hardcover(this);
+		}
 
 		// page-flip goes to one page when the book is narrower than two minWidth pages,
 		// single mode caps the book at one page width so that is always true
@@ -181,6 +186,7 @@ export default class Flipbook {
 			if ('flipping' === event.data && this.sound) {
 				playFlip();
 			}
+			this.cover?.flipping('read' !== event.data);
 		});
 
 		if (this.config.showZoom && !this.editor) {
@@ -190,6 +196,9 @@ export default class Flipbook {
 			this.thumbs = new Thumbnails(this);
 		}
 		this.toolbar();
+		if (this.config.sideArrows) {
+			this.sideArrows();
+		}
 		this.watch();
 
 		this.root.classList.add('alfb_ready');
@@ -226,6 +235,13 @@ export default class Flipbook {
 		);
 		this.prevBtn.disabled = 0 === Math.min(...shown);
 		this.nextBtn.disabled = this.count - 1 === Math.max(...shown);
+		if (this.sidePrev) {
+			this.sidePrev.disabled = this.prevBtn.disabled;
+			this.sideNext.disabled = this.nextBtn.disabled;
+			// no room beside the book: the arrows sit over the page edges as round buttons
+			this.root.classList.toggle('alfb_side_over', (this.stage.clientWidth - this.book.offsetWidth) / 2 < 56);
+		}
+		this.cover?.update();
 		this.load(Math.min(...shown));
 		this.zoom?.update();
 	}
@@ -472,6 +488,18 @@ export default class Flipbook {
 		input.select();
 	}
 
+	// large previous / next arrows on both sides of the book
+	sideArrows() {
+		const side = (name, label, onClick) => {
+			const button = this.button(name, label, onClick);
+			button.className = `alfb_side alfb_side_${name}`;
+			this.stage.append(button);
+			return button;
+		};
+		this.sidePrev = side('prev', __('Previous page', 'softicon-flipbook'), () => this.prev());
+		this.sideNext = side('next', __('Next page', 'softicon-flipbook'), () => this.next());
+	}
+
 	toggleFullscreen() {
 		const active = this.doc.fullscreenElement === this.root || this.root.classList.contains('alfb_overlay');
 		if (active) {
@@ -588,6 +616,9 @@ export default class Flipbook {
 		this.destroyed = true;
 		this.zoom?.close();
 		this.thumbs?.destroy();
+		this.cover?.destroy();
+		this.sidePrev?.remove();
+		this.sideNext?.remove();
 		this.listeners.forEach(off => off());
 		this.observer?.disconnect();
 		try {
@@ -598,6 +629,6 @@ export default class Flipbook {
 		this.task?.destroy();
 		this.bar?.remove();
 		this.book?.remove();
-		this.root.classList.remove('alfb_ready', 'alfb_error', 'alfb_overlay', 'alfb_is_fullscreen', 'alfb_zoomed', 'alfb_thumbs_open');
+		this.root.classList.remove('alfb_ready', 'alfb_error', 'alfb_overlay', 'alfb_is_fullscreen', 'alfb_zoomed', 'alfb_thumbs_open', 'alfb_side_over');
 	}
 }

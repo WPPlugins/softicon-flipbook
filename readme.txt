@@ -4,7 +4,7 @@ Tags: flipbook, pdf flipbook, flip book, pdf viewer, pdf embed
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.1
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -13,6 +13,10 @@ Turn any PDF or set of images into a page-turning flipbook with a block editor b
 == Description ==
 
 **SoftIcon Flipbook** turns your brochures, magazines, catalogs, menus and ebooks into a realistic page-turning book, right inside the block editor. Add the **Flipbook** block, pick a PDF and you see the finished book in the editor – no shortcodes, no separate "flipbook" screens.
+
+https://www.youtube.com/watch?v=5geq69DXoN8
+
+Video tutorials: [add a flipbook](https://www.youtube.com/watch?v=KGP_xpi8NGo&list=PLJEAefIarF4g), [the Hardcover design](https://www.youtube.com/watch?v=qqQeZQkX5ms&list=PLJEAefIarF4g) and [reading features](https://www.youtube.com/watch?v=1J7wCaUvugc&list=PLJEAefIarF4g), or watch the [whole playlist](https://www.youtube.com/playlist?list=PLJEAefIarF4g).
 
 = Why choose SoftIcon Flipbook? =
 
@@ -24,6 +28,7 @@ Turn any PDF or set of images into a page-turning flipbook with a block editor b
 
 = Features =
 
+* Two designs: Classic, or Hardcover book with a cover around the pages, the stack of page edges, a shadow at the spine and large arrows beside the book
 * PDF flipbook from the Media Library or a link
 * Image flipbook from any set of images
 * Auto, always-two-pages or always-one-page layout
@@ -47,7 +52,7 @@ The unminified source of this plugin is in the src folder, with package.json and
 
 = Development =
 
-The plugin is developed on GitHub: [github.com/alamingitpailot/softicon-flipbook](https://github.com/alamingitpailot/softicon-flipbook). Bug reports and pull requests are welcome there; for help, use the support forum here on WordPress.org.
+The plugin is developed on GitHub: [github.com/softiconai/softicon-flipbook](https://github.com/softiconai/softicon-flipbook). Bug reports and pull requests are welcome there; for help, use the support forum here on WordPress.org.
 
 == Installation ==
 
@@ -56,6 +61,14 @@ The plugin is developed on GitHub: [github.com/alamingitpailot/softicon-flipbook
 3. Upload or choose a PDF (or switch to images) and publish.
 
 == Frequently Asked Questions ==
+
+= How do I add a flipbook? =
+
+Edit a page, open the block inserter, search for Flipbook and add the block. Pick a PDF from your Media Library or upload one, and the live book appears right away. Watch the [36-second tutorial](https://www.youtube.com/watch?v=KGP_xpi8NGo&list=PLJEAefIarF4g).
+
+= How do I get the hardcover look? =
+
+Select the flipbook, open the Style tab and choose Hardcover book under Design. The pages get a cover, page edges and a shadow at the spine, with large arrows beside the book; you can pick the cover color there too. See it in the [Hardcover video](https://www.youtube.com/watch?v=qqQeZQkX5ms&list=PLJEAefIarF4g).
 
 = Does it work with a PDF hosted on another website? =
 
@@ -79,7 +92,7 @@ The flipbook is a block, so you add it in the block editor (Gutenberg). It works
 
 = How do I link to a specific page? =
 
-Add #page= and the page number to the address of the page with the flipbook, for example https://example.com/catalog/#page=12. The first flipbook on the page opens at that page. Links like `<a href="#page=8">` on the same page turn the book to that page, so you can write your own table of contents.
+Add #page= and the page number to the address of the page with the flipbook, for example https://example.com/catalog/#page=12. The first flipbook on the page opens at that page. Links like `<a href="#page=8">` on the same page turn the book to that page, so you can write your own table of contents. The [reading features video](https://www.youtube.com/watch?v=1J7wCaUvugc&list=PLJEAefIarF4g) shows it.
 
 = Can visitors download the PDF? =
 
@@ -88,6 +101,10 @@ Yes, from the download button in the toolbar. You can hide the button in the blo
 = Is the PDF text readable on phones? =
 
 On small screens the book shows one page at a time at the full width of the screen. Visitors can pinch to zoom into a page and drag to move around it, and fullscreen redraws the pages at a higher resolution.
+
+= Where can I get help? =
+
+Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipbook/) and we will reply there, so the answer can help others too. For anything you would rather not post in public, such as a site you cannot share, email us at softiconai@gmail.com. Tell us your WordPress version, the page with the flipbook and what you see, and we will get back to you.
 
 == Screenshots ==
 
@@ -99,6 +116,12 @@ On small screens the book shows one page at a time at the full width of the scre
 6. Set the maximum height and the colors of the background and toolbar.
 
 == Changelog ==
+
+= 1.2.0 =
+* New: Hardcover book design – a cover around the pages, the stack of page edges and a shadow at the spine. Choose it under Design in the block's Style tab.
+* New: large previous and next arrows beside the book.
+* Fix: a flipbook added from the block inserter's search now looks right in the editor straight away.
+* The GitHub repository moved to github.com/softiconai/softicon-flipbook.
 
 = 1.1.0 =
 * New: zoom with the toolbar buttons, a pinch on phones, or Ctrl + scroll and trackpad pinch on computers. Drag to move around a zoomed page.

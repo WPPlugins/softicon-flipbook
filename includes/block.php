@@ -85,6 +85,7 @@ class block {
     // settings read by view.js, the same shape the editor preview builds in JS
     public static function config( $attributes ) {
         $source = ( isset( $attributes['source'] ) && 'images' === $attributes['source'] ) ? 'images' : 'pdf';
+        $style  = isset( $attributes['bookStyle'] ) && 'hardcover' === $attributes['bookStyle'] ? 'hardcover' : 'flat';
         $mode   = isset( $attributes['pageMode'] ) && in_array( $attributes['pageMode'], array( 'auto', 'double', 'single' ), true ) ? $attributes['pageMode'] : 'auto';
 
         $config = array(
@@ -92,6 +93,8 @@ class block {
             'pdf'            => 'pdf' === $source ? self::pdf_url( $attributes ) : '',
             'images'         => 'images' === $source ? self::images( $attributes ) : array(),
             'pageMode'       => $mode,
+            'bookStyle'      => $style,
+            'sideArrows'     => ! empty( $attributes['sideArrows'] ),
             'showCover'      => ! isset( $attributes['showCover'] ) || (bool) $attributes['showCover'],
             'startPage'      => isset( $attributes['startPage'] ) ? max( 1, absint( $attributes['startPage'] ) ) : 1,
             'maxHeight'      => isset( $attributes['maxHeight'] ) ? min( 2000, max( 200, absint( $attributes['maxHeight'] ) ) ) : 700,

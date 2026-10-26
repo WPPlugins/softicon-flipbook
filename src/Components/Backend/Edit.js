@@ -2,6 +2,8 @@ import { __ } from '@wordpress/i18n';
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { BlockControls, MediaPlaceholder, MediaReplaceFlow, MediaUpload, MediaUploadCheck, useBlockProps } from '@wordpress/block-editor';
 import { Button, ToolbarButton } from '@wordpress/components';
+// copied from the shared softicon-tools folder by `npm run tools` (prebuild), edit it there
+import useIframeAssets from '../../vendor/softicon-tools/hooks/useIframeAssets';
 import Settings from './Settings/Settings';
 import Flipbook from '../../viewer/Flipbook';
 import { blockIcon } from '../../utils/icons';
@@ -22,6 +24,8 @@ const Edit = (props) => {
 	const { source, pdfId, pdfUrl, images } = attributes;
 	const host = useRef();
 	const root = useRef();
+	// a block installed from the inserter's search gets these only in the top window
+	const assetsRef = useIframeAssets(['softicon-flipbook-style-css', 'softicon-flipbook-editor-style-css']);
 
 	const onSelectPdf = media => setAttributes({ pdfId: media.id || 0, pdfUrl: media.url || media.source_url || '' });
 	const onSelectPdfUrl = url => setAttributes({ pdfId: 0, pdfUrl: url });
@@ -62,14 +66,14 @@ const Edit = (props) => {
 		}
 		Object.entries(cssVars(attributes)).forEach(([name, value]) => value ? root.current.style.setProperty(name, value) : root.current.style.removeProperty(name));
 	};
-	useEffect(applyColors, [attributes.bgColor, attributes.toolbarBg, attributes.toolbarColor]);
+	useEffect(applyColors, [attributes.bgColor, attributes.toolbarBg, attributes.toolbarColor, attributes.coverColor]);
 
 	const switchSource = value => <Button variant='link' onClick={() => setAttributes({ source: value })}>
 		{'images' === value ? __('Use images instead', 'softicon-flipbook') : __('Use a PDF instead', 'softicon-flipbook')}
 	</Button>;
 
 	if (!ready) {
-		return <div {...useBlockProps()}>
+		return <div {...useBlockProps({ ref: assetsRef })}>
 			{'images' === source ?
 				<MediaPlaceholder icon={blockIcon} labels={{ title: __('Flipbook', 'softicon-flipbook'), instructions: __('Upload or pick the page images, in reading order.', 'softicon-flipbook') }}
 					allowedTypes={['image']} multiple gallery onSelect={onSelectImages}>
@@ -94,7 +98,7 @@ const Edit = (props) => {
 				<MediaReplaceFlow mediaId={pdfId} mediaURL={pdfUrl} allowedTypes={['application/pdf']} accept='application/pdf' onSelect={onSelectPdf} onSelectURL={onSelectPdfUrl} name={__('Replace PDF', 'softicon-flipbook')} />}
 		</BlockControls>
 
-		<div {...useBlockProps()}>
+		<div {...useBlockProps({ ref: assetsRef })}>
 			<div ref={host} />
 		</div>
 	</>;

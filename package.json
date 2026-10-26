@@ -1,6 +1,6 @@
 {
 	"name": "softicon-flipbook",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"description": "PDF and image flipbook block for the WordPress block editor",
 	"main": "build/index.js",
 	"scripts": {
@@ -8,6 +8,9 @@
 		"lint:css": "wp-scripts lint-style",
 		"lint:js": "wp-scripts lint-js",
 		"format": "wp-scripts format",
+		"tools": "[ -d ../softicon-tools ] && mkdir -p src/vendor/softicon-tools/hooks && cp ../softicon-tools/hooks/useIframeAssets.js src/vendor/softicon-tools/hooks/ || true",
+		"prestart": "npm run -s tools",
+		"prebuild": "npm run -s tools",
 		"start": "wp-scripts start --webpack-copy-php",
 		"build": "wp-scripts build --webpack-copy-php",
 		"i18n-pot": "wp i18n make-pot . languages/softicon-flipbook.pot --exclude=\"src,node_modules\"",

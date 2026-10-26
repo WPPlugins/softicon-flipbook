@@ -1,11 +1,13 @@
 // The same config shape render.php builds, so the editor preview matches the front end.
 export const toConfig = attributes => {
-	const { source, pdfUrl, images, pageMode, showCover, startPage, maxHeight, showDownload, showFullscreen, showZoom, showThumbnails, flipSound } = attributes;
+	const { source, pdfUrl, images, pageMode, bookStyle, sideArrows, showCover, startPage, maxHeight, showDownload, showFullscreen, showZoom, showThumbnails, flipSound } = attributes;
 	return {
 		source: 'images' === source ? 'images' : 'pdf',
 		pdf: 'images' === source ? '' : pdfUrl,
 		images: 'images' === source ? images : [],
 		pageMode,
+		bookStyle: 'hardcover' === bookStyle ? 'hardcover' : 'flat',
+		sideArrows: !!sideArrows,
 		showCover,
 		startPage: Math.max(1, parseInt(startPage, 10) || 1),
 		maxHeight,
@@ -28,8 +30,9 @@ export const toImage = media => ({
 	height: media.height || media.media_details?.height || 0
 });
 
-export const cssVars = ({ bgColor, toolbarBg, toolbarColor }) => ({
+export const cssVars = ({ bgColor, toolbarBg, toolbarColor, coverColor }) => ({
 	'--alfb-bg': bgColor || undefined,
 	'--alfb-bar-bg': toolbarBg || undefined,
-	'--alfb-bar-color': toolbarColor || undefined
+	'--alfb-bar-color': toolbarColor || undefined,
+	'--alfb-cover': coverColor || undefined
 });

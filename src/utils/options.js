@@ -11,6 +11,11 @@ export const pageModes = [
 	{ label: __('Always one page', 'softicon-flipbook'), value: 'single' }
 ];
 
+export const designs = [
+	{ label: __('Classic', 'softicon-flipbook'), value: 'flat' },
+	{ label: __('Hardcover book', 'softicon-flipbook'), value: 'hardcover' }
+];
+
 export const sources = [
 	{ label: __('PDF file', 'softicon-flipbook'), value: 'pdf' },
 	{ label: __('Images', 'softicon-flipbook'), value: 'images' }

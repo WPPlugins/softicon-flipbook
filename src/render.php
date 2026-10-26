@@ -11,7 +11,7 @@ if ( ( 'pdf' === $alfb_config['source'] && ! $alfb_config['pdf'] ) || ( 'images'
 
 // colors become css variables so the stylesheet keeps the fallbacks
 $alfb_style = '';
-foreach ( array( 'bgColor' => '--alfb-bg', 'toolbarBg' => '--alfb-bar-bg', 'toolbarColor' => '--alfb-bar-color' ) as $alfb_attr => $alfb_var ) {
+foreach ( array( 'bgColor' => '--alfb-bg', 'toolbarBg' => '--alfb-bar-bg', 'toolbarColor' => '--alfb-bar-color', 'coverColor' => '--alfb-cover' ) as $alfb_attr => $alfb_var ) {
     $alfb_color = ALFB_Flipbook\block::color( $attributes[ $alfb_attr ] ?? '' );
     if ( $alfb_color ) {
         $alfb_style .= $alfb_var . ':' . $alfb_color . ';';
