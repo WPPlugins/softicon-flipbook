@@ -4,7 +4,7 @@ Tags: flipbook, pdf flipbook, flip book, pdf viewer, pdf embed
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.1
-Stable tag: 1.4.2
+Stable tag: 1.5.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -39,6 +39,8 @@ Video tutorials: [the 30-second promo](https://www.youtube.com/watch?v=Oj9sHOZbb
 * Thumbnails of all pages: a click opens that page
 * Links inside the PDF work: web and email links, and page links that turn the book
 * Table of contents from the PDF's bookmarks
+* Search: type a word, see the pages that have it with a short excerpt, and open one with a click
+* Share: a button that shares or copies a link to the page that is open (optional)
 * Zoom with the toolbar buttons, a pinch on phones or Ctrl + scroll on computers; drag to move around a zoomed page
 * Toolbar with page counter, previous/next, thumbnails, zoom, download, fullscreen and a page-turn sound visitors can mute
 * Keyboard arrows turn the pages, the toolbar works with screen readers
@@ -46,12 +48,25 @@ Video tutorials: [the 30-second promo](https://www.youtube.com/watch?v=Oj9sHOZbb
 * Maximum height and colors for background, toolbar and icons
 * Wide and full width alignment
 
+= SoftIcon Flipbook Pro =
+
+Everything above stays free, with no limits on books or pages. SoftIcon Flipbook Pro is a separate plugin for sites that want more from their books:
+
+* **Shelf of books** – show many books on a wooden shelf; a click on a cover opens that book in a popup.
+* **Lead capture** – ask readers for their name and email after the pages you choose. Leads are saved on your site, with CSV download and an email for each new lead.
+* **Reading analytics** – opens per book, the most read pages and a daily chart, with no cookies.
+* **PDF protection** – no download button, no right-click saving, and the PDF address kept out of the page.
+* **Password for a book** – readers type a password to open it; the password is checked on your site and never put in the page.
+* **Page buttons** – a button under the book while a chosen page is open, linking anywhere or to a WooCommerce product with its name and price.
+
+Pro replaces the free plugin when you activate it, and every book you made keeps working. Prices and a full comparison are in Flipbook → Pricing in your dashboard.
+
 = Third-party libraries =
 
 * PDF.js 6.4.299 (npm package pdfjs-dist) by Mozilla – [github.com/mozilla/pdf.js](https://github.com/mozilla/pdf.js) – Apache License 2.0. Bundled as build/pdfjs.js and build/pdfjs/pdf.worker.min.js (minified upstream build); license in build/pdfjs/LICENSE.txt.
   Also from the pdfjs-dist package: the JavaScript builds of the OpenJPEG (BSD-2) and JBIG2 (BSD-3) image decoders in build/pdfjs/decoders, the Foxit (BSD-3) and Liberation (GPLv2 with font exception) standard fonts in build/pdfjs/standard_fonts, and the Adobe CMaps (BSD-3) in build/pdfjs/cmaps, each with its license file. The fonts and CMaps are binary data files; the build stores each one unchanged as a base64 string in a .json file, which the plugin decodes back to the original bytes for pdf.js.
 * StPageFlip 2.0.7 (npm package page-flip) by Nodlik – [github.com/Nodlik/StPageFlip](https://github.com/Nodlik/StPageFlip) – MIT License. License in build/page-flip-LICENSE.txt.
-* Freemius WordPress SDK 2.13.4 – [github.com/Freemius/wordpress-sdk](https://github.com/Freemius/wordpress-sdk) – GPLv3. In the vendor/freemius folder, used only for the optional opt-in described in the FAQ.
+* Freemius Checkout 1.5.1 (npm package @freemius/checkout) by Freemius – [github.com/Freemius/freemius-checkout-js](https://github.com/Freemius/freemius-checkout-js) – MIT License. Bundled in build/dashboard.js, it opens the Pro checkout window on the Flipbook dashboard when you click Get Pro. License in build/freemius-checkout-LICENSE.txt.
 
 The unminified source of this plugin is in the src folder, with package.json and webpack.config.js. Build it with `npm install` and `npm run build`; the build copies the pdf.js files from node_modules/pdfjs-dist.
 
@@ -117,7 +132,43 @@ On small screens the book shows one page at a time at the full width of the scre
 
 = Does the plugin collect any data? =
 
-Not from your visitors: the flipbook sets no cookies and sends nothing anywhere. After activation, the plugin asks if you want to opt in to security and feature update emails and share basic, non-sensitive diagnostic data (WordPress, PHP and plugin versions, site URL and admin email) with us through [Freemius](https://freemius.com). It is entirely optional: click "Skip" and nothing is sent. See the [Freemius privacy policy](https://freemius.com/privacy/).
+**From your visitors: nothing.** The flipbook sets no cookies, tracks no one and sends nothing anywhere.
+
+**From you, the site admin: only if you say yes.** After activation, a short screen asks if you would like to opt in. Click "Skip" and nothing about you or your site is ever sent; the plugin works exactly the same either way. If you allow it, Freemius may email you a confirmation link (it can land in your spam folder); nothing is sent until you click it.
+
+If you click "Allow & Continue", this is shared with us through [Freemius](https://freemius.com), the service we use to manage our users:
+
+* **Your profile:** your first name, last name and email address.
+* **Your site:** the site address, title and language, and an anonymous site ID (a one-way code made on your site, so the same site is not counted twice).
+* **Versions:** your WordPress, PHP and Flipbook versions.
+* **Plugin events:** when Flipbook is activated, deactivated, updated or deleted.
+
+We never collect your posts, pages or PDFs, anything about your visitors, or the list of your other plugins and themes.
+
+**Why we ask:** to email you about security fixes and important new features, to know which WordPress and PHP versions we must keep supporting, and to learn what to improve.
+
+**Changed your mind?** Click "Opt Out" under Flipbook on the Plugins page and nothing more is sent. To have your data deleted, email us at softiconai@gmail.com.
+
+**When you deactivate the plugin**, a short form asks why. Answering is optional ("Skip & Deactivate" is always there). If you choose a reason, it is sent only when you delete the plugin. If you never opted in, only the reason and the anonymous site ID are sent, never your name or email.
+
+= Why a small built-in opt-in instead of the Freemius SDK? =
+
+Earlier versions included the full Freemius SDK. Since we only need the opt-in, Flipbook now uses its own small client in the vendor/fs-lite folder:
+
+* **A lighter plugin:** about 0.8 MB smaller to download and about 3.6 MB less on your server.
+* **Easy to check:** one plain PHP file (vendor/fs-lite/fs-lite.php) that shows exactly what is sent and when.
+* **Only Freemius:** it connects to wp.freemius.com and api.freemius.com and nowhere else. Anything about you or your site is sent only after you click "Allow & Continue".
+* **Works on strict hosts too:** if your server is not allowed to reach Freemius, your browser sends the same opt-in to wp.freemius.com instead, and Freemius sends you back to your site.
+* **Nothing extra in your admin:** no added menus, and its scripts load only on the Plugins page and the Flipbook dashboard.
+
+If you opted in or skipped with an earlier version, your choice is kept and you are not asked again.
+
+= Which outside services does the plugin use? =
+
+* **Freemius** (wp.freemius.com, api.freemius.com) for the optional opt-in described above, only if you allow it. [Terms](https://freemius.com/terms/), [privacy policy](https://freemius.com/privacy/).
+* **Freemius plans** (api.freemius.com): when you open the Demos, Pricing or Free vs Pro tab of the Flipbook dashboard, it reads the Pro features and prices we set in Freemius. The answer is kept for 12 hours (1 hour if Freemius could not be reached or has no Pro plan yet). Only the plugin's public ID is sent, nothing about you or your site, and this happens even if you skipped the opt-in.
+* **Freemius Checkout** (checkout.freemius.com) opens in a window only when you click a "Get Pro" button on the Flipbook dashboard, so you can buy Pro. Nothing is sent before you click, and what you type in the checkout goes to Freemius, which handles the payment. Same terms and privacy policy.
+* **YouTube** (youtube-nocookie.com): a video tutorial plays in a popup only when you click it on the Flipbook dashboard. [YouTube terms](https://www.youtube.com/t/terms), [Google privacy policy](https://policies.google.com/privacy).
 
 = Where can I get help? =
 
@@ -125,14 +176,35 @@ Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipboo
 
 == Screenshots ==
 
-1. A realistic page turn – drag a corner or use the toolbar.
-2. Two-page spreads on desktop, with download, sound and fullscreen in the toolbar.
-3. One page at a time on phones.
-4. Live flipbook preview in the block editor, with the layout settings.
-5. Add a PDF straight from the block: upload, Media Library or a link.
-6. Set the maximum height and the colors of the background and toolbar.
+1. Two-page spreads with a realistic page turn and the full toolbar: search, thumbnails, zoom, sound, download, share and fullscreen.
+2. The Hardcover design: pages inside a colored cover, with the page edges, a shadow at the spine and large side arrows.
+3. Lightbox: only the covers show on the page, a click opens the book.
+4. The book opens in a popup over the page.
+5. Search the PDF: the pages that have your words, with a short excerpt. A click opens the page.
+6. Thumbnails of every page, a click jumps to it.
+7. One page at a time on phones.
+8. A live flipbook preview in the block editor, with simple settings.
+9. The Flipbook dashboard with live demos, video tutorials and help.
 
 == Changelog ==
+
+= 1.5.0 =
+* New: Search in the book. A search button lists the pages that contain the words, with an excerpt; a click opens that page. On by default for PDFs.
+* New: Share button (off by default). It opens the phone's share sheet, or copies a link to the open page on a computer.
+* New: Flipbook dashboard (Flipbook in the admin menu) with live demos, video tutorials that play in a popup, help, and a Free vs Pro comparison.
+* New: SoftIcon Flipbook Pro, a separate plugin with a shelf of books, lead capture, reading analytics, page buttons (links or WooCommerce products) and PDF protection with an optional password. The free plugin only lists those features.
+* Changed: the optional opt-in now uses a small built-in client instead of the Freemius SDK: about 0.8 MB smaller to download and 3.6 MB less on your server. It talks only to Freemius, and only after you click "Allow & Continue"; your earlier choice, including an opt-out, is kept.
+* Changed: the opt-in is a short screen of its own after activation, no longer a card on the dashboard. If Freemius emails a confirmation link, the screen says where it went and to check the spam folder.
+* New: when you deactivate the plugin, an optional short form asks why. The answer is sent only when the plugin is deleted.
+* New: the Demos, Pricing and Free vs Pro tabs read the Pro features and prices from Freemius (only the plugin's public ID is sent). See "Which outside services does the plugin use?" in the FAQ.
+* Security: a media id in a block now resolves to its file only when the file is not attached, sits on a public post, or the post's author may edit it.
+* Security: pdf.js no longer uses eval for fonts.
+* Fix: the lazy pdf.js and page-flip files carry a version, so a browser never mixes an old cached copy with a new viewer.
+* Fix: a one page book with an even "Open at page" opened one page early when there was room for two pages (wide or full width, the popup, a small maximum height).
+* Fix: a #page= link now names its book (#page=4&book=2) when a page has more than one flipbook; old #page= links still open the first one.
+* Fix: an opt-out takes effect at once, even when Freemius cannot be reached.
+* Fix: search excerpts read letter-spaced headings and ligatures (fi, fl) as whole words.
+* Editor: the "Open at page" field can be cleared while typing, the Search switch shows only for PDFs, and the toolbar switches no longer reload the preview.
 
 = 1.4.2 =
 * New: Optional opt-in for security and feature update emails (powered by Freemius, you can skip it). Nothing is sent unless you allow it.

@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: SoftIcon Flipbook – PDF Flipbook & Magazine Viewer 1.4.2\n"
+"Project-Id-Version: SoftIcon Flipbook – PDF Flipbook & Magazine Viewer 1.5.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/softicon-flipbook\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-30T10:04:04+00:00\n"
+"POT-Creation-Date: 2026-11-03T03:20:57+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: softicon-flipbook\n"
@@ -35,14 +35,17 @@ msgid "https://profiles.wordpress.org/softiconai/"
 msgstr ""
 
 #: build/render.php:24
+#: build/dashboard.js:1
 #: build/index.js:2
-#: build/index.js:7
+#: build/index.js:8
 msgid "Read the flipbook"
 msgstr ""
 
 #: build/render.php:58
-#: build/index.js:7
-#: build/view.js:6
+#: includes/dashboard.php:155
+#: build/dashboard.js:1
+#: build/index.js:8
+#: build/view.js:7
 msgid "Flipbook"
 msgstr ""
 
@@ -50,13 +53,623 @@ msgstr ""
 msgid "Open the PDF"
 msgstr ""
 
-#: includes/videos.php:17
+#: includes/dashboard.php:57
+msgid "Overview in one minute"
+msgstr ""
+
+#: includes/dashboard.php:58
+msgid "Add a flipbook"
+msgstr ""
+
+#: includes/dashboard.php:59
+msgid "Lightbox: covers that open a popup"
+msgstr ""
+
+#: includes/dashboard.php:60
+msgid "Hardcover design"
+msgstr ""
+
+#: includes/dashboard.php:61
+msgid "Reading features"
+msgstr ""
+
+#: includes/dashboard.php:62
+msgid "Every setting explained"
+msgstr ""
+
+#: includes/dashboard.php:154
+#: includes/dashboard.php:286
+msgid "SoftIcon Flipbook"
+msgstr ""
+
+#: includes/dashboard.php:165
+msgid "Dashboard"
+msgstr ""
+
+#: includes/dashboard.php:167
+#: includes/dashboard.php:209
+msgid "Free vs Pro"
+msgstr ""
+
+#: includes/dashboard.php:174
+#: build/dashboard.js:1
+#: build/dashboard.js:2
 #: build/index.js:2
 msgid "Video tutorials"
 msgstr ""
 
-#: softicon-flipbook.php:61
-msgid "SoftIcon Flipbook"
+#: includes/dashboard.php:204
+msgid "Welcome"
+msgstr ""
+
+#: includes/dashboard.php:205
+msgid "Demos"
+msgstr ""
+
+#: includes/dashboard.php:208
+#: build/dashboard.js:2
+msgid "Pricing"
+msgstr ""
+
+#: includes/dashboard.php:211
+#: build/index.js:2
+msgid "Help"
+msgstr ""
+
+#: includes/dashboard.php:286
+msgid "SoftIcon Flipbook Pro"
+msgstr ""
+
+#: includes/dashboard.php:290
+msgid "The Flipbook dashboard needs JavaScript."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:74
+#: vendor/fs-lite/fs-lite.php:91
+msgid "Opt in"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:374
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:390
+msgid "This link has expired. Please opt in again from the Flipbook dashboard."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:494
+#: vendor/fs-lite/fs-lite.php:566
+msgid "Could not reach Freemius. Please try again."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:506
+msgid "Opt Out"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:508
+msgid "Opt In"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:517
+msgid "I no longer need the plugin"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:518
+msgid "I found a better plugin"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:518
+msgid "Which plugin?"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:519
+msgid "I only needed it for a short time"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:520
+msgid "It is not working"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:520
+msgid "What did not work? We would like to fix it."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:521
+msgid "I need a feature it does not have"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:521
+msgid "Which feature?"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:522
+msgid "It broke my site"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:523
+msgid "It is a temporary deactivation, I am fixing something"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:524
+msgid "Other"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:524
+msgid "Please tell us more"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:565
+msgid "Stop sending usage data to SoftIcon through Freemius? You can opt in again at any time."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:569
+msgid "Quick question before you go"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:570
+msgid "Why are you deactivating SoftIcon Flipbook? Your answer helps us make it better."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:572
+msgid "Only your answer and an anonymous site ID are sent, when the plugin is deleted. No name or email unless you opted in before."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:573
+msgid "Skip & Deactivate"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:574
+msgid "Cancel"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:575
+msgid "Submit & Deactivate"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:594
+msgid "Never miss an important update"
+msgstr ""
+
+#. translators: %s: the admin's first name or user name
+#: vendor/fs-lite/fs-lite.php:596
+#, php-format
+msgid "Hi %s! Opt in to get emails about security fixes and new features, and to share some basic site data with SoftIcon through Freemius. It helps us make Flipbook better. If you skip, the plugin works just the same."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:597
+msgid "What is shared"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:599
+msgid "Your profile"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:599
+msgid "Name and email address"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:600
+msgid "Your site"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:600
+msgid "Site address, title and language, WordPress and PHP versions"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:601
+msgid "Plugin events"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:601
+msgid "Flipbook version, activation, deactivation and uninstall"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:603
+msgid "Nothing about your posts, visitors, other plugins or themes. You can opt out at any time from the Plugins page."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:604
+msgid "Freemius privacy policy"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:608
+msgid "Allow & Continue"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:608
+msgid "Connecting…"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:608
+#: vendor/fs-lite/fs-lite.php:646
+msgid "Could not reach Freemius right now. Please try again later."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:610
+msgid "Skip"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:614
+msgid "Check your email"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:615
+msgid "We sent a confirmation email to"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:617
+msgid "Click the button in that email to finish. Until then, nothing is sent."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:618
+msgid "Not in your inbox?"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:619
+msgid "Look in your Spam or Junk folder (and Promotions in Gmail). Mark the email as \"Not spam\", then click the button in it."
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:620
+msgid "Go to the Flipbook dashboard"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:621
+msgid "Send the email again"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:624
+msgid "Powered by Freemius"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:625
+msgid "Privacy Policy"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:626
+msgid "Terms of Service"
+msgstr ""
+
+#: vendor/fs-lite/fs-lite.php:639
+msgid "Thank you! You will now hear about important Flipbook updates."
+msgstr ""
+
+#. translators: %s: email address
+#: vendor/fs-lite/fs-lite.php:643
+#, php-format
+msgid "Almost done: open the email we sent to %s and click the button in it. Not in your inbox? Look in your Spam or Junk folder and mark it as \"Not spam\"."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Flipbook Pro"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Flipbook dashboard"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Locked"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Our plugins"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Pro active"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Video tutorial"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/view.js:7
+msgid "Close"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Dismiss this notice."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "This is a Pro feature."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Turn any PDF into a book people enjoy reading"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Catalogs, magazines, menus and brochures that turn like real pages, on phones and big screens, right inside the block editor."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Create a flipbook"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "See the demos"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Watch the video tutorials"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Get started in three steps"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Add the block"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "In any page or post, click + and search for \"Flipbook\"."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Pick a PDF"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Upload one, choose it from the Media Library, or build the book from images."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Choose the look"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Classic or Hardcover, on the page or in a popup, then publish."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/dashboard.js:2
+#: build/index.js:2
+msgid "Pro"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Available in Pro"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Classic book"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "The default look: two pages side by side, one page on phones, and the full toolbar."
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Hardcover"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Pages inside a cover, with the stack of page edges, a shadow at the spine and large arrows."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Chapters and links"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "A PDF with bookmarks gets a table of contents, and the links inside it can be clicked."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Covers that open a popup"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Only the covers show on the page. A click opens the book over the page, and it loads only then."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Spring Living 2026"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Room Guide 2026"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "A button that opens a popup"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "A theme-styled button, or a plain text link, opens the book in a popup."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Open the room guide"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "These are real flipbooks, try them. Add one to any page with the Flipbook block."
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Loading…"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "one-time"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "per year"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "per month"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Unlimited websites"
+msgstr ""
+
+#: build/dashboard.js:2
+#, js-format
+msgid "%d website"
+msgid_plural "%d websites"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/dashboard.js:2
+msgid "Get Pro"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "The Pro plans could not be loaded right now. Please try again later."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "SoftIcon Flipbook Pro is coming soon."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Pay once, use it for life"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Pick your plan"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Every plan has all Pro features; pick how many websites you need."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Every free feature"
+msgstr ""
+
+#: build/dashboard.js:2
+#, js-format
+msgid "%d-day money-back guarantee."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Secure checkout by Freemius. Pro replaces the free plugin and keeps every book you made."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Compare Free and Pro"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Included"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Not included"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "In Free and Pro"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Only in Pro"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Compare"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Free vs Pro at a glance"
+msgstr ""
+
+#: build/dashboard.js:2
+#, js-format
+msgid "See what you get when you upgrade. %s features are only in Pro."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Free"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Free forever, everything you need to put books on your site."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "forever"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "You already have it"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Plans for more websites"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Feature breakdown"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Filter features"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Filter features…"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Feature"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "No features match."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Get help"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Support forum"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Tell us your WordPress version, the page with the flipbook and what you see."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Learn"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Frequently asked questions"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Source code on GitHub"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Like the plugin?"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Leave a review"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "More plugins from SoftIcon"
 msgstr ""
 
 #: build/index.js:1
@@ -105,10 +718,6 @@ msgid "Classic"
 msgstr ""
 
 #: build/index.js:2
-msgid "Hardcover"
-msgstr ""
-
-#: build/index.js:2
 msgid "Cover"
 msgstr ""
 
@@ -145,7 +754,11 @@ msgid "More plugins"
 msgstr ""
 
 #: build/index.js:2
-msgid "Help"
+msgid "Unlock with Pro"
+msgstr ""
+
+#: build/index.js:2
+msgid "Open at page"
 msgstr ""
 
 #: build/index.js:2
@@ -173,7 +786,7 @@ msgid "PDFs from your Media Library always work. A link to a PDF on another webs
 msgstr ""
 
 #: build/index.js:2
-#: build/index.js:7
+#: build/index.js:8
 msgid "Replace PDF"
 msgstr ""
 
@@ -198,7 +811,7 @@ msgid "Each image is one page. Drag them in the media window to change the order
 msgstr ""
 
 #: build/index.js:2
-#: build/index.js:7
+#: build/index.js:8
 msgid "Edit pages"
 msgstr ""
 
@@ -223,15 +836,15 @@ msgid "The first and last pages turn on their own, like a printed book."
 msgstr ""
 
 #: build/index.js:2
-msgid "Open at page"
-msgstr ""
-
-#: build/index.js:2
 msgid "The book opens at this page. A link ending in #page=5 opens it at page 5."
 msgstr ""
 
 #: build/index.js:2
 msgid "Toolbar"
+msgstr ""
+
+#: build/index.js:2
+msgid "The preview here shows only the book; the buttons work on the published page."
 msgstr ""
 
 #: build/index.js:2
@@ -251,8 +864,8 @@ msgid "Fits the book to the screen and redraws the pages sharper."
 msgstr ""
 
 #: build/index.js:2
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
 msgid "Table of contents"
 msgstr ""
 
@@ -261,8 +874,8 @@ msgid "A button with the PDF's chapters (its bookmarks), a click opens one. It s
 msgstr ""
 
 #: build/index.js:2
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
 msgid "Thumbnails"
 msgstr ""
 
@@ -279,13 +892,63 @@ msgid "Zoom buttons, pinch on phones and Ctrl + scroll on computers."
 msgstr ""
 
 #: build/index.js:2
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
+msgid "Search"
+msgstr ""
+
+#: build/index.js:2
+msgid "A search box that lists the pages with the words, a click opens the page. PDFs only."
+msgstr ""
+
+#: build/index.js:2
+msgid "Share"
+msgstr ""
+
+#: build/index.js:2
+msgid "Shares or copies a link to the page that is open."
+msgstr ""
+
+#: build/index.js:2
+#: build/index.js:8
+#: build/view.js:7
 msgid "Page turn sound"
 msgstr ""
 
 #: build/index.js:2
 msgid "Visitors can mute it from the toolbar."
+msgstr ""
+
+#: build/index.js:2
+msgid "Page buttons"
+msgstr ""
+
+#: build/index.js:2
+msgid "A button on a chosen page, such as a link or a WooCommerce product with its price, is available in Pro."
+msgstr ""
+
+#: build/index.js:2
+msgid "Lead capture"
+msgstr ""
+
+#: build/index.js:2
+msgid "Asking readers for their email after a few pages is available in Pro. The leads are saved on your site."
+msgstr ""
+
+#: build/index.js:2
+msgid "Shelf"
+msgstr ""
+
+#: build/index.js:2
+msgid "Showing many books on one shelf, each opening in a popup, is available in Pro."
+msgstr ""
+
+#: build/index.js:2
+msgid "Protection"
+msgstr ""
+
+#: build/index.js:2
+msgid "Protecting the PDF (a password, no download button, no right-click, the PDF address kept out of the page) is available in Pro."
 msgstr ""
 
 #: build/index.js:2
@@ -413,99 +1076,133 @@ msgstr ""
 msgid "Untitled"
 msgstr ""
 
+#: build/index.js:2
+#: build/view.js:1
+msgid "Search in this book"
+msgstr ""
+
+#: build/index.js:2
+#: build/view.js:1
+msgid "Searching…"
+msgstr ""
+
+#: build/index.js:3
+#: build/view.js:2
+#, js-format
+msgid "Found on %s page"
+msgid_plural "Found on %s pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:3
+#: build/view.js:2
+msgid "No pages found."
+msgstr ""
+
 #. translators: %d: page number
-#: build/index.js:4
-#: build/view.js:3
+#: build/index.js:5
+#: build/view.js:4
 #, js-format
 msgid "Page %d"
 msgstr ""
 
 #. translators: 1: visible page or pages, 2: total pages
-#: build/index.js:5
-#: build/view.js:4
+#: build/index.js:6
+#: build/view.js:5
 #, js-format
 msgid "%1$s / %2$s"
 msgstr ""
 
 #. translators: %d: page number
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
 #, js-format
 msgid "Go to page %d"
 msgstr ""
 
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
 msgid "Previous page"
 msgstr ""
 
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
 msgid "Next page"
 msgstr ""
 
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
 msgid "Go to page"
 msgstr ""
 
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
 msgid "Zoom out"
 msgstr ""
 
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
 msgid "Zoom in"
 msgstr ""
 
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
 msgid "Download PDF"
 msgstr ""
 
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
+msgid "Share this page"
+msgstr ""
+
+#: build/index.js:8
+#: build/view.js:7
 msgid "Fullscreen"
 msgstr ""
 
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
+msgid "Link copied"
+msgstr ""
+
+#: build/index.js:8
+#: build/view.js:7
+msgid "Copy this link"
+msgstr ""
+
+#: build/index.js:8
+#: build/view.js:7
 msgid "Page number"
 msgstr ""
 
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
 msgid "This PDF is on another website that does not allow it to be shown here. Upload the PDF to your Media Library instead."
 msgstr ""
 
-#: build/index.js:7
-#: build/view.js:6
+#: build/index.js:8
+#: build/view.js:7
 msgid "This flipbook could not be loaded."
 msgstr ""
 
-#: build/index.js:7
+#: build/index.js:8
 msgid "Use images instead"
 msgstr ""
 
-#: build/index.js:7
+#: build/index.js:8
 msgid "Use a PDF instead"
 msgstr ""
 
-#: build/index.js:7
+#: build/index.js:8
 msgid "New here? Watch the 36-second tutorial"
 msgstr ""
 
-#: build/index.js:7
+#: build/index.js:8
 msgid "Upload or pick the page images, in reading order."
 msgstr ""
 
-#: build/index.js:7
+#: build/index.js:8
 msgid "Upload a PDF, pick one from the Media Library or paste a link."
-msgstr ""
-
-#: build/view.js:6
-msgid "Close"
 msgstr ""
 
 #: build/block.json

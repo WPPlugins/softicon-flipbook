@@ -68,3 +68,20 @@
 .wp-block-softicon-flipbook .alfb_lb_trigger {
 	cursor: default;
 }
+
+// the free plugin's Pro notices (src/Components/Backend/ProNotice.js)
+.alfbProNotice {
+	p {
+		margin: 0 0 8px;
+		color: #50575e;
+	}
+
+	.dashicons {
+		color: #ea8a10;
+	}
+}
+
+.alfbProNoticeLink {
+	font-weight: 600;
+}
+

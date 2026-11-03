@@ -3,7 +3,7 @@
 *
 * Plugin Name: SoftIcon Flipbook – PDF Flipbook & Magazine Viewer
 * Description: Turn any PDF or set of images into a page-turning flipbook with a block editor block. Single page on phones, two-page spreads on desktop.
-* Version: 1.4.2
+* Version: 1.5.0
 * Requires at least: 6.5
 * Requires PHP: 7.1
 * Author: softiconai
@@ -18,34 +18,34 @@
 
 if ( !defined('ABSPATH') ) { exit; }
 
-if ( ! function_exists( 'alfb_fs' ) ) {
-    // Freemius SDK: optional usage opt-in only. No plans, no license or purchase screens.
+// the Freemius opt-in; also needed when WordPress deletes this copy while Pro is active
+if ( ! class_exists( 'ALFB_Flipbook\fs_lite' ) ) {
+    require_once __DIR__ . '/vendor/fs-lite/fs-lite.php';
+}
+
+if ( function_exists( 'alfb_fs' ) ) {
+    // SoftIcon Flipbook Pro (or another copy) is already loaded; activating this one switches the other off
+    register_activation_hook( __FILE__, function () {
+        foreach ( array( 'softicon-flipbook/softicon-flipbook.php', 'softicon-flipbook-pro/softicon-flipbook.php' ) as $alfb_plugin ) {
+            if ( plugin_basename( __FILE__ ) !== $alfb_plugin && is_plugin_active( $alfb_plugin ) ) {
+                deactivate_plugins( $alfb_plugin );
+            }
+        }
+    } );
+} else {
+    // Freemius: optional usage opt-in only, through the small client in vendor/fs-lite instead of the full SDK
     function alfb_fs() {
         global $alfb_fs;
 
         if ( ! isset( $alfb_fs ) ) {
-            require_once dirname( __FILE__ ) . '/vendor/freemius/start.php';
-
-            $alfb_fs = fs_dynamic_init( array(
-                'id'               => '43387',
-                'slug'             => 'softicon-flipbook',
-                'type'             => 'plugin',
-                'public_key'       => 'pk_e1f96e9b8a918f0035345996895cd',
-                'is_premium'       => false,
-                'has_addons'       => false,
-                'has_paid_plans'   => false,
-                'is_org_compliant' => true,
-                'menu'             => array(
-                    'account' => false,
-                    'addons'  => false,
-                    'contact' => false,
-                    'support' => false,
-                ),
+            $alfb_fs = new ALFB_Flipbook\fs_lite( __FILE__, array(
+                'id'         => '43387',
+                'slug'       => 'softicon-flipbook',
+                'public_key' => 'pk_e1f96e9b8a918f0035345996895cd',
+                // the Flipbook dashboard, where the opt-in card shows (the React dashboard draws it from card())
+                'page'       => 'softicon-flipbook',
+                'icon'       => plugins_url( 'assets/images/icon-128x128.png', __FILE__ ),
             ) );
-            // the opt-in screen shows the plugin's own icon instead of downloading one
-            $alfb_fs->add_filter( 'plugin_icon', function () {
-                return dirname( __FILE__ ) . '/assets/images/icon-128x128.png';
-            } );
         }
 
         return $alfb_fs;
@@ -54,50 +54,45 @@ if ( ! function_exists( 'alfb_fs' ) ) {
     alfb_fs();
     do_action( 'alfb_fs_loaded' );
 
-    // the opt-in page has no menu item, so WordPress finds no title for it (a strip_tags() notice while debugging)
-    add_action( 'current_screen', function ( $screen ) {
-        global $title;
-        if ( 'admin_page_softicon-flipbook' === $screen->id && empty( $title ) ) {
-            $title = __( 'SoftIcon Flipbook', 'softicon-flipbook' ); // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited -- the page title WordPress left empty
+    class ALFB_Flipbook{
+
+        public static $instance;
+
+        private function __construct()
+        {
+            $this->defined_constants();
+            $this->load_classes();
         }
-    } );
-}
 
-class ALFB_Flipbook{
+        public static function get_instance() {
+            if( self::$instance ) {
+                return self::$instance;
+            }
 
-    public static $instance;
-
-    private function __construct()
-    {
-        $this->defined_constants();
-        $this->load_classes();
-    }
-
-    public static function get_instance() {
-        if( self::$instance ) {
+            self::$instance = new self();
             return self::$instance;
         }
 
-        self::$instance = new self();
-        return self::$instance;
+        public function defined_constants() {
+            define('ALFB_PLUGIN_VERSION', '1.5.0');
+            define('ALFB_PLUGIN_PATH', plugin_dir_path(__FILE__));
+            define('ALFB_PLUGIN_URL', plugin_dir_url(__FILE__));
+        }
+
+        public function load_classes() {
+
+            require_once ALFB_PLUGIN_PATH . 'includes/block.php';
+            require_once ALFB_PLUGIN_PATH . 'includes/dashboard.php';
+
+            new ALFB_Flipbook\block();
+            add_action( 'rest_api_init', array( 'ALFB_Flipbook\dashboard', 'routes' ) );
+            if ( is_admin() ) {
+                new ALFB_Flipbook\dashboard();
+            }
+
+            // add-ons hook in here
+            do_action( 'alfb_loaded' );
+        }
     }
-
-    public function defined_constants() {
-        define('ALFB_PLUGIN_VERSION', '1.4.2');
-        define('ALFB_PLUGIN_PATH', plugin_dir_path(__FILE__));
-        define('ALFB_PLUGIN_URL', plugin_dir_url(__FILE__));
-    }
-
-    public function load_classes() {
-
-        require_once ALFB_PLUGIN_PATH . 'includes/block.php';
-        require_once ALFB_PLUGIN_PATH . 'includes/videos.php';
-
-        new ALFB_Flipbook\block();
-        new ALFB_Flipbook\videos();
-
-        // add-ons such as SoftIcon Flipbook Pro hook in here
-        do_action( 'alfb_loaded' );
-    }
+    ALFB_Flipbook::get_instance();
 }
-ALFB_Flipbook::get_instance();

@@ -1,5 +1,5 @@
 import './public-path';
-import Flipbook, { linkedPage } from './viewer/Flipbook';
+import Flipbook, { BOOKS, linkedBook, linkedPage } from './viewer/Flipbook';
 import Lightbox from './viewer/Lightbox';
 
 const start = el => {
@@ -32,11 +32,17 @@ const whenNear = (elements, callback) => {
 	elements.forEach(el => observer.observe(el));
 };
 
+let linked = false;
+
 const boot = () => {
-	const all = [...document.querySelectorAll('.alfb_wrapper[data-alfb], .alfb_lb[data-alfb]')];
+	// each element once, a later boot only picks up the new ones
+	const all = [...document.querySelectorAll(BOOKS)].filter(el => !el.alfbSeen);
 	if (!all.length) {
 		return;
 	}
+	all.forEach(el => {
+		el.alfbSeen = true;
+	});
 	const books = all.filter(el => !el.classList.contains('alfb_lb'));
 	const boxes = all.filter(el => el.classList.contains('alfb_lb'));
 
@@ -46,35 +52,42 @@ const boot = () => {
 	boxes.forEach(start);
 	whenNear(boxes.filter(el => el.classList.contains('alfb_lb_draw')), el => el.alfb?.cover());
 
-	// a #page=5 link: bring the first flipbook into view, it opens at that page when it starts,
-	// later links on the same page turn it there; a lightbox opens at that page
-	const first = all[0];
-	const toPage = page => {
-		if (first.alfb instanceof Lightbox) {
-			first.alfb.open(page);
+	whenNear(books, start);
+
+	// a #page=5 link (#page=5&book=2 for the second book): bring that flipbook into view, it opens at that page
+	// when it starts, later links on the same page turn it there; a lightbox opens at that page
+	if (linked) {
+		return;
+	}
+	linked = true;
+	const target = () => document.querySelectorAll(BOOKS)[linkedBook(window) - 1];
+	const toPage = (page, smooth) => {
+		const el = target();
+		if (!el) {
 			return;
 		}
-		first.scrollIntoView({ block: 'center', behavior: 'smooth' });
-		if (first.alfb?.flip) {
-			first.alfb.go(page - 1);
+		if (el.alfb instanceof Lightbox) {
+			el.alfb.open(page);
+			return;
+		}
+		el.scrollIntoView({ block: 'center', behavior: smooth ? 'smooth' : 'auto' });
+		if (el.alfb?.flip) {
+			el.alfb.go(page - 1);
 		}
 	};
 	if (linkedPage(window)) {
-		if (first.alfb instanceof Lightbox) {
-			first.alfb.open(linkedPage(window));
-		} else {
-			first.scrollIntoView({ block: 'center' });
-		}
+		toPage(linkedPage(window), false);
 	}
 	window.addEventListener('hashchange', () => {
 		const page = linkedPage(window);
 		if (page) {
-			toPage(page);
+			toPage(page, true);
 		}
 	});
-
-	whenNear(books, start);
 };
+
+// books added to the page later (the dashboard demos) start on this event
+window.addEventListener('alfb:boot', boot);
 
 if ('loading' === document.readyState) {
 	document.addEventListener('DOMContentLoaded', boot);

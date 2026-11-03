@@ -1,11 +1,30 @@
 import { __ } from '@wordpress/i18n';
+import { useEffect, useState } from '@wordpress/element';
 import { MediaUpload, MediaUploadCheck } from '@wordpress/block-editor';
 import { Button, ExternalLink, TextControl } from '@wordpress/components';
 import { FieldHead, HelpCards, Panel, Tiles, ToggleRow } from '../../../../vendor/softicon-tools/components/Panels';
 import { helpCards, pageModes, sources, videos } from '../../../../utils/options';
+import ProNotice from '../../ProNotice';
+
+// the number can be emptied while typing; it becomes a page (1 or more) when the field loses focus
+const StartPage = ({ value, onChange }) => {
+	const [text, setText] = useState(String(value));
+	useEffect(() => setText(String(value)), [value]);
+	return <TextControl type='number' min={1} label={__('Open at page', 'softicon-flipbook')} hideLabelFromVision value={text}
+		onChange={val => {
+			setText(val);
+			if (parseInt(val, 10) >= 1) {
+				onChange(parseInt(val, 10));
+			}
+		}}
+		onBlur={() => setText(String(value))} __nextHasNoMarginBottom />;
+};
+
+// set by includes/block.php
+const editorInfo = window.alfbEditor || {};
 
 const General = ({ attributes, setAttributes, onSelectPdf, onSelectImages }) => {
-	const { source, pdfId, pdfUrl, images, pageMode, showCover, startPage, showDownload, showFullscreen, showZoom, showThumbnails, showContents, showLinks, flipSound } = attributes;
+	const { source, pdfId, pdfUrl, images, pageMode, showCover, startPage, showDownload, showFullscreen, showZoom, showThumbnails, showContents, showLinks, showSearch, showShare, flipSound } = attributes;
 	const set = key => val => setAttributes({ [key]: val });
 	const fileName = (() => {
 		const name = pdfUrl ? pdfUrl.split('/').pop().split('?')[0] : '';
@@ -54,11 +73,13 @@ const General = ({ attributes, setAttributes, onSelectPdf, onSelectImages }) => 
 
 			<div>
 				<FieldHead label={__('Open at page', 'softicon-flipbook')} tip={__('The book opens at this page. A link ending in #page=5 opens it at page 5.', 'softicon-flipbook')} />
-				<TextControl type='number' min={1} label={__('Open at page', 'softicon-flipbook')} hideLabelFromVision value={startPage} onChange={val => setAttributes({ startPage: Math.max(1, parseInt(val, 10) || 1) })} __nextHasNoMarginBottom />
+				<StartPage value={startPage} onChange={val => setAttributes({ startPage: val })} />
 			</div>
 		</Panel>
 
 		<Panel id='toolbar' title={__('Toolbar', 'softicon-flipbook')}>
+			<p className='alfbHelp'>{__('The preview here shows only the book; the buttons work on the published page.', 'softicon-flipbook')}</p>
+
 			{'pdf' === source && <ToggleRow label={__('Download button', 'softicon-flipbook')} tip={__('Lets visitors save the PDF.', 'softicon-flipbook')} checked={showDownload} onChange={set('showDownload')} />}
 
 			<ToggleRow label={__('Fullscreen button', 'softicon-flipbook')} tip={__('Fits the book to the screen and redraws the pages sharper.', 'softicon-flipbook')} checked={showFullscreen} onChange={set('showFullscreen')} />
@@ -69,8 +90,28 @@ const General = ({ attributes, setAttributes, onSelectPdf, onSelectImages }) => 
 
 			<ToggleRow label={__('Zoom', 'softicon-flipbook')} tip={__('Zoom buttons, pinch on phones and Ctrl + scroll on computers.', 'softicon-flipbook')} checked={showZoom} onChange={set('showZoom')} />
 
+			{'pdf' === source && <ToggleRow label={__('Search', 'softicon-flipbook')} tip={__('A search box that lists the pages with the words, a click opens the page. PDFs only.', 'softicon-flipbook')} checked={showSearch} onChange={set('showSearch')} />}
+
+			<ToggleRow label={__('Share', 'softicon-flipbook')} tip={__('Shares or copies a link to the page that is open.', 'softicon-flipbook')} checked={showShare} onChange={set('showShare')} />
+
 			<ToggleRow label={__('Page turn sound', 'softicon-flipbook')} tip={__('Visitors can mute it from the toolbar.', 'softicon-flipbook')} checked={flipSound} onChange={set('flipSound')} />
 		</Panel>
+
+		{/* the Pro settings of this block, shown as notices only: the code is in Pro, which replaces these panels */}
+		{!editorInfo.pro && <>
+			<Panel id='buttons' title={__('Page buttons', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
+				<ProNotice href={editorInfo.pricing} text={__('A button on a chosen page, such as a link or a WooCommerce product with its price, is available in Pro.', 'softicon-flipbook')} />
+			</Panel>
+			<Panel id='leads' title={__('Lead capture', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
+				<ProNotice href={editorInfo.pricing} text={__('Asking readers for their email after a few pages is available in Pro. The leads are saved on your site.', 'softicon-flipbook')} />
+			</Panel>
+			<Panel id='shelf' title={__('Shelf', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
+				<ProNotice href={editorInfo.pricing} text={__('Showing many books on one shelf, each opening in a popup, is available in Pro.', 'softicon-flipbook')} />
+			</Panel>
+			<Panel id='protect' title={__('Protection', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
+				<ProNotice href={editorInfo.pricing} text={__('Protecting the PDF (a password, no download button, no right-click, the PDF address kept out of the page) is available in Pro.', 'softicon-flipbook')} />
+			</Panel>
+		</>}
 	</>;
 };
 
