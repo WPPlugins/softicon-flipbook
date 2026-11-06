@@ -8,10 +8,12 @@ class dashboard {
     const PAGE     = 'softicon-flipbook';
     const PLAYLIST = 'https://www.youtube.com/playlist?list=PLJEAefIarF4g';
     const CACHE    = 'alfb_freemius';
+    // the review request: when a published flipbook was first seen, and the person's answer
+    const REVIEW   = 'alfb_review';
 
     public function __construct()
     {
-        add_action('admin_menu', array( $this, 'menu' ));
+        add_action('admin_menu', array( $this, 'menu' ), 9); // before WordPress adds All Flipbooks under it
         add_action('admin_enqueue_scripts', array( $this, 'enqueue_assets' ));
         add_filter('plugin_action_links_' . plugin_basename( ALFB_PLUGIN_PATH . 'softicon-flipbook.php' ), array( $this, 'action_links' ));
         add_filter('plugin_row_meta', array( $this, 'row_meta' ), 10, 2);
@@ -51,16 +53,27 @@ class dashboard {
         return null;
     }
 
-    // the tutorials; a click plays one in a popup on the dashboard
+    // the tutorials; a click plays one in a popup on the dashboard. Free shows what Pro adds in one video, Pro each Pro feature
     public static function videos() {
-        return array(
+        $videos = array(
             'https://www.youtube.com/watch?v=5geq69DXoN8' => __('Overview in one minute', 'softicon-flipbook'),
             'https://www.youtube.com/watch?v=KGP_xpi8NGo' => __('Add a flipbook', 'softicon-flipbook'),
             'https://www.youtube.com/watch?v=XBJuUV9HpkA' => __('Lightbox: covers that open a popup', 'softicon-flipbook'),
             'https://www.youtube.com/watch?v=qqQeZQkX5ms' => __('Hardcover design', 'softicon-flipbook'),
             'https://www.youtube.com/watch?v=1J7wCaUvugc' => __('Reading features', 'softicon-flipbook'),
             'https://www.youtube.com/watch?v=H9IxgIocY68' => __('Every setting explained', 'softicon-flipbook'),
+            'https://www.youtube.com/watch?v=slQlR4GTghg' => __('Shortcode: the Classic Editor and Elementor', 'softicon-flipbook'),
+            'https://www.youtube.com/watch?v=LtCj7-J2qXI' => __('Pro: every Pro feature in one minute', 'softicon-flipbook'),
         );
+        if ( self::is_pro() ) {
+            $videos += array(
+                'https://www.youtube.com/watch?v=9UY2KNYzkGk' => __('Pro: a shelf of books', 'softicon-flipbook'),
+                'https://www.youtube.com/watch?v=fS5RMGkPQXk' => __('Pro: page buttons', 'softicon-flipbook'),
+                'https://www.youtube.com/watch?v=GxbrW_pyAdA' => __('Pro: lead capture', 'softicon-flipbook'),
+                'https://www.youtube.com/watch?v=5UNgRO22s_Q' => __('Pro: protection and password', 'softicon-flipbook'),
+            );
+        }
+        return $videos;
     }
 
     /* ----- plans, features and prices, all set in Freemius ----- */
@@ -159,6 +172,8 @@ class dashboard {
             'dashicons-book-alt',
             58
         );
+        // with All Flipbooks under it (includes/shortcode.php) the menu needs its own first item
+        add_submenu_page( self::PAGE, __('SoftIcon Flipbook', 'softicon-flipbook'), __('Dashboard', 'softicon-flipbook'), 'manage_options', self::PAGE, array( $this, 'render' ) );
     }
 
     public function action_links( $links ) {
@@ -235,12 +250,14 @@ class dashboard {
             'icon'    => ALFB_PLUGIN_URL . 'assets/images/icon-128x128.png',
             'videos'  => $videos,
             'notice'  => method_exists( alfb_fs(), 'notice' ) ? alfb_fs()->notice() : null,
+            'review'  => self::review(),
             // Pro without a license: these tabs open the "this is a Pro feature" popup instead
             'locked'     => self::locked(),
             'lockedTabs' => self::locked() ? array_values( (array) apply_filters( 'alfb_dashboard_locked_tabs', array() ) ) : array(),
             'activate'   => self::locked() ? esc_url_raw( (string) apply_filters( 'alfb_activate_url', '' ) ) : '',
             'urls'    => array(
-                'newPage'  => admin_url( 'post-new.php?post_type=page' ),
+                // a new page that starts with a flipbook of the demo PDF (src/index.js)
+                'newPage'  => admin_url( 'post-new.php?post_type=page&alfb_start=1' ),
                 // the sample PDFs the Demos tab shows
                 'demo'     => ALFB_PLUGIN_URL . 'assets/demo/',
                 'playlist' => self::PLAYLIST,
@@ -259,6 +276,56 @@ class dashboard {
             'callback'            => array( __CLASS__, 'plans' ),
             'permission_callback' => $admin,
         ) );
+        register_rest_route( 'alfb/v1', '/dashboard/review', array(
+            'methods'             => 'POST',
+            'callback'            => array( __CLASS__, 'review_answer' ),
+            'permission_callback' => $admin,
+            'args'                => array(
+                'answer' => array( 'required' => true, 'enum' => array( 'later', 'done' ) ),
+            ),
+        ) );
+    }
+
+    // a short review request on this dashboard only: 3 days after a published flipbook is first seen, until
+    // the person reviews, says they did, or asks again later (30 days)
+    public static function review() {
+        if ( ! current_user_can( 'manage_options' ) ) {
+            return null;
+        }
+        $review = wp_parse_args( get_option( self::REVIEW, array() ), array( 'since' => 0, 'checked' => 0, 'later' => 0, 'done' => false ) );
+        if ( $review['done'] || $review['later'] > time() ) {
+            return null;
+        }
+        // a published page or post with the block, looked for at most once a day until one is found
+        if ( ! $review['since'] && $review['checked'] < time() - DAY_IN_SECONDS ) {
+            $found = new \WP_Query( array(
+                'post_type'      => 'any',
+                'post_status'    => 'publish',
+                's'              => 'wp:softicon/flipbook',
+                'sentence'       => true,
+                'posts_per_page' => 1,
+                'fields'         => 'ids',
+                'no_found_rows'  => true,
+            ) );
+            $review['checked'] = time();
+            $review['since']   = $found->posts ? time() : 0;
+            update_option( self::REVIEW, $review, false );
+        }
+        if ( ! $review['since'] || $review['since'] > time() - 3 * DAY_IN_SECONDS ) {
+            return null;
+        }
+        return array( 'url' => 'https://wordpress.org/support/plugin/softicon-flipbook/reviews/#new-post' );
+    }
+
+    public static function review_answer( $request ) {
+        $review = wp_parse_args( get_option( self::REVIEW, array() ), array( 'since' => 0, 'checked' => 0, 'later' => 0, 'done' => false ) );
+        if ( 'done' === $request->get_param( 'answer' ) ) {
+            $review['done'] = true;
+        } else {
+            $review['later'] = time() + 30 * DAY_IN_SECONDS;
+        }
+        update_option( self::REVIEW, $review, false );
+        return rest_ensure_response( array( 'ok' => true ) );
     }
 
     // the Pricing and Free vs Pro tabs: the plans from Freemius and what the checkout needs;
@@ -270,7 +337,8 @@ class dashboard {
         $data['checkout'] = ! $product ? null : array(
             'product' => $product[0],
             'key'     => $product[1],
-            'image'   => ALFB_PLUGIN_URL . 'assets/images/icon-128x128.png',
+            // no image: the checkout shows the product icon set in Freemius (a remote image address is not
+            // allowed in a WordPress.org plugin, and the site's own address is not sent)
             'base'    => 'https://checkout.freemius.com/plugin/' . $product[0] . '/',
         );
         return rest_ensure_response( $data );

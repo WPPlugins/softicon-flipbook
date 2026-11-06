@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: SoftIcon Flipbook – PDF Flipbook & Magazine Viewer 1.5.0\n"
+"Project-Id-Version: SoftIcon Flipbook – PDF Flipbook & Magazine Viewer 1.5.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/softicon-flipbook\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-03T03:20:57+00:00\n"
+"POT-Creation-Date: 2026-11-06T05:58:50+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: softicon-flipbook\n"
@@ -42,7 +42,8 @@ msgid "Read the flipbook"
 msgstr ""
 
 #: build/render.php:58
-#: includes/dashboard.php:155
+#: includes/dashboard.php:168
+#: includes/shortcode.php:32
 #: build/dashboard.js:1
 #: build/index.js:8
 #: build/view.js:7
@@ -53,75 +54,142 @@ msgstr ""
 msgid "Open the PDF"
 msgstr ""
 
-#: includes/dashboard.php:57
+#: includes/dashboard.php:59
 msgid "Overview in one minute"
 msgstr ""
 
-#: includes/dashboard.php:58
+#: includes/dashboard.php:60
+#: includes/shortcode.php:33
+#: includes/shortcode.php:34
 msgid "Add a flipbook"
 msgstr ""
 
-#: includes/dashboard.php:59
+#: includes/dashboard.php:61
 msgid "Lightbox: covers that open a popup"
 msgstr ""
 
-#: includes/dashboard.php:60
+#: includes/dashboard.php:62
 msgid "Hardcover design"
 msgstr ""
 
-#: includes/dashboard.php:61
+#: includes/dashboard.php:63
 msgid "Reading features"
 msgstr ""
 
-#: includes/dashboard.php:62
+#: includes/dashboard.php:64
 msgid "Every setting explained"
 msgstr ""
 
-#: includes/dashboard.php:154
-#: includes/dashboard.php:286
-msgid "SoftIcon Flipbook"
+#: includes/dashboard.php:65
+msgid "Shortcode: the Classic Editor and Elementor"
 msgstr ""
 
-#: includes/dashboard.php:165
-msgid "Dashboard"
+#: includes/dashboard.php:66
+msgid "Pro: every Pro feature in one minute"
+msgstr ""
+
+#: includes/dashboard.php:70
+msgid "Pro: a shelf of books"
+msgstr ""
+
+#: includes/dashboard.php:71
+msgid "Pro: page buttons"
+msgstr ""
+
+#: includes/dashboard.php:72
+msgid "Pro: lead capture"
+msgstr ""
+
+#: includes/dashboard.php:73
+msgid "Pro: protection and password"
 msgstr ""
 
 #: includes/dashboard.php:167
-#: includes/dashboard.php:209
+#: includes/dashboard.php:176
+#: includes/dashboard.php:354
+msgid "SoftIcon Flipbook"
+msgstr ""
+
+#: includes/dashboard.php:176
+#: includes/dashboard.php:180
+msgid "Dashboard"
+msgstr ""
+
+#: includes/dashboard.php:182
+#: includes/dashboard.php:224
 msgid "Free vs Pro"
 msgstr ""
 
-#: includes/dashboard.php:174
+#: includes/dashboard.php:189
 #: build/dashboard.js:1
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 #: build/index.js:2
 msgid "Video tutorials"
 msgstr ""
 
-#: includes/dashboard.php:204
+#: includes/dashboard.php:219
 msgid "Welcome"
 msgstr ""
 
-#: includes/dashboard.php:205
+#: includes/dashboard.php:220
 msgid "Demos"
 msgstr ""
 
-#: includes/dashboard.php:208
-#: build/dashboard.js:2
+#: includes/dashboard.php:223
+#: build/dashboard.js:3
 msgid "Pricing"
 msgstr ""
 
-#: includes/dashboard.php:211
+#: includes/dashboard.php:226
 #: build/index.js:2
 msgid "Help"
 msgstr ""
 
-#: includes/dashboard.php:286
+#: includes/dashboard.php:354
 msgid "SoftIcon Flipbook Pro"
 msgstr ""
 
-#: includes/dashboard.php:290
+#: includes/dashboard.php:358
 msgid "The Flipbook dashboard needs JavaScript."
+msgstr ""
+
+#: includes/shortcode.php:31
+msgid "Flipbooks"
+msgstr ""
+
+#: includes/shortcode.php:35
+msgid "Edit flipbook"
+msgstr ""
+
+#: includes/shortcode.php:36
+msgid "All Flipbooks"
+msgstr ""
+
+#: includes/shortcode.php:37
+msgid "No flipbooks yet."
+msgstr ""
+
+#: includes/shortcode.php:38
+msgid "No flipbooks in the trash."
+msgstr ""
+
+#: includes/shortcode.php:39
+msgid "Search flipbooks"
+msgstr ""
+
+#: includes/shortcode.php:79
+#: includes/shortcode.php:84
+#: build/index.js:2
+msgid "Shortcode"
+msgstr ""
+
+#: includes/shortcode.php:84
+msgid "Click to copy"
+msgstr ""
+
+#: includes/shortcode.php:94
+#: build/index.js:2
+msgid "Copied"
 msgstr ""
 
 #: vendor/fs-lite/fs-lite.php:74
@@ -377,6 +445,27 @@ msgid "Dismiss this notice."
 msgstr ""
 
 #: build/dashboard.js:1
+msgid "Enjoying SoftIcon Flipbook?"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "A quick review on WordPress.org helps other people find it, and it means a lot to our small team."
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+msgid "Leave a review"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Maybe later"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "I already did"
+msgstr ""
+
+#: build/dashboard.js:1
 msgid "This is a Pro feature."
 msgstr ""
 
@@ -433,7 +522,7 @@ msgid "Something went wrong. Please try again."
 msgstr ""
 
 #: build/dashboard.js:1
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 #: build/index.js:2
 msgid "Pro"
 msgstr ""
@@ -504,171 +593,287 @@ msgid "Loading…"
 msgstr ""
 
 #: build/dashboard.js:1
-msgid "one-time"
+#: build/index.js:2
+msgid "General"
 msgstr ""
 
 #: build/dashboard.js:1
-msgid "per year"
+#: build/index.js:2
+msgid "Style"
 msgstr ""
 
 #: build/dashboard.js:1
-msgid "per month"
+#: build/index.js:2
+msgid "Auto"
 msgstr ""
 
 #: build/dashboard.js:1
-msgid "Unlimited websites"
+#: build/index.js:2
+msgid "Two pages"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "One page"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "PDF file"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Images"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Classic"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Cover"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Button"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Text link"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Left"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Center"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Right"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Get support"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Rate Flipbook"
+msgstr ""
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "More plugins"
+msgstr ""
+
+#: build/dashboard.js:1
+msgid "Try Pro without risk"
 msgstr ""
 
 #: build/dashboard.js:2
+#, js-format
+msgid "If Pro is not right for you, tell us within %d days and you get all your money back, no questions asked."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "If Pro is not right for you, tell us and we will make it right."
+msgstr ""
+
+#: build/dashboard.js:2
+#, js-format
+msgid "Any problem or question? Email us at %s, a real person from our team will help you."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "We build SoftIcon Flipbook for the people who use it, and your satisfaction comes first."
+msgstr ""
+
+#: build/dashboard.js:2
+#, js-format
+msgid "%d-day money-back guarantee"
+msgstr ""
+
+#: build/dashboard.js:2
+#, js-format
+msgid "Questions? %s"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "one-time"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "per year"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "per month"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Unlimited websites"
+msgstr ""
+
+#: build/dashboard.js:3
 #, js-format
 msgid "%d website"
 msgid_plural "%d websites"
 msgstr[0] ""
 msgstr[1] ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Get Pro"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "The Pro plans could not be loaded right now. Please try again later."
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "SoftIcon Flipbook Pro is coming soon."
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
+msgid "Every Pro feature in one minute"
+msgstr ""
+
+#: build/dashboard.js:3
+msgid "Watch every Pro feature in one minute"
+msgstr ""
+
+#: build/dashboard.js:3
 msgid "Pay once, use it for life"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Pick your plan"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Every plan has all Pro features; pick how many websites you need."
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Every free feature"
 msgstr ""
 
-#: build/dashboard.js:2
-#, js-format
-msgid "%d-day money-back guarantee."
-msgstr ""
-
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Secure checkout by Freemius. Pro replaces the free plugin and keeps every book you made."
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Compare Free and Pro"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Included"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Not included"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "In Free and Pro"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Only in Pro"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Compare"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Free vs Pro at a glance"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 #, js-format
 msgid "See what you get when you upgrade. %s features are only in Pro."
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Free"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Free forever, everything you need to put books on your site."
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "forever"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "You already have it"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Plans for more websites"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Feature breakdown"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Filter features"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Filter features…"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Feature"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "No features match."
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Get help"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Support forum"
 msgstr ""
 
-#: build/dashboard.js:2
-msgid "Tell us your WordPress version, the page with the flipbook and what you see."
+#: build/dashboard.js:3
+msgid "Free or Pro, we are glad to help with any problem, and a real person reads every email. Tell us your WordPress version, the page with the flipbook and what you see."
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Learn"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Frequently asked questions"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Source code on GitHub"
 msgstr ""
 
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "Like the plugin?"
 msgstr ""
 
-#: build/dashboard.js:2
-msgid "Leave a review"
-msgstr ""
-
-#: build/dashboard.js:2
+#: build/dashboard.js:3
 msgid "More plugins from SoftIcon"
 msgstr ""
 
@@ -686,79 +891,27 @@ msgid "(opens in a new tab)"
 msgstr ""
 
 #: build/index.js:2
-msgid "General"
-msgstr ""
-
-#: build/index.js:2
-msgid "Style"
-msgstr ""
-
-#: build/index.js:2
-msgid "Auto"
-msgstr ""
-
-#: build/index.js:2
-msgid "Two pages"
-msgstr ""
-
-#: build/index.js:2
-msgid "One page"
-msgstr ""
-
-#: build/index.js:2
-msgid "PDF file"
-msgstr ""
-
-#: build/index.js:2
-msgid "Images"
-msgstr ""
-
-#: build/index.js:2
-msgid "Classic"
-msgstr ""
-
-#: build/index.js:2
-msgid "Cover"
-msgstr ""
-
-#: build/index.js:2
-msgid "Button"
-msgstr ""
-
-#: build/index.js:2
-msgid "Text link"
-msgstr ""
-
-#: build/index.js:2
-msgid "Left"
-msgstr ""
-
-#: build/index.js:2
-msgid "Center"
-msgstr ""
-
-#: build/index.js:2
-msgid "Right"
-msgstr ""
-
-#: build/index.js:2
-msgid "Get support"
-msgstr ""
-
-#: build/index.js:2
-msgid "Rate Flipbook"
-msgstr ""
-
-#: build/index.js:2
-msgid "More plugins"
-msgstr ""
-
-#: build/index.js:2
 msgid "Unlock with Pro"
 msgstr ""
 
 #: build/index.js:2
 msgid "Open at page"
+msgstr ""
+
+#: build/index.js:2
+msgid "Paste it in the Classic Editor, Elementor or any page builder to show this flipbook there."
+msgstr ""
+
+#: build/index.js:2
+msgid "Copy"
+msgstr ""
+
+#: build/index.js:2
+msgid "It shows the flipbook once it is published."
+msgstr ""
+
+#: build/index.js:2
+msgid "Where to paste it: the Classic Editor, Elementor and more"
 msgstr ""
 
 #: build/index.js:2
@@ -928,11 +1081,19 @@ msgid "A button on a chosen page, such as a link or a WooCommerce product with i
 msgstr ""
 
 #: build/index.js:2
+msgid "Watch page buttons in 45 seconds"
+msgstr ""
+
+#: build/index.js:2
 msgid "Lead capture"
 msgstr ""
 
 #: build/index.js:2
 msgid "Asking readers for their email after a few pages is available in Pro. The leads are saved on your site."
+msgstr ""
+
+#: build/index.js:2
+msgid "Watch lead capture in 45 seconds"
 msgstr ""
 
 #: build/index.js:2
@@ -944,11 +1105,19 @@ msgid "Showing many books on one shelf, each opening in a popup, is available in
 msgstr ""
 
 #: build/index.js:2
+msgid "Watch the shelf in 45 seconds"
+msgstr ""
+
+#: build/index.js:2
 msgid "Protection"
 msgstr ""
 
 #: build/index.js:2
 msgid "Protecting the PDF (a password, no download button, no right-click, the PDF address kept out of the page) is available in Pro."
+msgstr ""
+
+#: build/index.js:2
+msgid "Watch protection in 40 seconds"
 msgstr ""
 
 #: build/index.js:2

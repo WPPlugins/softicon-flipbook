@@ -1,6 +1,7 @@
 import { __ } from '@wordpress/i18n';
 import { useEffect, useState } from '@wordpress/element';
 import { MediaUpload, MediaUploadCheck } from '@wordpress/block-editor';
+import { useSelect } from '@wordpress/data';
 import { Button, ExternalLink, TextControl } from '@wordpress/components';
 import { FieldHead, HelpCards, Panel, Tiles, ToggleRow } from '../../../../vendor/softicon-tools/components/Panels';
 import { helpCards, pageModes, sources, videos } from '../../../../utils/options';
@@ -23,6 +24,44 @@ const StartPage = ({ value, onChange }) => {
 // set by includes/block.php
 const editorInfo = window.alfbEditor || {};
 
+// a flipbook under Flipbook → All Flipbooks (includes/shortcode.php): its shortcode, for the Classic Editor and page builders
+const Shortcode = () => {
+	const [copied, setCopied] = useState(false);
+	const { type, id, published } = useSelect(select => {
+		const editor = select('core/editor');
+		return { type: editor?.getCurrentPostType(), id: editor?.getCurrentPostId(), published: 'publish' === editor?.getEditedPostAttribute('status') };
+	}, []);
+	if ('alfb_book' !== type || !id) {
+		return null;
+	}
+	const code = `[softicon_flipbook id="${id}"]`;
+	const copy = event => {
+		const input = event.currentTarget.previousElementSibling;
+		const done = () => {
+			setCopied(true);
+			setTimeout(() => setCopied(false), 1600);
+		};
+		if (window.navigator.clipboard && window.isSecureContext) {
+			window.navigator.clipboard.writeText(code).then(done);
+			return;
+		}
+		// http sites have no clipboard API
+		input.select();
+		if (input.ownerDocument.execCommand('copy')) {
+			done();
+		}
+	};
+	return <div className='alfbShortcode'>
+		<FieldHead label={__('Shortcode', 'softicon-flipbook')} tip={__('Paste it in the Classic Editor, Elementor or any page builder to show this flipbook there.', 'softicon-flipbook')} />
+		<div className='alfbShortcodeRow'>
+			<input type='text' readOnly value={code} onFocus={event => event.target.select()} aria-label={__('Shortcode', 'softicon-flipbook')} />
+			<Button variant='secondary' onClick={copy}>{copied ? __('Copied', 'softicon-flipbook') : __('Copy', 'softicon-flipbook')}</Button>
+		</div>
+		{!published && <p className='alfbHelp'>{__('It shows the flipbook once it is published.', 'softicon-flipbook')}</p>}
+		<p className='alfbHelp'><ExternalLink href={videos.shortcode}>{__('Where to paste it: the Classic Editor, Elementor and more', 'softicon-flipbook')}</ExternalLink></p>
+	</div>;
+};
+
 const General = ({ attributes, setAttributes, onSelectPdf, onSelectImages }) => {
 	const { source, pdfId, pdfUrl, images, pageMode, showCover, startPage, showDownload, showFullscreen, showZoom, showThumbnails, showContents, showLinks, showSearch, showShare, flipSound } = attributes;
 	const set = key => val => setAttributes({ [key]: val });
@@ -41,6 +80,7 @@ const General = ({ attributes, setAttributes, onSelectPdf, onSelectImages }) => 
 			<HelpCards cards={helpCards} />
 			<p className='alfbHelp'><ExternalLink href={videos.settings}>{__('Every setting explained, in 2 minutes', 'softicon-flipbook')}</ExternalLink></p>
 			<p className='alfbHelp'>{__('Email:', 'softicon-flipbook')} <a href='mailto:softiconai@gmail.com'>softiconai@gmail.com</a></p>
+			<Shortcode />
 		</Panel>
 
 		<Panel id='source' title={__('Source', 'softicon-flipbook')}>
@@ -101,15 +141,19 @@ const General = ({ attributes, setAttributes, onSelectPdf, onSelectImages }) => 
 		{!editorInfo.pro && <>
 			<Panel id='buttons' title={__('Page buttons', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
 				<ProNotice href={editorInfo.pricing} text={__('A button on a chosen page, such as a link or a WooCommerce product with its price, is available in Pro.', 'softicon-flipbook')} />
+				<p className='alfbHelp'><ExternalLink href={videos.buttons}>{__('Watch page buttons in 45 seconds', 'softicon-flipbook')}</ExternalLink></p>
 			</Panel>
 			<Panel id='leads' title={__('Lead capture', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
 				<ProNotice href={editorInfo.pricing} text={__('Asking readers for their email after a few pages is available in Pro. The leads are saved on your site.', 'softicon-flipbook')} />
+				<p className='alfbHelp'><ExternalLink href={videos.leads}>{__('Watch lead capture in 45 seconds', 'softicon-flipbook')}</ExternalLink></p>
 			</Panel>
 			<Panel id='shelf' title={__('Shelf', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
 				<ProNotice href={editorInfo.pricing} text={__('Showing many books on one shelf, each opening in a popup, is available in Pro.', 'softicon-flipbook')} />
+				<p className='alfbHelp'><ExternalLink href={videos.shelf}>{__('Watch the shelf in 45 seconds', 'softicon-flipbook')}</ExternalLink></p>
 			</Panel>
 			<Panel id='protect' title={__('Protection', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
 				<ProNotice href={editorInfo.pricing} text={__('Protecting the PDF (a password, no download button, no right-click, the PDF address kept out of the page) is available in Pro.', 'softicon-flipbook')} />
+				<p className='alfbHelp'><ExternalLink href={videos.protect}>{__('Watch protection in 40 seconds', 'softicon-flipbook')}</ExternalLink></p>
 			</Panel>
 		</>}
 	</>;

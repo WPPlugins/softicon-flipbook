@@ -56,8 +56,13 @@
 	display: flex;
 	flex: 1;
 	flex-wrap: wrap;
-	gap: 4px 20px;
+	gap: 4px 16px;
 	align-self: stretch;
+}
+
+/* nine tabs (Pro without a license) need the room of "Our plugins"; the Help tab links there too */
+.alfb-dash-head:has(.alfb-dash-tabs > a:nth-child(9)) .alfb-dash-more {
+	display: none;
 }
 
 .alfb-dash-tabs a {
@@ -106,6 +111,13 @@
 .alfb-pro-on {
 	color: var(--alfb-teal);
 	font-weight: 600;
+}
+
+/* no WordPress focus ring after a mouse click; the keyboard still gets the ring below */
+.alfb-dash a:focus:not(:focus-visible),
+.alfb-dash button:focus:not(:focus-visible) {
+	outline: none;
+	box-shadow: none;
 }
 
 .alfb-dash-tabs a:focus-visible,
@@ -841,9 +853,11 @@
 	color: #b32d2e;
 }
 
-.alfb-notice {
-	max-width: 1000px;
-	margin: 0 auto 20px;
+/* notices on the dashboard line up with the cards below them */
+.alfb-dash .alfb-notice {
+	max-width: none;
+	margin: 0 0 20px;
+	box-sizing: border-box;
 }
 
 /* SoftIcon Flipbook Pro without a license */
@@ -914,4 +928,61 @@
 	background: none;
 	color: #646970;
 	cursor: pointer;
+}
+
+/* buying without risk (src/dashboard/Pricing.js) */
+.alfb-guarantee {
+	display: flex;
+	gap: 18px;
+	max-width: 760px;
+	margin: 28px auto 18px;
+	padding: 22px 26px;
+	border-left: 4px solid var(--alfb-teal);
+}
+
+.alfb-guarantee > .dashicons {
+	flex: none;
+	width: 40px;
+	height: 40px;
+	color: var(--alfb-teal);
+	font-size: 40px;
+}
+
+.alfb-guarantee h3 {
+	margin: 2px 0 8px;
+	font-size: 17px;
+}
+
+.alfb-guarantee p {
+	margin: 0 0 6px;
+	color: #3c434a;
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.alfb-guarantee .alfb-guarantee-why {
+	margin: 10px 0 0;
+	color: #50575e;
+	font-style: italic;
+}
+
+.alfb-promise {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 4px;
+	margin-top: 18px;
+}
+
+.alfb-promise .dashicons {
+	color: var(--alfb-teal);
+}
+
+/* the review request (src/dashboard/App.js) */
+.alfb-review-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
 }

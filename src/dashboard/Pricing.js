@@ -4,8 +4,38 @@ import { __, _n, sprintf } from '@wordpress/i18n';
 import { Checkout } from '@freemius/checkout';
 import { useApi } from './api';
 import Status from './Status';
+import VideoLink from './VideoLink';
+import { videos } from '../utils/options';
 
 const symbols = { usd: '$', eur: '€', gbp: '£', aud: 'A$', cad: 'C$' };
+
+// where people write for help, a refund or anything else
+const SUPPORT = 'softiconai@gmail.com';
+const mail = <a href={'mailto:' + SUPPORT} />;
+
+// buying without risk: the money-back days set in Freemius, a person to write to, and why we care
+const Guarantee = ({ days }) => <div className='alfb-card alfb-guarantee'>
+	<span className='dashicons dashicons-shield' aria-hidden='true' />
+	<div>
+		<h3>{__('Try Pro without risk', 'softicon-flipbook')}</h3>
+		<p>{days > 0
+			/* translators: %d: number of days */
+			? sprintf(__('If Pro is not right for you, tell us within %d days and you get all your money back, no questions asked.', 'softicon-flipbook'), days)
+			: __('If Pro is not right for you, tell us and we will make it right.', 'softicon-flipbook')}</p>
+		{/* translators: %s: email address */}
+		<p>{createInterpolateElement(sprintf(__('Any problem or question? Email us at %s, a real person from our team will help you.', 'softicon-flipbook'), '<a>' + SUPPORT + '</a>'), { a: mail })}</p>
+		<p className='alfb-guarantee-why'>{__('We build SoftIcon Flipbook for the people who use it, and your satisfaction comes first.', 'softicon-flipbook')}</p>
+	</div>
+</div>;
+
+// the short version under a Get Pro button
+const MoneyBack = ({ days }) => <p className='alfb-note alfb-promise'>
+	<span className='dashicons dashicons-shield' aria-hidden='true' />
+	{/* translators: %d: number of days */}
+	{days > 0 && sprintf(__('%d-day money-back guarantee', 'softicon-flipbook'), days) + ' · '}
+	{/* translators: %s: email address */}
+	{createInterpolateElement(sprintf(__('Questions? %s', 'softicon-flipbook'), '<a>' + SUPPORT + '</a>'), { a: mail })}
+</p>;
 
 const cycles = () => ({
 	lifetime: __('one-time', 'softicon-flipbook'),
@@ -33,7 +63,7 @@ const ProButton = ({ checkout, plan, price, className }) => {
 		}
 		event.preventDefault();
 		try {
-			new Checkout({ product_id: checkout.product, plan_id: plan.id, public_key: checkout.key, image: checkout.image })
+			new Checkout({ product_id: checkout.product, plan_id: plan.id, public_key: checkout.key })
 				.open({ licenses: price.licenses, billing_cycle: price.cycle });
 		} catch (error) {
 			window.open(href, '_blank', 'noopener');
@@ -58,7 +88,12 @@ const Intro = ({ eyebrow, title, children }) => <div className='alfb-intro'>
 
 const usePlans = () => useApi('/alfb/v1/dashboard/plans');
 
-export const Pricing = () => {
+// every Pro feature in one minute, played in the dashboard's popup
+const ProVideo = ({ play }) => <p><VideoLink url={videos.pro} title={__('Every Pro feature in one minute', 'softicon-flipbook')} play={play}>
+	<span className='dashicons dashicons-video-alt3' aria-hidden='true' /> {__('Watch every Pro feature in one minute', 'softicon-flipbook')}
+</VideoLink></p>;
+
+export const Pricing = ({ play }) => {
 	const { data, error, loading } = usePlans();
 	if (loading || error) {
 		return <Status error={error} />;
@@ -69,6 +104,7 @@ export const Pricing = () => {
 	return <>
 		<Intro eyebrow={__('Pricing', 'softicon-flipbook')} title={once ? __('Pay once, use it for life', 'softicon-flipbook') : __('Pick your plan', 'softicon-flipbook')}>
 			<p>{__('Every plan has all Pro features; pick how many websites you need.', 'softicon-flipbook')}</p>
+			<ProVideo play={play} />
 		</Intro>
 
 		{plan ? <div className='alfb-plans alfb-plans-3'>
@@ -85,9 +121,9 @@ export const Pricing = () => {
 			</div>)}
 		</div> : <NoPlans data={data} />}
 
+		{plan && <Guarantee days={data.money_back} />}
+
 		<p className='alfb-note'>
-			{/* translators: %d: number of days */}
-			{data.money_back > 0 && sprintf(__('%d-day money-back guarantee.', 'softicon-flipbook'), data.money_back) + ' '}
 			{__('Secure checkout by Freemius. Pro replaces the free plugin and keeps every book you made.', 'softicon-flipbook')}{' '}
 			<a href='#/compare'>{__('Compare Free and Pro', 'softicon-flipbook')}</a>
 		</p>
@@ -99,7 +135,7 @@ const Mark = ({ yes }) => <span className={'alfb-mark ' + (yes ? 'is-yes' : 'is-
 	<span className='screen-reader-text'>{yes ? __('Included', 'softicon-flipbook') : __('Not included', 'softicon-flipbook')}</span>
 </span>;
 
-export const Compare = () => {
+export const Compare = ({ play }) => {
 	const { data, error, loading } = usePlans();
 	const [filter, setFilter] = useState('');
 	if (loading || error) {
@@ -122,6 +158,7 @@ export const Compare = () => {
 				{/* translators: %s: number of features */}
 				{createInterpolateElement(sprintf(__('See what you get when you upgrade. %s features are only in Pro.', 'softicon-flipbook'), '<strong>' + data.pro_only.length.toLocaleString() + '</strong>'), { strong: <strong /> })}
 			</p>}
+			<ProVideo play={play} />
 		</Intro>
 
 		<div className='alfb-plans'>
@@ -141,6 +178,8 @@ export const Compare = () => {
 				{plan.prices.length > 1 && <a className='alfb-more-plans' href='#/pricing'>{__('Plans for more websites', 'softicon-flipbook')}</a>}
 			</div>}
 		</div>
+
+		{plan && <MoneyBack days={data.money_back} />}
 
 		{!plan && <NoPlans data={data} />}
 
