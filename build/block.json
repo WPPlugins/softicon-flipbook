@@ -43,17 +43,57 @@
       "type": "number",
       "default": 1
     },
+    "startWith": {
+      "type": "string",
+      "default": "book"
+    },
+    "bookTitle": {
+      "type": "string",
+      "default": ""
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": false
+    },
+    "autoplaySeconds": {
+      "type": "number",
+      "default": 4
+    },
+    "autoplayLoop": {
+      "type": "boolean",
+      "default": true
+    },
+    "rtl": {
+      "type": "boolean",
+      "default": false
+    },
     "maxHeight": {
       "type": "number",
       "default": 700
+    },
+    "maxHeightTablet": {
+      "type": "number",
+      "default": 0
+    },
+    "maxHeightPhone": {
+      "type": "number",
+      "default": 0
     },
     "showDownload": {
       "type": "boolean",
       "default": true
     },
+    "showPrint": {
+      "type": "boolean",
+      "default": false
+    },
     "showFullscreen": {
       "type": "boolean",
       "default": true
+    },
+    "phoneFullscreen": {
+      "type": "boolean",
+      "default": false
     },
     "showZoom": {
       "type": "boolean",
@@ -94,6 +134,10 @@
     "flipSound": {
       "type": "boolean",
       "default": true
+    },
+    "theme": {
+      "type": "string",
+      "default": "light"
     },
     "bgColor": {
       "type": "string",
