@@ -35,7 +35,20 @@
       "type": "string",
       "default": "auto"
     },
+    "viewMode": {
+      "type": "string",
+      "enum": [
+        "flip",
+        "scroll",
+        "phone"
+      ],
+      "default": "flip"
+    },
     "showCover": {
+      "type": "boolean",
+      "default": true
+    },
+    "pageHint": {
       "type": "boolean",
       "default": true
     },
@@ -87,6 +100,14 @@
       "type": "boolean",
       "default": false
     },
+    "showFirstLast": {
+      "type": "boolean",
+      "default": false
+    },
+    "showSeek": {
+      "type": "boolean",
+      "default": false
+    },
     "showFullscreen": {
       "type": "boolean",
       "default": true
@@ -106,6 +127,10 @@
     "showContents": {
       "type": "boolean",
       "default": true
+    },
+    "toc": {
+      "type": "array",
+      "default": []
     },
     "showLinks": {
       "type": "boolean",
@@ -174,6 +199,28 @@
     "lightboxAlign": {
       "type": "string",
       "default": "center"
+    },
+    "lightboxSize": {
+      "type": "string",
+      "enum": [
+        "full",
+        "large",
+        "medium"
+      ],
+      "default": "full"
+    },
+    "lightboxBackdrop": {
+      "type": "string",
+      "enum": [
+        "dark",
+        "light",
+        "blur"
+      ],
+      "default": "dark"
+    },
+    "lightboxNofollow": {
+      "type": "boolean",
+      "default": false
     }
   },
   "supports": {

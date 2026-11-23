@@ -158,8 +158,10 @@ class block {
             'images'         => 'images' === $source ? self::images( $attributes ) : array(),
             'pageMode'       => $mode,
             'bookStyle'      => $style,
+            'viewMode'       => isset( $attributes['viewMode'] ) && in_array( $attributes['viewMode'], array( 'scroll', 'phone' ), true ) ? $attributes['viewMode'] : 'flip',
             'sideArrows'     => ! empty( $attributes['sideArrows'] ),
             'showCover'      => ! isset( $attributes['showCover'] ) || (bool) $attributes['showCover'],
+            'pageHint'       => ! isset( $attributes['pageHint'] ) || (bool) $attributes['pageHint'],
             'startPage'      => isset( $attributes['startPage'] ) ? max( 1, absint( $attributes['startPage'] ) ) : 1,
             'theme'          => isset( $attributes['theme'] ) && in_array( $attributes['theme'], array( 'dark', 'auto' ), true ) ? $attributes['theme'] : 'light',
             'startWith'      => isset( $attributes['startWith'] ) && in_array( $attributes['startWith'], array( 'thumbnails', 'contents' ), true ) ? $attributes['startWith'] : 'book',
@@ -175,17 +177,35 @@ class block {
             'maxHeightPhone'  => ! empty( $attributes['maxHeightPhone'] ) ? min( 2000, max( 200, absint( $attributes['maxHeightPhone'] ) ) ) : 0,
             'showDownload'   => ! isset( $attributes['showDownload'] ) || (bool) $attributes['showDownload'],
             'showPrint'      => ! empty( $attributes['showPrint'] ),
+            'showFirstLast'  => ! empty( $attributes['showFirstLast'] ),
+            'showSeek'       => ! empty( $attributes['showSeek'] ),
             'showFullscreen' => ! isset( $attributes['showFullscreen'] ) || (bool) $attributes['showFullscreen'],
             'showZoom'       => ! isset( $attributes['showZoom'] ) || (bool) $attributes['showZoom'],
             'showThumbnails' => ! isset( $attributes['showThumbnails'] ) || (bool) $attributes['showThumbnails'],
             'showContents'   => ! isset( $attributes['showContents'] ) || (bool) $attributes['showContents'],
+            'toc'            => self::toc( $attributes ),
             'showLinks'      => ! isset( $attributes['showLinks'] ) || (bool) $attributes['showLinks'],
             'showSearch'     => ! isset( $attributes['showSearch'] ) || (bool) $attributes['showSearch'],
             'showShare'      => ! empty( $attributes['showShare'] ),
             'flipSound'      => ! isset( $attributes['flipSound'] ) || (bool) $attributes['flipSound'],
+            'lightboxSize'     => isset( $attributes['lightboxSize'] ) && in_array( $attributes['lightboxSize'], array( 'large', 'medium' ), true ) ? $attributes['lightboxSize'] : 'full',
+            'lightboxBackdrop' => isset( $attributes['lightboxBackdrop'] ) && in_array( $attributes['lightboxBackdrop'], array( 'light', 'blur' ), true ) ? $attributes['lightboxBackdrop'] : 'dark',
         );
 
         return apply_filters( 'alfb_config', $config, $attributes );
+    }
+
+    // the book's own table of contents: entries with a title and a page, at most 200 (ownToc in src/utils/functions.js)
+    public static function toc( $attributes ) {
+        $toc = array();
+        foreach ( isset( $attributes['toc'] ) && is_array( $attributes['toc'] ) ? $attributes['toc'] : array() as $entry ) {
+            $title = is_array( $entry ) && isset( $entry['title'] ) && is_string( $entry['title'] ) ? mb_substr( trim( sanitize_text_field( $entry['title'] ) ), 0, 200 ) : '';
+            $page  = is_array( $entry ) && isset( $entry['page'] ) ? absint( $entry['page'] ) : 0;
+            if ( '' !== $title && $page >= 1 && count( $toc ) < 200 ) {
+                $toc[] = array( 'title' => $title, 'page' => $page );
+            }
+        }
+        return $toc;
     }
 
     // what opens the lightbox; the cover is the chosen image, else WordPress's preview of the PDF
@@ -222,6 +242,7 @@ class block {
             'text'    => $text,
             'image'   => $image,
             'alt'     => $alt,
+            'rel'     => empty( $attributes['lightboxNofollow'] ) ? '' : ' rel="nofollow"',
             'width'   => isset( $attributes['lightboxWidth'] ) ? min( 600, max( 120, absint( $attributes['lightboxWidth'] ) ) ) : 260,
             // without JavaScript the trigger still opens the PDF or the first page, unless an add-on protects it
             'href'    => ! empty( $config['protect'] ) ? '#' : ( 'pdf' === $config['source'] ? $config['pdf'] : $config['images'][0]['url'] ),

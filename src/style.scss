@@ -94,9 +94,28 @@
 		margin: 0 auto;
 	}
 
+	// scroll mode (viewer/ScrollView.js): the pages one under the other in a box as tall as the book
+	.alfb_book.alfb_scroll {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 12px;
+		box-sizing: border-box;
+		padding: 0 0 4px;
+		overflow-y: auto;
+		scrollbar-gutter: stable;
+		clip-path: none;
+
+		.alfb_page {
+			flex: none;
+			box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+		}
+	}
+
 	// one page at a time, page-flip turns a page back from one page width left of the book; drawn only inside
 	// the book's own sides it slides in from the edge (room above and below stays for the shadows)
-	&.alfb_portrait .alfb_book {
+	&.alfb_portrait .alfb_book:not(.alfb_scroll) {
 		clip-path: inset(-60px 0);
 	}
 
@@ -153,6 +172,75 @@
 		display: flex;
 		align-items: center;
 		gap: 4px;
+	}
+
+	// the page slider, a row of its own above the buttons (Flipbook.js seekBar)
+	.alfb_seek {
+		display: flex;
+		flex: 1 1 100%;
+		align-items: center;
+		height: 20px;
+
+		input[type="range"] {
+			flex: 1;
+			width: 100%;
+			height: 20px;
+			min-height: 0;
+			margin: 0;
+			padding: 0;
+			border: 0;
+			background: transparent;
+			box-shadow: none;
+			cursor: pointer;
+			appearance: none;
+
+			// the pages read so far filled in (--alfb-seek from Flipbook.js), from the right in a right to left book
+			--alfb-seek-fill: linear-gradient(to var(--alfb-seek-to, right), currentColor var(--alfb-seek, 0%), rgba(127, 127, 127, 0.35) var(--alfb-seek, 0%));
+
+			&::-webkit-slider-runnable-track {
+				height: 4px;
+				border-radius: 2px;
+				background: var(--alfb-seek-fill);
+			}
+
+			&::-moz-range-track {
+				height: 4px;
+				border-radius: 2px;
+				background: var(--alfb-seek-fill);
+			}
+
+			&::-webkit-slider-thumb {
+				width: 14px;
+				height: 14px;
+				margin-top: -5px;
+				border: 0;
+				border-radius: 50%;
+				background: currentColor;
+				appearance: none;
+			}
+
+			&::-moz-range-thumb {
+				width: 14px;
+				height: 14px;
+				border: 0;
+				border-radius: 50%;
+				background: currentColor;
+			}
+
+			// the ring on the thumb: browsers also count a mouse drag on a slider as keyboard focus
+			&:focus,
+			&:focus-visible {
+				outline: none;
+			}
+
+			&:focus-visible::-webkit-slider-thumb {
+				box-shadow: 0 0 0 4px rgba(127, 127, 127, 0.45);
+			}
+
+			&:focus-visible::-moz-range-thumb {
+				box-shadow: 0 0 0 4px rgba(127, 127, 127, 0.45);
+			}
+		}
 	}
 
 	.alfb_counter {
@@ -581,6 +669,101 @@
 		.alfb_share_pinterest::before { background: #e60023; opacity: 1; }
 	}
 
+	// the ? key's list of shortcuts, over the book (Flipbook.js showKeys)
+	.alfb_keys {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		z-index: 5;
+		box-sizing: border-box;
+		width: min(340px, calc(100% - 24px));
+		max-height: calc(100% - 24px);
+		overflow: auto;
+		padding: 16px 18px;
+		border-radius: 10px;
+		color: #1e1e1e;
+		background: #fff;
+		box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+		font-size: 14px;
+		transform: translate(-50%, -50%);
+
+		&:focus {
+			outline: none;
+		}
+
+		dl {
+			display: grid;
+			grid-template-columns: max-content 1fr;
+			gap: 8px 14px;
+			margin: 0;
+		}
+
+		dt,
+		dd {
+			margin: 0;
+		}
+
+		// the keys keep their own height when the text beside them takes two lines
+		dt {
+			display: flex;
+			align-items: flex-start;
+			gap: 4px;
+		}
+
+		dd {
+			padding-top: 2px;
+		}
+
+		// a key on the keyboard, and a button that does the same (reset against theme button styles)
+		.alfb_key {
+			min-width: 26px;
+			height: auto;
+			min-height: 0;
+			margin: 0;
+			padding: 2px 7px;
+			border: 1px solid #c3c4c7;
+			border-bottom-width: 2px;
+			border-radius: 4px;
+			color: #1e1e1e;
+			background: #f6f7f7;
+			box-shadow: none;
+			font-family: inherit;
+			font-size: 12px;
+			font-weight: 400;
+			letter-spacing: normal;
+			line-height: 1.5;
+			text-align: center;
+			text-transform: none;
+			cursor: pointer;
+
+			&:hover,
+			&:focus-visible {
+				border-color: #8c8f94;
+				background: #fff;
+			}
+
+			&:active {
+				border-bottom-width: 1px;
+				transform: translateY(1px);
+			}
+		}
+	}
+
+	.alfb_keys_title {
+		margin: 0 28px 12px 0;
+		font-weight: 600;
+	}
+
+	.alfb_btn.alfb_keys_close {
+		position: absolute;
+		top: 8px;
+		right: 8px;
+		width: 28px;
+		height: 28px;
+		font-size: 20px;
+		line-height: 1;
+	}
+
 	.alfb_toast {
 		position: absolute;
 		right: 12px;
@@ -861,6 +1044,35 @@ html.alfb_lb_open {
 		background: rgba(14, 14, 16, 0.95);
 	}
 
+	// Behind the book: a light screen, or the page itself blurred (the close button follows)
+	&.alfb_backdrop_light {
+		color: #1e1e1e;
+
+		&::backdrop {
+			background: rgba(246, 247, 247, 0.96);
+		}
+
+		.alfb_dialog_close {
+			color: #1e1e1e;
+		}
+
+		// the book's controls dark on the light screen, the same as an inline book's
+		.alfb_wrapper:not(.alfb_has_bg) {
+			--alfb-bg: #f0f0f1;
+			--alfb-bar-color: #1e1e1e;
+
+			.alfb_spinner {
+				border-color: rgba(0, 0, 0, 0.12);
+				border-top-color: rgba(0, 0, 0, 0.6);
+			}
+		}
+	}
+
+	&.alfb_backdrop_blur::backdrop {
+		background: rgba(14, 14, 16, 0.45);
+		backdrop-filter: blur(10px);
+	}
+
 	.alfb_dialog_close {
 		position: absolute;
 		top: 8px;
@@ -964,4 +1176,44 @@ html.alfb_lb_open {
 	position: absolute;
 	left: 0;
 	top: 0;
+}
+
+// Skip the flipbook (Flipbook.js skipLink), just before the book: hidden until it has the keyboard focus,
+// then a dark button above the book
+.alfb_skip {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+
+	// a block of its own, so the theme's content column places it like the book
+	&:focus {
+		position: static;
+		display: block;
+		width: fit-content;
+		height: auto;
+		margin-bottom: 8px;
+		padding: 8px 14px;
+		border-radius: 6px;
+		color: #fff;
+		background: #1e1e1e;
+		font-size: 14px;
+		text-decoration: none;
+		clip-path: none;
+		outline: 2px solid #1e1e1e;
+		outline-offset: 2px;
+	}
+}
+
+// readers who ask their device for less motion (the page turn itself is in Flipbook.js)
+@media (prefers-reduced-motion: reduce) {
+	.alfb_wrapper {
+		.alfb_board,
+		.alfb_edge,
+		.alfb_gutter {
+			transition: none;
+		}
+	}
 }

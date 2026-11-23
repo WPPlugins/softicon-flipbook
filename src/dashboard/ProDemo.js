@@ -123,11 +123,13 @@ const DefaultsDemo = ({ config }) => {
 };
 
 const SettingsDemo = () => {
-	const [values, setValues] = useState({ analytics: true, skipEditors: true, leadEmail: false });
+	const [values, setValues] = useState({ analytics: true, skipEditors: true, leadEmail: false, takeOver: true, gaEvents: false });
 	const rows = [
 		['analytics', __('Count opens and pages read', 'softicon-flipbook'), __('Reading analytics for every book. Nothing personal is stored and no cookies are set.', 'softicon-flipbook')],
 		['skipEditors', __('Do not count logged-in editors', 'softicon-flipbook'), __('Your own visits while you work on the site are left out.', 'softicon-flipbook')],
-		['leadEmail', __('Email me each new lead', 'softicon-flipbook'), __('Sent to the site admin email.', 'softicon-flipbook')]
+		['leadEmail', __('Email me each new lead', 'softicon-flipbook'), __('Sent to the site admin email.', 'softicon-flipbook')],
+		['takeOver', __('Show other plugins\' flipbooks', 'softicon-flipbook'), __('Switching from DearFlip, 3D FlipBook, Real3D, Flipa, TNC or PDF Embedder: once it is deactivated, its books in your posts show as SoftIcon flipbooks.', 'softicon-flipbook')],
+		['gaEvents', __('Send events to Google Analytics', 'softicon-flipbook'), __('When the site already has Google Analytics or Tag Manager: opens, pages read, finished books and downloads.', 'softicon-flipbook')]
 	];
 	return <>
 		{rows.map(([name, label, help]) => <div className='alfb-try-setting' key={name}>
