@@ -532,7 +532,10 @@
 
 .alfbSourceFileText {
 	display: flex;
+	flex: 1 1 0;
 	flex-direction: column;
+	// no width from its text: a long name without spaces (a Google Drive id) would widen the whole sidebar
+	width: 0;
 	min-width: 0;
 
 	strong {
@@ -700,5 +703,34 @@
 
 	> :first-child {
 		grid-column: 1 / -1;
+	}
+}
+
+// "Any link" in the editor: a note in place of the cover, button or link
+.alfb_lb_note {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 16px 20px;
+	border: 1px dashed currentColor;
+	border-radius: 8px;
+	font-size: 14px;
+	line-height: 1.5;
+
+	code {
+		font-size: 13px;
+	}
+}
+
+// a panel's tag (Pro, New) at the right of its title, beside the arrow
+.siPanel > .components-panel__body-title .components-panel__body-toggle:has(.siBadge) {
+	padding-right: 100px;
+
+	.siBadge {
+		position: absolute;
+		top: 50%;
+		right: 48px;
+		margin: 0;
+		transform: translateY(-50%);
 	}
 }

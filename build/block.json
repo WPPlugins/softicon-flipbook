@@ -56,6 +56,14 @@
       "type": "number",
       "default": 1
     },
+    "pageOffset": {
+      "type": "number",
+      "default": 0
+    },
+    "pageUrl": {
+      "type": "boolean",
+      "default": false
+    },
     "startWith": {
       "type": "string",
       "default": "book"
@@ -91,6 +99,10 @@
     "maxHeightPhone": {
       "type": "number",
       "default": 0
+    },
+    "fitWidth": {
+      "type": "boolean",
+      "default": false
     },
     "showDownload": {
       "type": "boolean",
@@ -141,6 +153,14 @@
       "default": true
     },
     "showShare": {
+      "type": "boolean",
+      "default": false
+    },
+    "showSpread": {
+      "type": "boolean",
+      "default": false
+    },
+    "showTheme": {
       "type": "boolean",
       "default": false
     },
@@ -219,6 +239,14 @@
       "default": "dark"
     },
     "lightboxNofollow": {
+      "type": "boolean",
+      "default": false
+    },
+    "lightboxAnchor": {
+      "type": "string",
+      "default": ""
+    },
+    "lightboxFullscreen": {
       "type": "boolean",
       "default": false
     }
