@@ -4,7 +4,7 @@ Tags: flipbook, pdf flipbook, flip book, pdf viewer, pdf embed
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.1
-Stable tag: 1.10.0
+Stable tag: 1.11.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -18,7 +18,7 @@ Turn any PDF or set of images into a page-turning flipbook with a block editor b
 
 https://www.youtube.com/watch?v=5geq69DXoN8
 
-Video tutorials: [what's new in 30 seconds](https://www.youtube.com/watch?v=9o7efHaG-YM&list=PLJEAefIarF4g), [every new option, step by step](https://www.youtube.com/watch?v=A_lgGx9x3Ew&list=PLJEAefIarF4g), [the 30-second promo](https://www.youtube.com/watch?v=Oj9sHOZbb3A&list=PLJEAefIarF4g), [every setting explained](https://www.youtube.com/watch?v=H9IxgIocY68&list=PLJEAefIarF4g), [add a flipbook](https://www.youtube.com/watch?v=KGP_xpi8NGo&list=PLJEAefIarF4g), [the Hardcover design](https://www.youtube.com/watch?v=qqQeZQkX5ms&list=PLJEAefIarF4g) and [reading features](https://www.youtube.com/watch?v=1J7wCaUvugc&list=PLJEAefIarF4g) and [the lightbox](https://www.youtube.com/watch?v=XBJuUV9HpkA&list=PLJEAefIarF4g) and [the shortcode for the Classic Editor and Elementor](https://www.youtube.com/watch?v=slQlR4GTghg&list=PLJEAefIarF4g) and [autoplay](https://www.youtube.com/watch?v=bkuMUupI92Y&list=PLJEAefIarF4g) and [right to left and fullscreen on phones](https://www.youtube.com/watch?v=MzZs4jJInFA&list=PLJEAefIarF4g), or watch the [whole playlist](https://www.youtube.com/playlist?list=PLJEAefIarF4g).
+Video tutorials: [what's new in 30 seconds](https://www.youtube.com/watch?v=9o7efHaG-YM&list=PLJEAefIarF4g), [every new option, step by step](https://www.youtube.com/watch?v=A_lgGx9x3Ew&list=PLJEAefIarF4g), [the 30-second promo](https://www.youtube.com/watch?v=Oj9sHOZbb3A&list=PLJEAefIarF4g), [every setting explained](https://www.youtube.com/watch?v=H9IxgIocY68&list=PLJEAefIarF4g), [add a flipbook](https://www.youtube.com/watch?v=KGP_xpi8NGo&list=PLJEAefIarF4g), [the Hardcover design](https://www.youtube.com/watch?v=qqQeZQkX5ms&list=PLJEAefIarF4g) and [reading features](https://www.youtube.com/watch?v=1J7wCaUvugc&list=PLJEAefIarF4g) and [the lightbox](https://www.youtube.com/watch?v=XBJuUV9HpkA&list=PLJEAefIarF4g) and [the shortcode for the Classic Editor and Elementor](https://www.youtube.com/watch?v=slQlR4GTghg&list=PLJEAefIarF4g) and [autoplay](https://www.youtube.com/watch?v=bkuMUupI92Y&list=PLJEAefIarF4g) and [right to left and fullscreen on phones](https://www.youtube.com/watch?v=MzZs4jJInFA&list=PLJEAefIarF4g) and [the plugin in 12 languages](https://www.youtube.com/watch?v=GFwM7UV59NA&list=PLJEAefIarF4g), or watch the [whole playlist](https://www.youtube.com/playlist?list=PLJEAefIarF4g).
 
 = Why choose SoftIcon Flipbook? =
 
@@ -67,12 +67,13 @@ Video tutorials: [what's new in 30 seconds](https://www.youtube.com/watch?v=9o7e
 * Light, Dark or Auto theme (dark when the reader's device is), and colors for background, toolbar and icons
 * Wide and full width alignment
 * Flipbooks with a shortcode, such as `[softicon_flipbook id="123"]`, for the Classic Editor, Elementor and other page builders
+* Your language: the Flipbook dashboard, the block's settings and the reader's toolbar, menus and messages come in 12 languages (Spanish, German, French, Portuguese (Brazil), Italian, Japanese, Dutch, Russian, Turkish, Polish, Bengali and Arabic) and follow your site's language ([watch it in a minute](https://www.youtube.com/watch?v=GFwM7UV59NA&list=PLJEAefIarF4g))
 
 = SoftIcon Flipbook Pro =
 
 Everything above stays free, with no limits on books or pages. SoftIcon Flipbook Pro is a separate plugin for sites that want more from their books:
 
-* **Shelf of books** – show many books on a wooden shelf; a click on a cover opens that book in a popup. [Watch the shelf](https://www.youtube.com/watch?v=9UY2KNYzkGk&list=PLJEAefIarF4g).
+* **Shelf of books** – show many books on a wooden shelf; a click on a cover opens that book in a popup. The Room style puts them in a lit bookcase: a click pulls a book out, turns it and opens it. [Watch the shelf](https://www.youtube.com/watch?v=9UY2KNYzkGk&list=PLJEAefIarF4g) and [the Room style](https://www.youtube.com/watch?v=esGMJ8md4HA&list=PLJEAefIarF4g).
 * **Lead capture** – ask readers for their name and email after the pages you choose. Leads are saved on your site, with CSV download and an email for each new lead. [Watch lead capture](https://www.youtube.com/watch?v=GxbrW_pyAdA&list=PLJEAefIarF4g).
 * **Reading analytics** – opens and downloads per book, the most read pages and a daily chart, with a CSV export and no cookies. [Watch reading analytics](https://www.youtube.com/watch?v=ET4JXhOO-2s&list=PLJEAefIarF4g).
 * **PDF protection** – no download button, no right-click saving, and the PDF address kept out of the page.
@@ -84,6 +85,7 @@ Everything above stays free, with no limits on books or pages. SoftIcon Flipbook
 * **PDF from a custom field** – each post shows the PDF in its own Meta Box or ACF field, so one flipbook in a template, a Query Loop or a shortcode shows every post's book.
 * **Bookmarks** – readers mark pages with one click and find them again in a small list with page pictures, saved in their own browser.
 * **Selectable text** – readers select and copy the words of the PDF.
+* **Site defaults** – set the toolbar, size, colors, branding, watermark and more once for every flipbook, with a live preview; a book can still change any setting for itself.
 * **Preview and paywall** – readers who are not logged in, or have not bought a WooCommerce product, read a short preview, then a card to log in or buy. The whole PDF never reaches them.
 * **Text version for search engines** – the PDF's words under the book, so search engines and screen readers can read it.
 * **PDF for phones** – a lighter copy of the PDF that phones open, so big books load fast on mobile data.
@@ -102,7 +104,8 @@ Everything above stays free, with no limits on books or pages. SoftIcon Flipbook
 * **Sound in hotspots** – an MP3 or other audio link plays in a small player over the page, and stops when the page turns.
 * **PDF links as flipbooks** – one switch in Manage → Settings opens every link to a PDF on your site as a flipbook in a popup.
 * **Google Drive PDFs in your Media Library** – paste a Drive share link and the PDF is copied to your Media Library once, so the book loads from your own site.
-* **PDFs from Google Drive and other websites** – a Google Drive link, a Media Library kept on Google Drive by another plugin, or a PDF on a website that does not allow other sites to show it is read through your own site, which keeps a copy for a week.
+* **PDFs from Google Drive and other websites** – a Google Drive link, a Media Library kept on Google Drive by another plugin, or a PDF on a website that does not allow other sites to show it is read through your own site, which keeps a copy for a week. [Watch Google Drive PDFs](https://www.youtube.com/watch?v=VgHloxZaF0w&list=PLJEAefIarF4g).
+* **The book in each reader's language** – add a PDF for each language: readers get the one in their browser's language, a toolbar button switches, and their choice is kept for every book. No translated PDF? A Translate button shows the open pages' words in the reader's language beside the book (Chrome translates them on the reader's own device; other browsers get a Google Translate link). [Watch the book in each reader's language](https://www.youtube.com/watch?v=pznoAE3-JzQ&list=PLJEAefIarF4g).
 
 See [every Pro feature in one minute](https://www.youtube.com/watch?v=LtCj7-J2qXI&list=PLJEAefIarF4g).
 
@@ -246,6 +249,11 @@ Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipboo
 9. The Flipbook dashboard with live demos, video tutorials and help.
 
 == Changelog ==
+
+= 1.11.0 =
+* New: the plugin in 12 languages: Spanish, German, French, Portuguese (Brazil), Italian, Japanese, Dutch, Russian, Turkish, Polish, Bengali and Arabic. The Flipbook dashboard, the block's settings and the reader's toolbar, menus and messages follow your site's language (Settings → General → Site Language). A WordPress.org language pack, when there is one, still comes first.
+* New: a notice in the Shelf panel for the Pro Room style (the books in a lit bookcase; a click pulls a book out, turns it and opens it), with its video.
+* New: short videos where you need them: PDFs from Google Drive (under Insert from URL), the plugin in your language (Help panel), and new tutorials on the dashboard.
 
 = 1.10.0 =
 * New: open the popup from any link. Under Open with in the Display panel, choose Any link: nothing shows on the page, and a menu item, a theme button or a link in your text to #name opens the book, as does an address that ends in #name.
@@ -400,6 +408,9 @@ Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipboo
 * First release.
 
 == Upgrade Notice ==
+
+= 1.11.0 =
+SoftIcon Flipbook now speaks 12 languages and follows your site's language, plus short videos in the block. Your flipbooks don't change.
 
 = 1.10.0 =
 Open the popup from any link or a menu, full screen popups, Fit the width, page numbers like the printed book, the page in the address, and one-or-two pages and colors buttons for readers. Your flipbooks don't change.

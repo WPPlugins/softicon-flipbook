@@ -1,0 +1,3038 @@
+# Bengali (Bangladesh) translation of SoftIcon Flipbook.
+msgid ""
+msgstr ""
+"Project-Id-Version: SoftIcon Flipbook\n"
+"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Last-Translator: SoftIcon\n"
+"Language-Team: SoftIcon\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: softicon-flipbook\n"
+
+#. Plugin Name of the plugin
+#: softicon-flipbook.php
+msgid "SoftIcon Flipbook – PDF Flipbook & Magazine Viewer"
+msgstr "SoftIcon Flipbook – PDF ফ্লিপবুক ও ম্যাগাজিন ভিউয়ার"
+
+#. Description of the plugin
+#: softicon-flipbook.php
+msgid "Turn any PDF or set of images into a page-turning flipbook with a block editor block. Single page on phones, two-page spreads on desktop."
+msgstr "ব্লক এডিটরের একটি ব্লক দিয়ে যেকোনো PDF বা একগুচ্ছ ছবিকে পাতা উল্টানো ফ্লিপবুকে পরিণত করুন। ফোনে এক পাতা, ডেস্কটপে পাশাপাশি দুই পাতা।"
+
+#. Author of the plugin
+#: softicon-flipbook.php
+msgid "softiconai"
+msgstr "softiconai"
+
+#. Author URI of the plugin
+#: softicon-flipbook.php
+msgid "https://profiles.wordpress.org/softiconai/"
+msgstr "https://profiles.wordpress.org/softiconai/"
+
+#: build/render.php:24
+#: build/dashboard.js:3
+#: build/index.js:6
+#: build/index.js:18
+msgid "Read the flipbook"
+msgstr "ফ্লিপবুকটি পড়ুন"
+
+#: build/render.php:70
+#: includes/dashboard.php:184
+#: includes/shortcode.php:40
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/index.js:18
+#: build/view.js:13
+msgid "Flipbook"
+msgstr "Flipbook"
+
+#: build/render.php:78
+msgid "Open the PDF"
+msgstr "PDF খুলুন"
+
+#: includes/black-friday.php:35
+#: includes/dashboard.php:183
+#: includes/dashboard.php:192
+#: includes/dashboard.php:452
+msgid "SoftIcon Flipbook"
+msgstr "SoftIcon Flipbook"
+
+#: includes/black-friday.php:39
+msgid "Shelf of books"
+msgstr "বইয়ের তাক"
+
+#: includes/black-friday.php:39
+#: build/dashboard.js:10
+#: build/index.js:6
+msgid "Lead capture"
+msgstr "লিড সংগ্রহ"
+
+#: includes/black-friday.php:39
+#: build/dashboard.js:10
+msgid "Reading analytics"
+msgstr "পড়ার অ্যানালিটিক্স"
+
+#: includes/black-friday.php:39
+msgid "PDF protection"
+msgstr "PDF সুরক্ষা"
+
+#. translators: %s: the discount, e.g. 40%
+#: includes/black-friday.php:51
+#, php-format
+msgid "Black Friday: Save %s!"
+msgstr "ব্ল্যাক ফ্রাইডে: %s সাশ্রয় করুন!"
+
+#. translators: 1: plugin name, 2: the discount, e.g. 40%
+#: includes/black-friday.php:91
+#, php-format
+msgid "%1$s's Biggest Black Friday Sale is Live – %2$s OFF!"
+msgstr "%1$s-এর সবচেয়ে বড় ব্ল্যাক ফ্রাইডে সেল চলছে – %2$s ছাড়!"
+
+#. translators: 1: plugin name, 2: the discount, 3: the coupon code
+#: includes/black-friday.php:95
+#, php-format
+msgid "The biggest deal of the year: get %1$s Pro at %2$s off until 5 December with code %3$s, and unlock every Pro feature at the lowest price of the year."
+msgstr "বছরের সেরা অফার: 5 ডিসেম্বর পর্যন্ত %3$s কোড দিয়ে %1$s Pro নিন %2$s ছাড়ে, আর বছরের সবচেয়ে কম দামে সব Pro ফিচার চালু করুন।"
+
+#: includes/black-friday.php:97
+msgid "Unlock PRO Features →"
+msgstr "PRO ফিচারগুলো আনলক করুন →"
+
+#: includes/black-friday.php:100
+msgid "Pro features"
+msgstr "Pro ফিচার"
+
+#: includes/black-friday.php:102
+msgid "And much more →"
+msgstr "আরও অনেক কিছু →"
+
+#: includes/black-friday.php:104
+msgid "Dismiss"
+msgstr "উপেক্ষা করুন"
+
+#: includes/dashboard.php:59
+msgid "Overview in one minute"
+msgstr "এক মিনিটে পরিচিতি"
+
+#: includes/dashboard.php:60
+#: includes/shortcode.php:41
+#: includes/shortcode.php:42
+#: build/dashboard.js:3
+msgid "Add a flipbook"
+msgstr "ফ্লিপবুক যোগ করুন"
+
+#: includes/dashboard.php:61
+msgid "Lightbox: covers that open a popup"
+msgstr "পপআপ: প্রচ্ছদে ক্লিক করলে পপআপ খোলে"
+
+#: includes/dashboard.php:62
+msgid "Hardcover design"
+msgstr "হার্ডকভার ডিজাইন"
+
+#: includes/dashboard.php:63
+msgid "Reading features"
+msgstr "পড়ার সুবিধাসমূহ"
+
+#: includes/dashboard.php:64
+#: build/index.js:6
+msgid "What's new: every new option, step by step"
+msgstr "নতুন যা এসেছে: প্রতিটি নতুন অপশন, ধাপে ধাপে"
+
+#: includes/dashboard.php:65
+msgid "What's new in 30 seconds"
+msgstr "30 সেকেন্ডে নতুন যা এসেছে"
+
+#: includes/dashboard.php:66
+msgid "Every setting explained"
+msgstr "প্রতিটি সেটিং-এর ব্যাখ্যা"
+
+#: includes/dashboard.php:67
+msgid "Shortcode: the Classic Editor and Elementor"
+msgstr "শর্টকোড: ক্লাসিক এডিটর ও Elementor"
+
+#: includes/dashboard.php:68
+#: build/index.js:6
+msgid "Autoplay"
+msgstr "অটোপ্লে"
+
+#: includes/dashboard.php:69
+msgid "Right to left and fullscreen on phones"
+msgstr "ডান থেকে বামে এবং ফোনে ফুল স্ক্রিন"
+
+#: includes/dashboard.php:70
+msgid "Pro: every Pro feature in one minute"
+msgstr "Pro: এক মিনিটে সব Pro ফিচার"
+
+#: includes/dashboard.php:71
+msgid "Pro: the Room shelf"
+msgstr "Pro: রুম তাক"
+
+#: includes/dashboard.php:72
+msgid "The plugin in 12 languages"
+msgstr "১২টি ভাষায় প্লাগইন"
+
+#: includes/dashboard.php:73
+msgid "Pro: PDFs from Google Drive"
+msgstr "Pro: Google Drive থেকে PDF"
+
+#: includes/dashboard.php:74
+msgid "Pro: the book in each reader's language"
+msgstr "Pro: প্রত্যেক পাঠকের নিজের ভাষায় বই"
+
+#: includes/dashboard.php:78
+msgid "Pro: a shelf of books"
+msgstr "Pro: বইয়ের তাক"
+
+#: includes/dashboard.php:79
+msgid "Pro: page buttons"
+msgstr "Pro: পাতার বাটন"
+
+#: includes/dashboard.php:80
+msgid "Pro: lead capture"
+msgstr "Pro: লিড সংগ্রহ"
+
+#: includes/dashboard.php:81
+msgid "Pro: protection and password"
+msgstr "Pro: সুরক্ষা ও পাসওয়ার্ড"
+
+#: includes/dashboard.php:82
+msgid "Pro: hotspots"
+msgstr "Pro: হটস্পট"
+
+#: includes/dashboard.php:83
+msgid "Pro: branding"
+msgstr "Pro: ব্র্যান্ডিং"
+
+#: includes/dashboard.php:84
+msgid "Pro: reading analytics"
+msgstr "Pro: পড়ার অ্যানালিটিক্স"
+
+#: includes/dashboard.php:85
+msgid "Pro: each post's own PDF (Meta Box, ACF)"
+msgstr "Pro: প্রতিটি পোস্টের নিজস্ব PDF (Meta Box, ACF)"
+
+#: includes/dashboard.php:86
+msgid "Pro: bookmarks and selectable text"
+msgstr "Pro: বুকমার্ক ও নির্বাচনযোগ্য লেখা"
+
+#: includes/dashboard.php:192
+#: includes/dashboard.php:196
+msgid "Dashboard"
+msgstr "ড্যাশবোর্ড"
+
+#: includes/dashboard.php:198
+#: includes/dashboard.php:259
+msgid "Free vs Pro"
+msgstr "ফ্রি বনাম Pro"
+
+#: includes/dashboard.php:205
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/dashboard.js:8
+#: build/index.js:2
+msgid "Video tutorials"
+msgstr "ভিডিও টিউটোরিয়াল"
+
+#: includes/dashboard.php:237
+msgid "Manage"
+msgstr "ব্যবস্থাপনা"
+
+#: includes/dashboard.php:238
+msgid "Analytics"
+msgstr "অ্যানালিটিক্স"
+
+#: includes/dashboard.php:238
+msgid "Opens and pages read"
+msgstr "খোলা ও পড়া পাতার সংখ্যা"
+
+#: includes/dashboard.php:239
+#: build/dashboard.js:9
+msgid "Leads"
+msgstr "লিড"
+
+#: includes/dashboard.php:239
+msgid "Emails from your readers"
+msgstr "আপনার পাঠকদের ইমেইল"
+
+#: includes/dashboard.php:240
+msgid "Defaults"
+msgstr "ডিফল্ট"
+
+#: includes/dashboard.php:240
+msgid "One look for every book"
+msgstr "সব বইয়ের জন্য একই চেহারা"
+
+#: includes/dashboard.php:241
+#: build/dashboard.js:10
+msgid "Settings"
+msgstr "সেটিংস"
+
+#: includes/dashboard.php:241
+msgid "Analytics and lead emails"
+msgstr "অ্যানালিটিক্স ও লিড ইমেইল"
+
+#: includes/dashboard.php:248
+msgid "Welcome"
+msgstr "স্বাগতম"
+
+#: includes/dashboard.php:249
+msgid "Demos"
+msgstr "ডেমো"
+
+#: includes/dashboard.php:258
+#: build/dashboard.js:8
+msgid "Pricing"
+msgstr "মূল্য"
+
+#: includes/dashboard.php:261
+#: build/index.js:6
+msgid "Help"
+msgstr "সহায়তা"
+
+#: includes/dashboard.php:347
+msgid "(no title)"
+msgstr "(শিরোনাম নেই)"
+
+#: includes/dashboard.php:452
+msgid "SoftIcon Flipbook Pro"
+msgstr "SoftIcon Flipbook Pro"
+
+#: includes/dashboard.php:456
+msgid "The Flipbook dashboard needs JavaScript."
+msgstr "Flipbook ড্যাশবোর্ডের জন্য JavaScript প্রয়োজন।"
+
+#: includes/shortcode.php:39
+msgid "Flipbooks"
+msgstr "ফ্লিপবুকসমূহ"
+
+#: includes/shortcode.php:43
+msgid "Edit flipbook"
+msgstr "ফ্লিপবুক সম্পাদনা করুন"
+
+#: includes/shortcode.php:44
+msgid "All Flipbooks"
+msgstr "সব ফ্লিপবুক"
+
+#: includes/shortcode.php:45
+msgid "No flipbooks yet."
+msgstr "এখনও কোনো ফ্লিপবুক নেই।"
+
+#: includes/shortcode.php:46
+msgid "No flipbooks in the trash."
+msgstr "ট্র্যাশে কোনো ফ্লিপবুক নেই।"
+
+#: includes/shortcode.php:47
+msgid "Search flipbooks"
+msgstr "ফ্লিপবুক খুঁজুন"
+
+#. translators: %s: the shortcode options that were left out, such as "heigth, theme=blue"
+#: includes/shortcode.php:87
+#, php-format
+msgid "Flipbook shortcode: left out %s (a setting the shortcode cannot change, or a value it cannot take). Only people who can edit this flipbook see this note."
+msgstr "ফ্লিপবুক শর্টকোড: %s বাদ দেওয়া হয়েছে (এমন সেটিং যা শর্টকোড বদলাতে পারে না, বা এমন মান যা এটি নিতে পারে না)। শুধু যাঁরা এই ফ্লিপবুক সম্পাদনা করতে পারেন তাঁরাই এই নোটটি দেখেন।"
+
+#: includes/shortcode.php:134
+#: includes/shortcode.php:139
+#: build/dashboard.js:3
+#: build/index.js:6
+msgid "Shortcode"
+msgstr "শর্টকোড"
+
+#: includes/shortcode.php:139
+msgid "Click to copy"
+msgstr "কপি করতে ক্লিক করুন"
+
+#: includes/shortcode.php:149
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Copied"
+msgstr "কপি হয়েছে"
+
+#: vendor/fs-lite/fs-lite.php:74
+#: vendor/fs-lite/fs-lite.php:91
+msgid "Opt in"
+msgstr "অপ্ট ইন"
+
+#: vendor/fs-lite/fs-lite.php:374
+msgid "You are not allowed to do this."
+msgstr "আপনার এটি করার অনুমতি নেই।"
+
+#: vendor/fs-lite/fs-lite.php:390
+msgid "This link has expired. Please opt in again from the Flipbook dashboard."
+msgstr "এই লিংকের মেয়াদ শেষ হয়ে গেছে। অনুগ্রহ করে Flipbook ড্যাশবোর্ড থেকে আবার অপ্ট ইন করুন।"
+
+#: vendor/fs-lite/fs-lite.php:494
+#: vendor/fs-lite/fs-lite.php:568
+msgid "Could not reach Freemius. Please try again."
+msgstr "Freemius-এ পৌঁছানো যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
+
+#: vendor/fs-lite/fs-lite.php:506
+msgid "Opt Out"
+msgstr "অপ্ট আউট"
+
+#: vendor/fs-lite/fs-lite.php:508
+msgid "Opt In"
+msgstr "অপ্ট ইন"
+
+#: vendor/fs-lite/fs-lite.php:517
+msgid "I no longer need the plugin"
+msgstr "প্লাগইনটি আর আমার দরকার নেই"
+
+#: vendor/fs-lite/fs-lite.php:518
+msgid "I could not figure out how to set it up"
+msgstr "কীভাবে সেট আপ করতে হয় বুঝতে পারিনি"
+
+#: vendor/fs-lite/fs-lite.php:518
+msgid "Where did you get stuck?"
+msgstr "কোথায় আটকে গিয়েছিলেন?"
+
+#: vendor/fs-lite/fs-lite.php:519
+msgid "It is not what I was looking for"
+msgstr "আমি যা খুঁজছিলাম এটি তা নয়"
+
+#: vendor/fs-lite/fs-lite.php:519
+msgid "What were you looking for?"
+msgstr "আপনি কী খুঁজছিলেন?"
+
+#: vendor/fs-lite/fs-lite.php:520
+msgid "I found a better plugin"
+msgstr "আরও ভালো একটি প্লাগইন পেয়েছি"
+
+#: vendor/fs-lite/fs-lite.php:520
+msgid "Which plugin?"
+msgstr "কোন প্লাগইন?"
+
+#: vendor/fs-lite/fs-lite.php:521
+msgid "I only needed it for a short time"
+msgstr "অল্প সময়ের জন্যই দরকার ছিল"
+
+#: vendor/fs-lite/fs-lite.php:522
+msgid "It is not working"
+msgstr "এটি কাজ করছে না"
+
+#: vendor/fs-lite/fs-lite.php:522
+msgid "What did not work? We would like to fix it."
+msgstr "কী কাজ করেনি? আমরা এটি ঠিক করতে চাই।"
+
+#: vendor/fs-lite/fs-lite.php:523
+msgid "I need a feature it does not have"
+msgstr "আমার এমন একটি ফিচার দরকার যা এতে নেই"
+
+#: vendor/fs-lite/fs-lite.php:523
+msgid "Which feature?"
+msgstr "কোন ফিচার?"
+
+#: vendor/fs-lite/fs-lite.php:524
+msgid "It broke my site"
+msgstr "এটির কারণে আমার সাইট নষ্ট হয়ে গেছে"
+
+#: vendor/fs-lite/fs-lite.php:525
+msgid "It is a temporary deactivation, I am fixing something"
+msgstr "সাময়িকভাবে নিষ্ক্রিয় করছি, কিছু একটা ঠিক করছি"
+
+#: vendor/fs-lite/fs-lite.php:526
+msgid "Other"
+msgstr "অন্যান্য"
+
+#: vendor/fs-lite/fs-lite.php:526
+msgid "A few words help us improve the plugin"
+msgstr "কয়েকটি কথা আমাদের প্লাগইনটি আরও ভালো করতে সাহায্য করে"
+
+#: vendor/fs-lite/fs-lite.php:567
+msgid "Stop sending usage data to SoftIcon through Freemius? You can opt in again at any time."
+msgstr "Freemius-এর মাধ্যমে SoftIcon-এ ব্যবহারের তথ্য পাঠানো বন্ধ করবেন? যেকোনো সময় আবার অপ্ট ইন করতে পারবেন।"
+
+#: vendor/fs-lite/fs-lite.php:571
+msgid "Quick question before you go"
+msgstr "যাওয়ার আগে একটি ছোট প্রশ্ন"
+
+#: vendor/fs-lite/fs-lite.php:572
+msgid "Why are you deactivating SoftIcon Flipbook? Your answer helps us make it better."
+msgstr "আপনি কেন SoftIcon Flipbook নিষ্ক্রিয় করছেন? আপনার উত্তর আমাদের এটি আরও ভালো করতে সাহায্য করে।"
+
+#: vendor/fs-lite/fs-lite.php:574
+msgid "Only your answer and an anonymous site ID are sent, when the plugin is deleted. No name or email unless you opted in before."
+msgstr "প্লাগইনটি মুছে ফেলা হলে শুধু আপনার উত্তর ও একটি বেনামি সাইট আইডি পাঠানো হয়। আগে অপ্ট ইন না করে থাকলে কোনো নাম বা ইমেইল পাঠানো হয় না।"
+
+#: vendor/fs-lite/fs-lite.php:575
+msgid "Skip & Deactivate"
+msgstr "এড়িয়ে যান ও নিষ্ক্রিয় করুন"
+
+#: vendor/fs-lite/fs-lite.php:576
+#: build/index.js:2
+msgid "Cancel"
+msgstr "বাতিল"
+
+#: vendor/fs-lite/fs-lite.php:577
+msgid "Submit & Deactivate"
+msgstr "জমা দিন ও নিষ্ক্রিয় করুন"
+
+#: vendor/fs-lite/fs-lite.php:596
+msgid "Never miss an important update"
+msgstr "কোনো গুরুত্বপূর্ণ আপডেট মিস করবেন না"
+
+#. translators: %s: the admin's first name or user name
+#: vendor/fs-lite/fs-lite.php:598
+#, php-format
+msgid "Hi %s! Opt in to get emails about security fixes and new features, and to share some basic site data with SoftIcon through Freemius. It helps us make Flipbook better. If you skip, the plugin works just the same."
+msgstr "হাই %s! নিরাপত্তা সংশোধন ও নতুন ফিচারের ইমেইল পেতে এবং Freemius-এর মাধ্যমে SoftIcon-এর সাথে সাইটের কিছু প্রাথমিক তথ্য শেয়ার করতে অপ্ট ইন করুন। এটি আমাদের Flipbook আরও ভালো করতে সাহায্য করে। এড়িয়ে গেলেও প্লাগইনটি একইভাবে কাজ করে।"
+
+#: vendor/fs-lite/fs-lite.php:599
+msgid "What is shared"
+msgstr "কী শেয়ার করা হয়"
+
+#: vendor/fs-lite/fs-lite.php:601
+msgid "Your profile"
+msgstr "আপনার প্রোফাইল"
+
+#: vendor/fs-lite/fs-lite.php:601
+msgid "Name and email address"
+msgstr "নাম ও ইমেইল ঠিকানা"
+
+#: vendor/fs-lite/fs-lite.php:602
+msgid "Your site"
+msgstr "আপনার সাইট"
+
+#: vendor/fs-lite/fs-lite.php:602
+msgid "Site address, title and language, WordPress and PHP versions"
+msgstr "সাইটের ঠিকানা, শিরোনাম ও ভাষা, WordPress ও PHP সংস্করণ"
+
+#: vendor/fs-lite/fs-lite.php:603
+msgid "Plugin events"
+msgstr "প্লাগইন ইভেন্ট"
+
+#: vendor/fs-lite/fs-lite.php:603
+msgid "Flipbook version, activation, deactivation and uninstall"
+msgstr "Flipbook সংস্করণ, সক্রিয়করণ, নিষ্ক্রিয়করণ ও আনইনস্টল"
+
+#: vendor/fs-lite/fs-lite.php:605
+msgid "Nothing about your posts, visitors, other plugins or themes. You can opt out at any time from the Plugins page."
+msgstr "আপনার পোস্ট, ভিজিটর, অন্য প্লাগইন বা থিম সম্পর্কে কিছুই নয়। প্লাগইনসমূহ পাতা থেকে যেকোনো সময় অপ্ট আউট করতে পারেন।"
+
+#: vendor/fs-lite/fs-lite.php:606
+msgid "Freemius privacy policy"
+msgstr "Freemius গোপনীয়তা নীতি"
+
+#: vendor/fs-lite/fs-lite.php:610
+msgid "Allow & Continue"
+msgstr "অনুমতি দিন ও এগিয়ে যান"
+
+#: vendor/fs-lite/fs-lite.php:610
+msgid "Connecting…"
+msgstr "সংযোগ করা হচ্ছে…"
+
+#: vendor/fs-lite/fs-lite.php:610
+#: vendor/fs-lite/fs-lite.php:648
+msgid "Could not reach Freemius right now. Please try again later."
+msgstr "এই মুহূর্তে Freemius-এ পৌঁছানো যাচ্ছে না। অনুগ্রহ করে পরে আবার চেষ্টা করুন।"
+
+#: vendor/fs-lite/fs-lite.php:612
+msgid "Skip"
+msgstr "এড়িয়ে যান"
+
+#: vendor/fs-lite/fs-lite.php:616
+msgid "Check your email"
+msgstr "আপনার ইমেইল দেখুন"
+
+#: vendor/fs-lite/fs-lite.php:617
+msgid "We sent a confirmation email to"
+msgstr "আমরা একটি নিশ্চিতকরণ ইমেইল পাঠিয়েছি এই ঠিকানায়:"
+
+#: vendor/fs-lite/fs-lite.php:619
+msgid "Click the button in that email to finish. Until then, nothing is sent."
+msgstr "শেষ করতে সেই ইমেইলের বাটনে ক্লিক করুন। ততক্ষণ কিছুই পাঠানো হয় না।"
+
+#: vendor/fs-lite/fs-lite.php:620
+msgid "Not in your inbox?"
+msgstr "ইনবক্সে নেই?"
+
+#: vendor/fs-lite/fs-lite.php:621
+msgid "Look in your Spam or Junk folder (and Promotions in Gmail). Mark the email as \"Not spam\", then click the button in it."
+msgstr "আপনার স্প্যাম বা জাঙ্ক ফোল্ডারে দেখুন (Gmail-এ প্রচারণা ফোল্ডারেও)। ইমেইলটিকে “স্প্যাম নয়” হিসেবে চিহ্নিত করুন, তারপর এর বাটনে ক্লিক করুন।"
+
+#: vendor/fs-lite/fs-lite.php:622
+msgid "Go to the Flipbook dashboard"
+msgstr "Flipbook ড্যাশবোর্ডে যান"
+
+#: vendor/fs-lite/fs-lite.php:623
+msgid "Send the email again"
+msgstr "ইমেইলটি আবার পাঠান"
+
+#: vendor/fs-lite/fs-lite.php:626
+msgid "Powered by Freemius"
+msgstr "Freemius দ্বারা চালিত"
+
+#: vendor/fs-lite/fs-lite.php:627
+msgid "Privacy Policy"
+msgstr "গোপনীয়তা নীতি"
+
+#: vendor/fs-lite/fs-lite.php:628
+msgid "Terms of Service"
+msgstr "পরিষেবার শর্তাবলি"
+
+#: vendor/fs-lite/fs-lite.php:641
+msgid "Thank you! You will now hear about important Flipbook updates."
+msgstr "ধন্যবাদ! এখন থেকে আপনি Flipbook-এর গুরুত্বপূর্ণ আপডেটের খবর পাবেন।"
+
+#. translators: %s: email address
+#: vendor/fs-lite/fs-lite.php:645
+#, php-format
+msgid "Almost done: open the email we sent to %s and click the button in it. Not in your inbox? Look in your Spam or Junk folder and mark it as \"Not spam\"."
+msgstr "প্রায় শেষ: %s-এ পাঠানো ইমেইলটি খুলে এর বাটনে ক্লিক করুন। ইনবক্সে নেই? স্প্যাম বা জাঙ্ক ফোল্ডারে দেখুন এবং এটিকে “স্প্যাম নয়” হিসেবে চিহ্নিত করুন।"
+
+#: build/dashboard.js:1
+msgid "Flipbook Pro"
+msgstr "Flipbook Pro"
+
+#: build/dashboard.js:1
+msgid "Flipbook dashboard"
+msgstr "Flipbook ড্যাশবোর্ড"
+
+#: build/dashboard.js:1
+msgid "Locked"
+msgstr "লক করা"
+
+#: build/dashboard.js:1
+msgid "Our plugins"
+msgstr "আমাদের প্লাগইনসমূহ"
+
+#: build/dashboard.js:1
+msgid "Pro active"
+msgstr "Pro সক্রিয়"
+
+#: build/dashboard.js:1
+msgid "Upgrade to Pro"
+msgstr "Pro-তে আপগ্রেড করুন"
+
+#: build/dashboard.js:1
+msgid "Video tutorial"
+msgstr "ভিডিও টিউটোরিয়াল"
+
+#: build/dashboard.js:1
+#: build/index.js:17
+#: build/view.js:12
+#: build/view.js:13
+msgid "Close"
+msgstr "বন্ধ করুন"
+
+#: build/dashboard.js:1
+msgid "Dismiss this notice."
+msgstr "এই বিজ্ঞপ্তি খারিজ করুন।"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+msgid "Enjoying SoftIcon Flipbook?"
+msgstr "SoftIcon Flipbook ভালো লাগছে?"
+
+#: build/dashboard.js:1
+msgid "A quick review on WordPress.org helps other people find it, and it means a lot to our small team."
+msgstr "WordPress.org-এ একটি ছোট রিভিউ অন্যদের এটি খুঁজে পেতে সাহায্য করে, আর আমাদের ছোট দলের কাছে এর মূল্য অনেক।"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+msgid "Leave a review"
+msgstr "রিভিউ দিন"
+
+#: build/dashboard.js:1
+msgid "Maybe later"
+msgstr "পরে হয়তো"
+
+#: build/dashboard.js:1
+msgid "I already did"
+msgstr "আমি আগেই দিয়েছি"
+
+#: build/dashboard.js:1
+msgid "This is a Pro feature."
+msgstr "এটি একটি Pro ফিচার।"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/dashboard.js:8
+#: build/dashboard.js:10
+#: build/index.js:6
+msgid "Pro"
+msgstr "Pro"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "General"
+msgstr "সাধারণ"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Style"
+msgstr "স্টাইল"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:6
+msgid "Auto"
+msgstr "অটো"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:15
+#: build/index.js:17
+#: build/view.js:10
+#: build/view.js:12
+msgid "Two pages"
+msgstr "দুই পাতা"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:17
+#: build/view.js:12
+msgid "One page"
+msgstr "এক পাতা"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "PDF file"
+msgstr "PDF ফাইল"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Images"
+msgstr "ছবি"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+msgid "Classic"
+msgstr "ক্লাসিক"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/dashboard.js:9
+#: build/index.js:2
+msgid "Hardcover"
+msgstr "হার্ডকভার"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:6
+msgid "Cover"
+msgstr "প্রচ্ছদ"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Button"
+msgstr "বাটন"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Text link"
+msgstr "টেক্সট লিংক"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Any link"
+msgstr "যেকোনো লিংক"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Turn"
+msgstr "উল্টানো"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Scroll"
+msgstr "স্ক্রল"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Scroll on phones"
+msgstr "ফোনে স্ক্রল"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Full screen"
+msgstr "ফুল স্ক্রিন"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Large"
+msgstr "বড়"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Medium"
+msgstr "মাঝারি"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+#: build/index.js:6
+#: build/index.js:17
+#: build/view.js:12
+msgid "Dark"
+msgstr "ডার্ক"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+#: build/index.js:6
+#: build/index.js:17
+#: build/view.js:12
+msgid "Light"
+msgstr "লাইট"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Blurred"
+msgstr "ঝাপসা"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Left"
+msgstr "বাম"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Center"
+msgstr "মাঝে"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Right"
+msgstr "ডান"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Get support"
+msgstr "সহায়তা নিন"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Rate Flipbook"
+msgstr "Flipbook-কে রেটিং দিন"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+msgid "More plugins"
+msgstr "আরও প্লাগইন"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Copy"
+msgstr "কপি"
+
+#: build/dashboard.js:1
+msgid "Your flipbooks"
+msgstr "আপনার ফ্লিপবুক"
+
+#. translators: %s: flipbook title
+#: build/dashboard.js:2
+#, js-format
+msgid "Copy the shortcode of %s"
+msgstr "%s-এর শর্টকোড কপি করুন"
+
+#. translators: %d: number of flipbooks
+#: build/dashboard.js:3
+#, js-format
+msgid "See all %d flipbook"
+msgid_plural "See all %d flipbooks"
+msgstr[0] "%dটি ফ্লিপবুক দেখুন"
+msgstr[1] "সব %dটি ফ্লিপবুক দেখুন"
+
+#: build/dashboard.js:3
+msgid "No flipbooks yet. Make one and its shortcode shows up here, ready to copy."
+msgstr "এখনও কোনো ফ্লিপবুক নেই। একটি তৈরি করুন, এর শর্টকোড এখানে কপি করার জন্য তৈরি অবস্থায় দেখা যাবে।"
+
+#: build/dashboard.js:3
+msgid "Make the flipbook"
+msgstr "ফ্লিপবুকটি তৈরি করুন"
+
+#: build/dashboard.js:3
+msgid "Go to Flipbook → All Flipbooks → Add a flipbook. It opens with the Flipbook block: pick the PDF and the look, then publish."
+msgstr "Flipbook → সব ফ্লিপবুক → ফ্লিপবুক যোগ করুন-এ যান। এটি Flipbook ব্লকসহ খোলে: PDF ও চেহারা বেছে নিন, তারপর প্রকাশ করুন।"
+
+#: build/dashboard.js:3
+msgid "Copy its shortcode"
+msgstr "এর শর্টকোড কপি করুন"
+
+#: build/dashboard.js:3
+msgid "Every flipbook has a shortcode in the All Flipbooks list and in the block's Help panel. Your flipbooks are listed here too."
+msgstr "প্রতিটি ফ্লিপবুকের একটি শর্টকোড আছে, সব ফ্লিপবুক তালিকায় এবং ব্লকের সহায়তা প্যানেলে। আপনার ফ্লিপবুকগুলোও এখানে তালিকাভুক্ত আছে।"
+
+#: build/dashboard.js:3
+msgid "Block editor"
+msgstr "ব্লক এডিটর"
+
+#: build/dashboard.js:3
+msgid "Add the Flipbook block"
+msgstr "Flipbook ব্লক যোগ করুন"
+
+#: build/dashboard.js:3
+msgid "Create a flipbook page"
+msgstr "একটি ফ্লিপবুক পাতা তৈরি করুন"
+
+#: build/dashboard.js:3
+msgid "In any page or post, click <b>+</b> and search for <b>Flipbook</b>, or type <code>/flipbook</code> in an empty line."
+msgstr "যেকোনো পাতা বা পোস্টে <b>+</b>-এ ক্লিক করে <b>Flipbook</b> খুঁজুন, অথবা একটি খালি লাইনে <code>/flipbook</code> লিখুন।"
+
+#: build/dashboard.js:3
+msgid "Pick a PDF or images"
+msgstr "একটি PDF বা ছবি বেছে নিন"
+
+#: build/dashboard.js:3
+msgid "Upload a PDF, choose one from the Media Library, paste a link, or build the book from your own images."
+msgstr "একটি PDF আপলোড করুন, মিডিয়া লাইব্রেরি থেকে বেছে নিন, একটি লিংক পেস্ট করুন, অথবা নিজের ছবি দিয়ে বই বানান।"
+
+#: build/dashboard.js:3
+msgid "Choose the look and publish"
+msgstr "চেহারা বেছে নিয়ে প্রকাশ করুন"
+
+#: build/dashboard.js:3
+msgid "Classic or Hardcover, on the page or in a popup: every setting is in the block's sidebar, and the editor shows the finished book."
+msgstr "ক্লাসিক বা হার্ডকভার, পাতায় বা পপআপে: প্রতিটি সেটিং ব্লকের সাইডবারে আছে, আর এডিটরে তৈরি বইটিই দেখা যায়।"
+
+#: build/dashboard.js:3
+msgid "Add a flipbook in 36 seconds"
+msgstr "36 সেকেন্ডে একটি ফ্লিপবুক যোগ করুন"
+
+#: build/dashboard.js:3
+msgid "Classic editor"
+msgstr "ক্লাসিক এডিটর"
+
+#: build/dashboard.js:3
+msgid "Paste it in the Classic Editor"
+msgstr "ক্লাসিক এডিটরে পেস্ট করুন"
+
+#: build/dashboard.js:3
+msgid "Paste the shortcode where the book goes, in the Visual or the Text tab, then update the page. It works in text widgets too."
+msgstr "যেখানে বইটি বসবে সেখানে শর্টকোড পেস্ট করুন, ভিজ্যুয়াল বা টেক্সট ট্যাবে, তারপর পাতাটি হালনাগাদ করুন। এটি টেক্সট উইজেটেও কাজ করে।"
+
+#: build/dashboard.js:3
+msgid "Copy the shortcode"
+msgstr "শর্টকোড কপি করুন"
+
+#: build/dashboard.js:3
+msgid "Where to paste the shortcode"
+msgstr "শর্টকোড কোথায় পেস্ট করবেন"
+
+#: build/dashboard.js:3
+msgid "Elementor & builders"
+msgstr "Elementor ও বিল্ডার"
+
+#: build/dashboard.js:3
+msgid "Add a Shortcode widget"
+msgstr "একটি Shortcode উইজেট যোগ করুন"
+
+#: build/dashboard.js:3
+msgid "In <b>Elementor</b>, drag the <b>Shortcode</b> widget onto the page and paste the shortcode; the book shows in Elementor's preview too. Other builders work the same way:"
+msgstr "<b>Elementor</b>-এ <b>Shortcode</b> উইজেটটি পাতায় টেনে আনুন এবং শর্টকোড পেস্ট করুন; Elementor-এর প্রিভিউতেও বইটি দেখা যায়। অন্য বিল্ডারগুলোও একইভাবে কাজ করে:"
+
+#: build/dashboard.js:3
+msgid "Code module"
+msgstr "কোড মডিউল"
+
+#: build/dashboard.js:3
+msgid "HTML or Text Editor module"
+msgstr "HTML বা টেক্সট এডিটর মডিউল"
+
+#: build/dashboard.js:3
+msgid "Text Block"
+msgstr "টেক্সট ব্লক"
+
+#: build/dashboard.js:3
+msgid "Shortcode element"
+msgstr "শর্টকোড এলিমেন্ট"
+
+#: build/dashboard.js:3
+msgid "The shortcode in Elementor and more"
+msgstr "Elementor ও অন্যান্য জায়গায় শর্টকোড"
+
+#: build/dashboard.js:3
+msgid "Theme / PHP"
+msgstr "থিম / PHP"
+
+#: build/dashboard.js:3
+msgid "Block theme: add the block to a template"
+msgstr "ব্লক থিম: একটি টেমপ্লেটে ব্লক যোগ করুন"
+
+#: build/dashboard.js:3
+msgid "Open the Site Editor"
+msgstr "সাইট এডিটর খুলুন"
+
+#: build/dashboard.js:3
+msgid "Your theme is a block theme. In Appearance → Editor → Templates, open a template and add the Flipbook block like on any page."
+msgstr "আপনার থিমটি একটি ব্লক থিম। অবয়ব → এডিটর → টেমপ্লেটসমূহ-এ একটি টেমপ্লেট খুলুন এবং যেকোনো পাতার মতোই Flipbook ব্লক যোগ করুন।"
+
+#: build/dashboard.js:3
+msgid "Any theme: print the shortcode"
+msgstr "যেকোনো থিম: শর্টকোড আউটপুট করুন"
+
+#: build/dashboard.js:3
+msgid "Make the flipbook under All Flipbooks, then show it from a template file, such as <code>single.php</code>, with:"
+msgstr "সব ফ্লিপবুক-এ ফ্লিপবুকটি তৈরি করুন, তারপর <code>single.php</code>-এর মতো একটি টেমপ্লেট ফাইল থেকে এভাবে দেখান:"
+
+#: build/dashboard.js:3
+msgid "Copy the PHP code"
+msgstr "PHP কোড কপি করুন"
+
+#: build/dashboard.js:3
+msgid "One book for every post"
+msgstr "প্রতিটি পোস্টের জন্য একটি বই"
+
+#: build/dashboard.js:3
+msgid "Keep each post's PDF in a Meta Box or ACF field, put one flipbook in the template, and turn on \"PDF from a custom field\" in its Source panel: every post shows its own book."
+msgstr "প্রতিটি পোস্টের PDF একটি Meta Box বা ACF ফিল্ডে রাখুন, টেমপ্লেটে একটি ফ্লিপবুক বসান, আর এর সোর্স প্যানেলে “কাস্টম ফিল্ড থেকে PDF” চালু করুন: প্রতিটি পোস্ট তার নিজের বই দেখাবে।"
+
+#: build/dashboard.js:3
+msgid "With Pro, one flipbook in a template shows each post's own PDF from a Meta Box or ACF field. <a>See Pro</a>"
+msgstr "Pro-তে টেমপ্লেটের একটি ফ্লিপবুকই প্রতিটি পোস্টের নিজস্ব PDF দেখায়, Meta Box বা ACF ফিল্ড থেকে। <a>Pro দেখুন</a>"
+
+#: build/dashboard.js:3
+msgid "Getting started"
+msgstr "শুরু করা"
+
+#: build/dashboard.js:3
+msgid "Pick where you build your pages; the steps follow."
+msgstr "আপনি কোথায় পাতা তৈরি করেন তা বেছে নিন; ধাপগুলো সেই অনুযায়ী দেখাবে।"
+
+#: build/dashboard.js:3
+msgid "Where you build your pages"
+msgstr "আপনি যেখানে পাতা তৈরি করেন"
+
+#: build/dashboard.js:3
+msgid "On this site"
+msgstr "এই সাইটে"
+
+#: build/dashboard.js:3
+msgid "Fastest start"
+msgstr "সবচেয়ে দ্রুত শুরু"
+
+#: build/dashboard.js:3
+msgid "A new page opens with a sample book already in place; swap in your own PDF."
+msgstr "একটি নতুন পাতা খোলে, যেখানে আগে থেকেই একটি নমুনা বই বসানো আছে; আপনার নিজের PDF দিয়ে বদলে নিন।"
+
+#: build/dashboard.js:3
+msgid "Create a flipbook"
+msgstr "একটি ফ্লিপবুক তৈরি করুন"
+
+#: build/dashboard.js:3
+msgid "Block"
+msgstr "ব্লক"
+
+#: build/dashboard.js:3
+msgid "Add the flipbook right inside a page or post, in the block editor."
+msgstr "ব্লক এডিটরে সরাসরি পাতা বা পোস্টের ভেতরেই ফ্লিপবুক যোগ করুন।"
+
+#: build/dashboard.js:3
+msgid "Open a new page"
+msgstr "নতুন পাতা খুলুন"
+
+#: build/dashboard.js:3
+msgid "Make the flipbook once, then paste its shortcode in the Classic Editor, Elementor or any page builder."
+msgstr "ফ্লিপবুকটি একবার তৈরি করুন, তারপর এর শর্টকোড ক্লাসিক এডিটর, Elementor বা যেকোনো পেজ বিল্ডারে পেস্ট করুন।"
+
+#: build/dashboard.js:3
+msgid "Make a flipbook"
+msgstr "ফ্লিপবুক তৈরি করুন"
+
+#: build/dashboard.js:3
+msgid "How do you want to add your flipbook?"
+msgstr "আপনি কীভাবে ফ্লিপবুক যোগ করতে চান?"
+
+#: build/dashboard.js:3
+msgid "Fits this site"
+msgstr "এই সাইটের জন্য উপযুক্ত"
+
+#: build/dashboard.js:3
+msgid "Or start from a sample book"
+msgstr "অথবা একটি নমুনা বই দিয়ে শুরু করুন"
+
+#: build/dashboard.js:3
+msgid "See the demos"
+msgstr "ডেমো দেখুন"
+
+#: build/dashboard.js:3
+msgid "Open Document Viewer"
+msgstr "Document Viewer খুলুন"
+
+#: build/dashboard.js:3
+msgid "Activate"
+msgstr "সক্রিয় করুন"
+
+#: build/dashboard.js:3
+msgid "Install free"
+msgstr "ফ্রি ইনস্টল করুন"
+
+#: build/dashboard.js:3
+msgid "More from SoftIcon"
+msgstr "SoftIcon-এর আরও প্লাগইন"
+
+#: build/dashboard.js:3
+msgid "Document Viewer"
+msgstr "Document Viewer"
+
+#: build/dashboard.js:3
+msgid "Active"
+msgstr "সক্রিয়"
+
+#: build/dashboard.js:3
+msgid "Word, Excel and PowerPoint files, and PDFs read as plain pages, right on your pages. Visitors read and search them in the browser, no Google or Microsoft viewer. Free, as a block or a shortcode."
+msgstr "Word, Excel ও PowerPoint ফাইল এবং PDF সাধারণ পাতার মতো সরাসরি আপনার পেজে পড়া যায়। ভিজিটররা ব্রাউজারেই এগুলো পড়েন ও খোঁজেন, Google বা Microsoft-এর ভিউয়ার লাগে না। ফ্রি, ব্লক বা শর্টকোড হিসেবে।"
+
+#: build/dashboard.js:3
+msgid "Details"
+msgstr "বিস্তারিত"
+
+#: build/dashboard.js:3
+msgid "Turn any PDF into a book people enjoy reading"
+msgstr "যেকোনো PDF-কে এমন বইয়ে পরিণত করুন যা পড়তে মানুষ উপভোগ করে"
+
+#: build/dashboard.js:3
+msgid "Catalogs, magazines, menus and brochures that turn like real pages, on phones and big screens, right inside the block editor."
+msgstr "ক্যাটালগ, ম্যাগাজিন, মেনু ও ব্রোশিওর, যার পাতা সত্যিকারের পাতার মতো ওল্টায়, ফোনে ও বড় স্ক্রিনে, সরাসরি ব্লক এডিটরের ভেতরেই।"
+
+#: build/dashboard.js:3
+msgid "Watch the video tutorials"
+msgstr "ভিডিও টিউটোরিয়াল দেখুন"
+
+#: build/dashboard.js:3
+msgid "Something went wrong. Please try again."
+msgstr "কিছু একটা ভুল হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।"
+
+#: build/dashboard.js:3
+msgid "Available in Pro"
+msgstr "Pro-তে পাওয়া যায়"
+
+#: build/dashboard.js:3
+msgid "Classic book"
+msgstr "ক্লাসিক বই"
+
+#: build/dashboard.js:3
+msgid "The default look: two pages side by side, one page on phones, and the full toolbar."
+msgstr "ডিফল্ট চেহারা: পাশাপাশি দুটি পাতা, ফোনে একটি পাতা, এবং পুরো টুলবার।"
+
+#: build/dashboard.js:3
+msgid "Pages inside a cover, with the stack of page edges, a shadow at the spine and large arrows."
+msgstr "প্রচ্ছদের ভেতরে পাতা, সাথে পাতার কিনারার স্তূপ, বাঁধাইয়ের কাছে ছায়া এবং বড় তীরচিহ্ন।"
+
+#: build/dashboard.js:3
+msgid "Chapters and links"
+msgstr "অধ্যায় ও লিংক"
+
+#: build/dashboard.js:3
+msgid "A PDF with bookmarks gets a table of contents, and the links inside it can be clicked."
+msgstr "বুকমার্কযুক্ত PDF একটি সূচিপত্র পায়, আর এর ভেতরের লিংকগুলোতে ক্লিক করা যায়।"
+
+#: build/dashboard.js:3
+msgid "Covers that open a popup"
+msgstr "যে প্রচ্ছদ পপআপ খোলে"
+
+#: build/dashboard.js:3
+msgid "Only the covers show on the page. A click opens the book over the page, and it loads only then."
+msgstr "পাতায় শুধু প্রচ্ছদগুলো দেখা যায়। ক্লিক করলে বইটি পাতার ওপর খোলে, এবং তখনই লোড হয়।"
+
+#: build/dashboard.js:3
+msgid "Spring Living 2026"
+msgstr "বসন্তের ঘরকন্না 2026"
+
+#: build/dashboard.js:3
+msgid "Room Guide 2026"
+msgstr "রুম গাইড 2026"
+
+#: build/dashboard.js:3
+msgid "A button that opens a popup"
+msgstr "একটি বাটন যা পপআপ খোলে"
+
+#: build/dashboard.js:3
+msgid "A theme-styled button, or a plain text link, opens the book in a popup."
+msgstr "থিমের স্টাইলে একটি বাটন, বা একটি সাধারণ টেক্সট লিংক, বইটি পপআপে খোলে।"
+
+#: build/dashboard.js:3
+msgid "Open the room guide"
+msgstr "রুম গাইড খুলুন"
+
+#: build/dashboard.js:3
+msgid "These are real flipbooks, try them. Add one to any page with the Flipbook block."
+msgstr "এগুলো আসল ফ্লিপবুক, চালিয়ে দেখুন। Flipbook ব্লক দিয়ে যেকোনো পাতায় একটি যোগ করুন।"
+
+#: build/dashboard.js:3
+msgid "Loading…"
+msgstr "লোড হচ্ছে…"
+
+#: build/dashboard.js:3
+msgid "Try Pro without risk"
+msgstr "ঝুঁকি ছাড়াই Pro ব্যবহার করে দেখুন"
+
+#: build/dashboard.js:4
+#, js-format
+msgid "If Pro is not right for you, tell us within %d days and you get all your money back, no questions asked."
+msgstr "Pro আপনার জন্য উপযুক্ত না হলে %d দিনের মধ্যে আমাদের জানান, কোনো প্রশ্ন ছাড়াই আপনার পুরো টাকা ফেরত পাবেন।"
+
+#: build/dashboard.js:4
+msgid "If Pro is not right for you, tell us and we will make it right."
+msgstr "Pro আপনার জন্য উপযুক্ত না হলে আমাদের জানান, আমরা বিষয়টি ঠিক করে দেব।"
+
+#: build/dashboard.js:4
+#, js-format
+msgid "Any problem or question? Email us at %s, a real person from our team will help you."
+msgstr "কোনো সমস্যা বা প্রশ্ন? %s-এ আমাদের ইমেইল করুন, আমাদের দলের একজন সত্যিকারের মানুষ আপনাকে সাহায্য করবেন।"
+
+#: build/dashboard.js:4
+msgid "We build SoftIcon Flipbook for the people who use it, and your satisfaction comes first."
+msgstr "যাঁরা SoftIcon Flipbook ব্যবহার করেন, আমরা তাঁদের জন্যই এটি তৈরি করি, আর আপনার সন্তুষ্টিই আমাদের কাছে সবার আগে।"
+
+#: build/dashboard.js:4
+#, js-format
+msgid "%d-day money-back guarantee"
+msgstr "%d দিনের টাকা ফেরতের গ্যারান্টি"
+
+#: build/dashboard.js:4
+#, js-format
+msgid "Questions? %s"
+msgstr "প্রশ্ন আছে? %s"
+
+#: build/dashboard.js:4
+#, js-format
+msgid "Black Friday: %d%% off"
+msgstr "ব্ল্যাক ফ্রাইডে: %d%% ছাড়"
+
+#: build/dashboard.js:4
+msgid "one-time"
+msgstr "এককালীন"
+
+#: build/dashboard.js:4
+msgid "per year"
+msgstr "প্রতি বছর"
+
+#: build/dashboard.js:4
+msgid "per month"
+msgstr "প্রতি মাস"
+
+#. translators: %s: coupon code
+#: build/dashboard.js:5
+#, js-format
+msgid "Code %s is applied at checkout. The sale ends on 5 December."
+msgstr "চেকআউটের সময় %s কোডটি প্রয়োগ হবে। সেল শেষ হবে 5 ডিসেম্বর।"
+
+#: build/dashboard.js:5
+msgid "Unlimited websites"
+msgstr "আনলিমিটেড ওয়েবসাইট"
+
+#: build/dashboard.js:6
+#, js-format
+msgid "%d website"
+msgid_plural "%d websites"
+msgstr[0] "%dটি ওয়েবসাইট"
+msgstr[1] "%dটি ওয়েবসাইট"
+
+#: build/dashboard.js:6
+msgid "Get Pro"
+msgstr "Pro নিন"
+
+#. translators: %d: number of days
+#: build/dashboard.js:7
+#, js-format
+msgid "Start %d-day free trial"
+msgid_plural "Start %d-day free trial"
+msgstr[0] "%d দিনের ফ্রি ট্রায়াল শুরু করুন"
+msgstr[1] "%d দিনের ফ্রি ট্রায়াল শুরু করুন"
+
+#. translators: %d: number of days
+#: build/dashboard.js:8
+#, js-format
+msgid "Try Pro free for %d day"
+msgid_plural "Try Pro free for %d days"
+msgstr[0] "%d দিন ফ্রিতে Pro ব্যবহার করে দেখুন"
+msgstr[1] "%d দিন ফ্রিতে Pro ব্যবহার করে দেখুন"
+
+#: build/dashboard.js:8
+msgid "Every Pro feature on one website. Cancel before the trial ends and you pay nothing."
+msgstr "একটি ওয়েবসাইটে সব Pro ফিচার। ট্রায়াল শেষ হওয়ার আগে বাতিল করলে কিছুই দিতে হবে না।"
+
+#: build/dashboard.js:8
+msgid "Every Pro feature on one website, no card needed. When the trial ends, pick a plan or keep using the free plugin."
+msgstr "একটি ওয়েবসাইটে সব Pro ফিচার, কোনো কার্ড লাগবে না। ট্রায়াল শেষ হলে একটি প্ল্যান বেছে নিন অথবা ফ্রি প্লাগইনটি ব্যবহার করতে থাকুন।"
+
+#: build/dashboard.js:8
+msgid "The Pro plans could not be loaded right now. Please try again later."
+msgstr "Pro প্ল্যানগুলো এখন লোড করা যায়নি। অনুগ্রহ করে পরে আবার চেষ্টা করুন।"
+
+#: build/dashboard.js:8
+msgid "SoftIcon Flipbook Pro is coming soon."
+msgstr "SoftIcon Flipbook Pro শীঘ্রই আসছে।"
+
+#: build/dashboard.js:8
+msgid "Every Pro feature in one minute"
+msgstr "এক মিনিটে সব Pro ফিচার"
+
+#: build/dashboard.js:8
+msgid "Watch every Pro feature in one minute"
+msgstr "এক মিনিটে সব Pro ফিচার দেখুন"
+
+#: build/dashboard.js:8
+msgid "Pay once, use it for life"
+msgstr "একবার কিনুন, আজীবন ব্যবহার করুন"
+
+#: build/dashboard.js:8
+msgid "Pick your plan"
+msgstr "আপনার প্ল্যান বেছে নিন"
+
+#: build/dashboard.js:8
+msgid "Every plan has all Pro features; pick how many websites you need."
+msgstr "প্রতিটি প্ল্যানে সব Pro ফিচার আছে; আপনার কয়টি ওয়েবসাইট দরকার তা বেছে নিন।"
+
+#: build/dashboard.js:8
+msgid "Every free feature"
+msgstr "সব ফ্রি ফিচার"
+
+#: build/dashboard.js:8
+msgid "Secure checkout by Freemius. Pro replaces the free plugin and keeps every book you made."
+msgstr "Freemius-এর মাধ্যমে নিরাপদ চেকআউট। Pro ফ্রি প্লাগইনের জায়গা নেয় এবং আপনার তৈরি প্রতিটি বই রেখে দেয়।"
+
+#: build/dashboard.js:8
+#: build/dashboard.js:10
+msgid "Compare Free and Pro"
+msgstr "ফ্রি ও Pro তুলনা করুন"
+
+#: build/dashboard.js:8
+msgid "Included"
+msgstr "অন্তর্ভুক্ত"
+
+#: build/dashboard.js:8
+msgid "Not included"
+msgstr "অন্তর্ভুক্ত নয়"
+
+#: build/dashboard.js:8
+msgid "In Free and Pro"
+msgstr "ফ্রি ও Pro-তে"
+
+#: build/dashboard.js:8
+msgid "Only in Pro"
+msgstr "শুধু Pro-তে"
+
+#: build/dashboard.js:8
+msgid "Compare"
+msgstr "তুলনা"
+
+#: build/dashboard.js:8
+msgid "Free vs Pro at a glance"
+msgstr "এক নজরে ফ্রি বনাম Pro"
+
+#: build/dashboard.js:8
+#, js-format
+msgid "See what you get when you upgrade. %s features are only in Pro."
+msgstr "আপগ্রেড করলে কী পাবেন দেখুন। %sটি ফিচার শুধু Pro-তে আছে।"
+
+#: build/dashboard.js:8
+msgid "Free"
+msgstr "ফ্রি"
+
+#: build/dashboard.js:8
+msgid "Free forever, everything you need to put books on your site."
+msgstr "চিরকাল ফ্রি, আপনার সাইটে বই রাখতে যা যা দরকার সবই আছে।"
+
+#: build/dashboard.js:8
+msgid "forever"
+msgstr "চিরকাল"
+
+#: build/dashboard.js:8
+msgid "You already have it"
+msgstr "এটি আপনার কাছে আগেই আছে"
+
+#: build/dashboard.js:8
+msgid "Plans for more websites"
+msgstr "আরও ওয়েবসাইটের জন্য প্ল্যান"
+
+#: build/dashboard.js:8
+msgid "Feature breakdown"
+msgstr "ফিচারের বিবরণ"
+
+#: build/dashboard.js:8
+msgid "Filter features"
+msgstr "ফিচার ফিল্টার করুন"
+
+#: build/dashboard.js:8
+msgid "Filter features…"
+msgstr "ফিচার ফিল্টার করুন…"
+
+#: build/dashboard.js:8
+msgid "Feature"
+msgstr "ফিচার"
+
+#: build/dashboard.js:8
+msgid "No features match."
+msgstr "কোনো ফিচার মেলেনি।"
+
+#: build/dashboard.js:8
+msgid "Plugin"
+msgstr "প্লাগইন"
+
+#: build/dashboard.js:8
+msgid "no license"
+msgstr "লাইসেন্স নেই"
+
+#: build/dashboard.js:8
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Theme"
+msgstr "থিম"
+
+#: build/dashboard.js:8
+msgid "Browser"
+msgstr "ব্রাউজার"
+
+#: build/dashboard.js:8
+msgid "How do I add a flipbook?"
+msgstr "কীভাবে ফ্লিপবুক যোগ করব?"
+
+#: build/dashboard.js:8
+msgid "Edit a page, open the block inserter, search for Flipbook and add the block. Pick a PDF from your Media Library or upload one, and the book appears right away."
+msgstr "একটি পাতা সম্পাদনা করুন, ব্লক ইনসার্টার খুলুন, Flipbook খুঁজে ব্লকটি যোগ করুন। মিডিয়া লাইব্রেরি থেকে একটি PDF বেছে নিন বা আপলোড করুন, বইটি সঙ্গে সঙ্গে দেখা যাবে।"
+
+#: build/dashboard.js:8
+msgid "Does it work with the Classic Editor, Elementor or other page builders?"
+msgstr "এটি কি ক্লাসিক এডিটর, Elementor বা অন্য পেজ বিল্ডারের সাথে কাজ করে?"
+
+#: build/dashboard.js:8
+msgid "Yes. Go to Flipbook → All Flipbooks, add a flipbook, set it up and publish it. The list shows its shortcode, such as [softicon_flipbook id=\"123\"]; paste it where the flipbook should be."
+msgstr "হ্যাঁ। Flipbook → সব ফ্লিপবুক-এ যান, একটি ফ্লিপবুক যোগ করুন, সেট আপ করে প্রকাশ করুন। তালিকায় এর শর্টকোড দেখা যায়, যেমন [softicon_flipbook id=\"123\"]; ফ্লিপবুকটি যেখানে চান সেখানে এটি পেস্ট করুন।"
+
+#: build/dashboard.js:8
+msgid "My PDF from another website does not load"
+msgstr "অন্য ওয়েবসাইট থেকে আমার PDF লোড হচ্ছে না"
+
+#: build/dashboard.js:8
+msgid "Browsers only read a PDF from another website when that site allows it (CORS). Upload the PDF to your Media Library and it always works."
+msgstr "ব্রাউজার অন্য ওয়েবসাইটের PDF তখনই পড়ে, যখন সেই সাইট অনুমতি দেয় (CORS)। PDF-টি আপনার মিডিয়া লাইব্রেরিতে আপলোড করুন, তাহলে সবসময় কাজ করবে।"
+
+#: build/dashboard.js:8
+msgid "Can the flipbook open in a popup?"
+msgstr "ফ্লিপবুক কি পপআপে খুলতে পারে?"
+
+#: build/dashboard.js:8
+msgid "Yes. Select the flipbook, open the Style tab and turn on Open in a lightbox under Display. A cover, a button or a text link shows on the page, and a click opens the book."
+msgstr "হ্যাঁ। ফ্লিপবুকটি নির্বাচন করুন, স্টাইল ট্যাব খুলুন এবং প্রদর্শন-এর নিচে পপআপে খুলুন চালু করুন। পাতায় একটি প্রচ্ছদ, বাটন বা টেক্সট লিংক দেখা যায়, আর ক্লিক করলে বইটি খোলে।"
+
+#: build/dashboard.js:8
+msgid "How do I link to a page of the book?"
+msgstr "বইয়ের কোনো পাতায় কীভাবে লিংক করব?"
+
+#: build/dashboard.js:8
+msgid "Add #page= and the number to the page address, for example example.com/catalog/#page=12. Links like <a href=\"#page=8\"> on the same page turn the book there."
+msgstr "পাতার ঠিকানার শেষে #page= এবং সংখ্যাটি যোগ করুন, যেমন example.com/catalog/#page=12। একই পাতায় <a href=\"#page=8\">-এর মতো লিংক বইটিকে সেই পাতায় উল্টে নিয়ে যায়।"
+
+#: build/dashboard.js:8
+msgid "How do I hide the download button?"
+msgstr "ডাউনলোড বাটন কীভাবে লুকাব?"
+
+#: build/dashboard.js:8
+msgid "Select the flipbook and turn off Download button in the Toolbar panel of the General tab."
+msgstr "ফ্লিপবুকটি নির্বাচন করুন এবং সাধারণ ট্যাবের টুলবার প্যানেলে ডাউনলোড বাটন বন্ধ করুন।"
+
+#: build/dashboard.js:8
+msgid "Does it work with caching and minify plugins?"
+msgstr "এটি কি ক্যাশিং ও মিনিফাই প্লাগইনের সাথে কাজ করে?"
+
+#: build/dashboard.js:8
+msgid "Yes. The block tells its script where the plugin's files are, so combining or moving scripts does not break the flipbook. After an update, clear your cache once."
+msgstr "হ্যাঁ। ব্লকটি তার স্ক্রিপ্টকে জানিয়ে দেয় প্লাগইনের ফাইলগুলো কোথায়, তাই স্ক্রিপ্ট একত্র করলে বা সরালেও ফ্লিপবুক নষ্ট হয় না। আপডেটের পরে একবার ক্যাশ মুছে ফেলুন।"
+
+#: build/dashboard.js:8
+msgid "Does it slow down my pages?"
+msgstr "এটি কি আমার পাতাগুলো ধীর করে?"
+
+#: build/dashboard.js:8
+msgid "The page gets a 35 KB script (12 KB compressed). The PDF engine loads only when a flipbook comes near the screen, or when a lightbox is opened."
+msgstr "পাতায় একটি 35 KB স্ক্রিপ্ট যোগ হয় (সংকুচিত অবস্থায় 12 KB)। PDF ইঞ্জিন লোড হয় শুধু যখন কোনো ফ্লিপবুক স্ক্রিনের কাছাকাছি আসে, বা পপআপ খোলা হয়।"
+
+#: build/dashboard.js:8
+msgid "Open a support ticket"
+msgstr "একটি সাপোর্ট টিকিট খুলুন"
+
+#: build/dashboard.js:8
+msgid "Use the email you bought Pro with, and the developers answer you."
+msgstr "যে ইমেইল দিয়ে Pro কিনেছেন সেটি ব্যবহার করুন, ডেভেলপাররাই আপনাকে উত্তর দেবেন।"
+
+#: build/dashboard.js:8
+msgid "Tell us what happened; the people who build the plugin answer."
+msgstr "কী হয়েছে আমাদের জানান; যাঁরা প্লাগইনটি তৈরি করেন তাঁরাই উত্তর দেন।"
+
+#: build/dashboard.js:8
+msgid "Write to us"
+msgstr "আমাদের লিখুন"
+
+#: build/dashboard.js:8
+msgid "Documentation"
+msgstr "ডকুমেন্টেশন"
+
+#: build/dashboard.js:8
+msgid "Guides for every setting, step by step."
+msgstr "প্রতিটি সেটিং-এর গাইড, ধাপে ধাপে।"
+
+#: build/dashboard.js:8
+msgid "Read the docs"
+msgstr "ডকুমেন্টেশন পড়ুন"
+
+#: build/dashboard.js:8
+msgid "Short videos, most under a minute."
+msgstr "ছোট ভিডিও, বেশিরভাগই এক মিনিটের কম।"
+
+#: build/dashboard.js:8
+msgid "Watch here"
+msgstr "এখানে দেখুন"
+
+#: build/dashboard.js:8
+msgid "Community forum"
+msgstr "কমিউনিটি ফোরাম"
+
+#: build/dashboard.js:8
+msgid "Ask in public on WordPress.org, and search past answers."
+msgstr "WordPress.org-এ সবার সামনে জিজ্ঞাসা করুন, এবং আগের উত্তরগুলো খুঁজে দেখুন।"
+
+#: build/dashboard.js:8
+msgid "Visit the forum"
+msgstr "ফোরামে যান"
+
+#: build/dashboard.js:8
+msgid "Fastest"
+msgstr "সবচেয়ে দ্রুত"
+
+#: build/dashboard.js:8
+msgid "Support"
+msgstr "সাপোর্ট"
+
+#: build/dashboard.js:8
+msgid "How can we help?"
+msgstr "আমরা কীভাবে সাহায্য করতে পারি?"
+
+#: build/dashboard.js:8
+msgid "Free or Pro, a real person reads every message: the developers who build SoftIcon Flipbook."
+msgstr "ফ্রি হোক বা Pro, প্রতিটি বার্তা একজন সত্যিকারের মানুষ পড়েন: SoftIcon Flipbook তৈরি করেন যে ডেভেলপাররা।"
+
+#: build/dashboard.js:8
+msgid "Search the answers"
+msgstr "উত্তর খুঁজুন"
+
+#: build/dashboard.js:8
+msgid "Quick answers"
+msgstr "দ্রুত উত্তর"
+
+#. translators: %d: the number of answers that match the search
+#: build/dashboard.js:9
+#, js-format
+msgid "%d found"
+msgstr "%dটি পাওয়া গেছে"
+
+#: build/dashboard.js:9
+msgid "The questions people ask most"
+msgstr "মানুষ সবচেয়ে বেশি যে প্রশ্নগুলো করেন"
+
+#: build/dashboard.js:9
+msgid "Watch how"
+msgstr "কীভাবে, দেখুন"
+
+#: build/dashboard.js:9
+msgid "No quick answer for that."
+msgstr "এর কোনো দ্রুত উত্তর নেই।"
+
+#: build/dashboard.js:9
+msgid "Ask us instead"
+msgstr "বরং আমাদের জিজ্ঞাসা করুন"
+
+#: build/dashboard.js:9
+msgid "All questions and answers"
+msgstr "সব প্রশ্ন ও উত্তর"
+
+#: build/dashboard.js:9
+msgid "Your site details"
+msgstr "আপনার সাইটের বিবরণ"
+
+#: build/dashboard.js:9
+msgid "Paste these into your ticket with the address of the page and what you see. They are only copied, never sent."
+msgstr "পাতার ঠিকানা এবং আপনি কী দেখছেন তার সাথে এগুলো আপনার টিকিটে পেস্ট করুন। এগুলো শুধু কপি হয়, কখনো পাঠানো হয় না।"
+
+#: build/dashboard.js:9
+#: build/index.js:7
+#: build/view.js:2
+msgid "Email"
+msgstr "ইমেইল"
+
+#: build/dashboard.js:9
+msgid "Licenses and downloads"
+msgstr "লাইসেন্স ও ডাউনলোড"
+
+#: build/dashboard.js:9
+msgid "Your account"
+msgstr "আপনার অ্যাকাউন্ট"
+
+#: build/dashboard.js:9
+msgid "Sales and billing"
+msgstr "বিক্রয় ও বিলিং"
+
+#: build/dashboard.js:9
+msgid "14-day money-back on Pro"
+msgstr "Pro-তে 14 দিনের টাকা ফেরত"
+
+#: build/dashboard.js:9
+msgid "Pro plans"
+msgstr "Pro প্ল্যান"
+
+#: build/dashboard.js:9
+msgid "A review helps other people find it and keeps it free."
+msgstr "একটি রিভিউ অন্যদের এটি খুঁজে পেতে সাহায্য করে এবং এটিকে ফ্রি রাখে।"
+
+#: build/dashboard.js:9
+msgid "Source on GitHub"
+msgstr "GitHub-এ সোর্স কোড"
+
+#: build/dashboard.js:9
+msgid "Spring catalog"
+msgstr "বসন্তের ক্যাটালগ"
+
+#: build/dashboard.js:9
+msgid "Room guide"
+msgstr "রুম গাইড"
+
+#: build/dashboard.js:9
+msgid "Price list"
+msgstr "মূল্য তালিকা"
+
+#: build/dashboard.js:9
+msgid "Period"
+msgstr "সময়কাল"
+
+#: build/dashboard.js:9
+msgid "7 days"
+msgstr "7 দিন"
+
+#: build/dashboard.js:9
+msgid "30 days"
+msgstr "30 দিন"
+
+#: build/dashboard.js:9
+msgid "90 days"
+msgstr "90 দিন"
+
+#: build/dashboard.js:9
+msgid "Views"
+msgstr "ভিউ"
+
+#: build/dashboard.js:9
+msgid "Pages read"
+msgstr "পড়া পাতা"
+
+#: build/dashboard.js:9
+msgid "Pages per view"
+msgstr "প্রতি ভিউতে পাতা"
+
+#: build/dashboard.js:9
+msgid "Downloads"
+msgstr "ডাউনলোড"
+
+#: build/dashboard.js:9
+msgid "Views per day"
+msgstr "প্রতিদিনের ভিউ"
+
+#: build/dashboard.js:9
+msgid "Book"
+msgstr "বই"
+
+#: build/dashboard.js:9
+msgid "Today"
+msgstr "আজ"
+
+#: build/dashboard.js:9
+msgid "Yesterday"
+msgstr "গতকাল"
+
+#: build/dashboard.js:9
+msgid "2 days ago"
+msgstr "2 দিন আগে"
+
+#: build/dashboard.js:9
+msgid "3 days ago"
+msgstr "3 দিন আগে"
+
+#: build/dashboard.js:9
+msgid "Search leads"
+msgstr "লিড খুঁজুন"
+
+#: build/dashboard.js:9
+msgid "Download CSV"
+msgstr "CSV ডাউনলোড করুন"
+
+#: build/dashboard.js:9
+msgid "Name"
+msgstr "নাম"
+
+#: build/dashboard.js:9
+msgid "Asked at page"
+msgstr "যে পাতায় চাওয়া হয়েছে"
+
+#: build/dashboard.js:9
+msgid "When"
+msgstr "কখন"
+
+#: build/dashboard.js:9
+msgid "No sample lead matches."
+msgstr "কোনো নমুনা লিড মেলেনি।"
+
+#: build/dashboard.js:9
+msgid "Toolbar on every book"
+msgstr "প্রতিটি বইয়ের টুলবার"
+
+#: build/dashboard.js:9
+msgid "Download"
+msgstr "ডাউনলোড"
+
+#: build/dashboard.js:9
+#: build/index.js:13
+#: build/view.js:8
+msgid "Print"
+msgstr "প্রিন্ট"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Thumbnails"
+msgstr "থাম্বনেইল"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Search"
+msgstr "খুঁজুন"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Share"
+msgstr "শেয়ার"
+
+#: build/dashboard.js:9
+msgid "Sound"
+msgstr "শব্দ"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Design"
+msgstr "ডিজাইন"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Background"
+msgstr "ব্যাকগ্রাউন্ড"
+
+#: build/dashboard.js:9
+msgid "Theme color"
+msgstr "থিমের রং"
+
+#: build/dashboard.js:9
+msgid "Count opens and pages read"
+msgstr "খোলা ও পড়া পাতা গণনা করুন"
+
+#: build/dashboard.js:9
+msgid "Reading analytics for every book. Nothing personal is stored and no cookies are set."
+msgstr "প্রতিটি বইয়ের পড়ার অ্যানালিটিক্স। ব্যক্তিগত কিছুই সংরক্ষিত হয় না এবং কোনো কুকি সেট হয় না।"
+
+#: build/dashboard.js:9
+msgid "Do not count logged-in editors"
+msgstr "লগ-ইন করা এডিটরদের গণনা করবেন না"
+
+#: build/dashboard.js:9
+msgid "Your own visits while you work on the site are left out."
+msgstr "সাইটে কাজ করার সময় আপনার নিজের ভিজিট বাদ দেওয়া হয়।"
+
+#: build/dashboard.js:9
+msgid "Email me each new lead"
+msgstr "প্রতিটি নতুন লিড আমাকে ইমেইল করুন"
+
+#: build/dashboard.js:9
+msgid "Sent to the site admin email."
+msgstr "সাইট অ্যাডমিনের ইমেইলে পাঠানো হয়।"
+
+#: build/dashboard.js:9
+msgid "Show other plugins' flipbooks"
+msgstr "অন্য প্লাগইনের ফ্লিপবুক দেখান"
+
+#: build/dashboard.js:9
+msgid "Switching from DearFlip, 3D FlipBook, Real3D, Flipa, TNC or PDF Embedder: once it is deactivated, its books in your posts show as SoftIcon flipbooks."
+msgstr "DearFlip, 3D FlipBook, Real3D, Flipa, TNC বা PDF Embedder থেকে আসছেন: সেটি নিষ্ক্রিয় করা হলে আপনার পোস্টে থাকা এর বইগুলো SoftIcon ফ্লিপবুক হিসেবে দেখা যায়।"
+
+#: build/dashboard.js:9
+msgid "Send events to Google Analytics"
+msgstr "Google Analytics-এ ইভেন্ট পাঠান"
+
+#: build/dashboard.js:9
+msgid "When the site already has Google Analytics or Tag Manager: opens, pages read, finished books and downloads."
+msgstr "যখন সাইটে আগে থেকেই Google Analytics বা Tag Manager আছে: খোলা, পড়া পাতা, শেষ করা বই ও ডাউনলোড।"
+
+#: build/dashboard.js:9
+msgid "Save settings"
+msgstr "সেটিংস সংরক্ষণ করুন"
+
+#: build/dashboard.js:9
+msgid "Try it"
+msgstr "চেষ্টা করুন"
+
+#. translators: %s: the Pro feature, such as Reading analytics
+#: build/dashboard.js:10
+#, js-format
+msgid "A working demo of %s with sample data. Click around; nothing is saved."
+msgstr "নমুনা ডেটাসহ %s-এর একটি সক্রিয় ডেমো। ঘুরে দেখুন; কিছুই সংরক্ষিত হয় না।"
+
+#: build/dashboard.js:10
+msgid "Insights"
+msgstr "অন্তর্দৃষ্টি"
+
+#: build/dashboard.js:10
+msgid "See how many people open each book and how far they read."
+msgstr "দেখুন কতজন প্রতিটি বই খোলেন এবং কতদূর পড়েন।"
+
+#: build/dashboard.js:10
+msgid "Views, pages read and downloads for every book"
+msgstr "প্রতিটি বইয়ের ভিউ, পড়া পাতা ও ডাউনলোড"
+
+#: build/dashboard.js:10
+msgid "A chart per day, for 7, 30 or 90 days"
+msgstr "প্রতিদিনের চার্ট, 7, 30 বা 90 দিনের জন্য"
+
+#: build/dashboard.js:10
+msgid "No cookies and nothing personal stored"
+msgstr "কোনো কুকি নেই, ব্যক্তিগত কিছুই সংরক্ষিত হয় না"
+
+#: build/dashboard.js:10
+msgid "Download the numbers as a CSV file"
+msgstr "সংখ্যাগুলো CSV ফাইল হিসেবে ডাউনলোড করুন"
+
+#: build/dashboard.js:10
+msgid "Audience"
+msgstr "দর্শক"
+
+#: build/dashboard.js:10
+msgid "Readers leave their email to keep reading after a few pages."
+msgstr "কয়েক পাতার পর পড়া চালিয়ে যেতে পাঠকেরা তাঁদের ইমেইল দেন।"
+
+#: build/dashboard.js:10
+msgid "Choose after how many pages the form shows"
+msgstr "কত পাতার পরে ফর্মটি দেখাবে তা বেছে নিন"
+
+#: build/dashboard.js:10
+msgid "Every lead saved on your own site"
+msgstr "প্রতিটি লিড আপনার নিজের সাইটেই সংরক্ষিত"
+
+#: build/dashboard.js:10
+msgid "An email to you for each new lead"
+msgstr "প্রতিটি নতুন লিডের জন্য আপনাকে একটি ইমেইল"
+
+#: build/dashboard.js:10
+msgid "Download your leads as a CSV file"
+msgstr "আপনার লিডগুলো CSV ফাইল হিসেবে ডাউনলোড করুন"
+
+#: build/dashboard.js:10
+msgid "Appearance"
+msgstr "চেহারা"
+
+#: build/dashboard.js:10
+msgid "Site defaults"
+msgstr "সাইটের ডিফল্ট"
+
+#: build/dashboard.js:10
+msgid "Set the toolbar, size, colors and more once, and every flipbook uses them. A book can still change any setting for itself."
+msgstr "টুলবার, আকার, রং ও আরও অনেক কিছু একবার সেট করুন, প্রতিটি ফ্লিপবুক সেগুলো ব্যবহার করবে। কোনো বই চাইলে নিজের জন্য যেকোনো সেটিং বদলাতে পারে।"
+
+#: build/dashboard.js:10
+msgid "Hide the download button on every book at once"
+msgstr "একসাথে সব বইয়ের ডাউনলোড বাটন লুকান"
+
+#: build/dashboard.js:10
+msgid "Your brand colors and height on each new book"
+msgstr "প্রতিটি নতুন বইয়ে আপনার ব্র্যান্ডের রং ও উচ্চতা"
+
+#: build/dashboard.js:10
+msgid "Right to left for every book on an Arabic, Hebrew or Urdu site"
+msgstr "আরবি, হিব্রু বা উর্দু সাইটে প্রতিটি বইয়ের জন্য ডান থেকে বামে"
+
+#: build/dashboard.js:10
+msgid "A live preview before you save"
+msgstr "সংরক্ষণের আগে লাইভ প্রিভিউ"
+
+#: build/dashboard.js:10
+msgid "Presets: save a book's look and give it to other books in one click"
+msgstr "প্রিসেট: একটি বইয়ের চেহারা সংরক্ষণ করে এক ক্লিকে অন্য বইগুলোকে দিন"
+
+#: build/dashboard.js:10
+msgid "Move the defaults and presets to another site in one file"
+msgstr "ডিফল্ট ও প্রিসেটগুলো একটি ফাইলে অন্য সাইটে নিয়ে যান"
+
+#: build/dashboard.js:10
+msgid "Site"
+msgstr "সাইট"
+
+#: build/dashboard.js:10
+msgid "The site-wide switches for reading analytics, lead emails, Google Analytics, PDF links and books from other flipbook plugins."
+msgstr "পড়ার অ্যানালিটিক্স, লিড ইমেইল, Google Analytics, PDF লিংক এবং অন্য ফ্লিপবুক প্লাগইনের বইয়ের জন্য সাইট-জুড়ে সুইচ।"
+
+#: build/dashboard.js:10
+msgid "Turn reading analytics on or off"
+msgstr "পড়ার অ্যানালিটিক্স চালু বা বন্ধ করুন"
+
+#: build/dashboard.js:10
+msgid "Leave out your own visits while you work"
+msgstr "কাজ করার সময় নিজের ভিজিট বাদ দিন"
+
+#: build/dashboard.js:10
+msgid "Get an email for each new lead"
+msgstr "প্রতিটি নতুন লিডের জন্য একটি ইমেইল পান"
+
+#: build/dashboard.js:10
+msgid "Send opens and pages read to Google Analytics"
+msgstr "খোলা ও পড়া পাতার তথ্য Google Analytics-এ পাঠান"
+
+#: build/dashboard.js:10
+msgid "Show the books of a flipbook plugin you left as SoftIcon flipbooks"
+msgstr "যে ফ্লিপবুক প্লাগইন ছেড়ে এসেছেন তার বইগুলো SoftIcon ফ্লিপবুক হিসেবে দেখান"
+
+#: build/dashboard.js:10
+msgid "Open every link to a PDF of your site as a flipbook"
+msgstr "আপনার সাইটের PDF-এর প্রতিটি লিংক ফ্লিপবুক হিসেবে খুলুন"
+
+#: build/dashboard.js:10
+msgid "See Pro plans"
+msgstr "Pro প্ল্যান দেখুন"
+
+#: build/dashboard.js:10
+msgid "Watch it in action"
+msgstr "কাজ করতে দেখুন"
+
+#: build/index.js:1
+msgid "Reset"
+msgstr "রিসেট"
+
+#: build/index.js:2
+#, js-format
+msgid "%s color"
+msgstr "%s রং"
+
+#: build/index.js:2
+msgid "(opens in a new tab)"
+msgstr "(নতুন ট্যাবে খোলে)"
+
+#: build/index.js:2
+msgid "Pro feature"
+msgstr "Pro ফিচার"
+
+#: build/index.js:2
+msgid "Unlock with Pro"
+msgstr "Pro দিয়ে আনলক করুন"
+
+#: build/index.js:2
+msgid "Uploading…"
+msgstr "আপলোড হচ্ছে…"
+
+#: build/index.js:2
+msgid "Upload"
+msgstr "আপলোড"
+
+#: build/index.js:2
+msgid "PDF link"
+msgstr "PDF লিংক"
+
+#: build/index.js:2
+msgid "Apply"
+msgstr "প্রয়োগ করুন"
+
+#: build/index.js:2
+msgid "In the Media Library"
+msgstr "মিডিয়া লাইব্রেরিতে"
+
+#. translators: %s: the website the PDF link points to
+#: build/index.js:3
+#, js-format
+msgid "Link to %s"
+msgstr "%s-এর লিংক"
+
+#: build/index.js:3
+msgid "a website"
+msgstr "একটি ওয়েবসাইট"
+
+#: build/index.js:3
+#: build/index.js:4
+msgid "Media Library"
+msgstr "মিডিয়া লাইব্রেরি"
+
+#: build/index.js:3
+msgid "Showing a PDF from Google Drive, or from a website that does not allow it, is available in Pro."
+msgstr "Google Drive থেকে, বা যে ওয়েবসাইট অনুমতি দেয় না সেখান থেকে PDF দেখানো Pro-তে পাওয়া যায়।"
+
+#: build/index.js:3
+msgid "Insert from URL"
+msgstr "URL থেকে সন্নিবেশ করুন"
+
+#: build/index.js:3
+msgid "A PDF on Google Drive? Watch how, in a minute"
+msgstr "Google Drive-এ PDF? কীভাবে করবেন, এক মিনিটে দেখুন"
+
+#. translators: %d: how many pages the book has
+#: build/index.js:4
+#, js-format
+msgid "%d page"
+msgid_plural "%d pages"
+msgstr[0] "%d পাতা"
+msgstr[1] "%d পাতা"
+
+#: build/index.js:4
+#: build/index.js:18
+msgid "Edit pages"
+msgstr "পাতা সম্পাদনা করুন"
+
+#: build/index.js:4
+msgid "Chapter title"
+msgstr "অধ্যায়ের শিরোনাম"
+
+#. translators: %d: the entry's number in the list
+#: build/index.js:5
+#, js-format
+msgid "Title of entry %d"
+msgstr "এন্ট্রি %d-এর শিরোনাম"
+
+#: build/index.js:5
+#: build/index.js:15
+#: build/view.js:10
+msgid "Page"
+msgstr "পাতা"
+
+#. translators: %d: the entry's number in the list
+#: build/index.js:6
+#, js-format
+msgid "Page of entry %d"
+msgstr "এন্ট্রি %d-এর পাতা"
+
+#: build/index.js:6
+msgid "Move up"
+msgstr "ওপরে সরান"
+
+#: build/index.js:6
+msgid "Move down"
+msgstr "নিচে সরান"
+
+#: build/index.js:6
+msgid "Remove"
+msgstr "সরান"
+
+#: build/index.js:6
+msgid "Add entry"
+msgstr "এন্ট্রি যোগ করুন"
+
+#: build/index.js:6
+msgid "Open at page"
+msgstr "যে পাতায় খুলবে"
+
+#: build/index.js:6
+msgid "Paste it in the Classic Editor, Elementor or any page builder to show this flipbook there."
+msgstr "এই ফ্লিপবুকটি সেখানে দেখাতে এটি ক্লাসিক এডিটর, Elementor বা যেকোনো পেজ বিল্ডারে পেস্ট করুন।"
+
+#: build/index.js:6
+msgid "It shows the flipbook once it is published."
+msgstr "প্রকাশিত হলে এটি ফ্লিপবুকটি দেখায়।"
+
+#: build/index.js:6
+msgid "Where to paste it: the Classic Editor, Elementor and more"
+msgstr "কোথায় পেস্ট করবেন: ক্লাসিক এডিটর, Elementor ও আরও"
+
+#: build/index.js:6
+msgid "Change a setting in one place"
+msgstr "এক জায়গায় একটি সেটিং বদলান"
+
+#: build/index.js:6
+msgid "Add a setting to the shortcode to change it only where you paste it; this flipbook keeps its own everywhere else. For example:"
+msgstr "শুধু যেখানে পেস্ট করছেন সেখানে বদলাতে শর্টকোডে একটি সেটিং যোগ করুন; অন্য সব জায়গায় এই ফ্লিপবুক নিজের সেটিং রাখে। যেমন:"
+
+#: build/index.js:6
+msgid "More:"
+msgstr "আরও:"
+
+#: build/index.js:6
+msgid "Yes or no settings take yes, no, true, false, 1 or 0. A name or value the flipbook does not know is left out, with a note that only its editors see."
+msgstr "হ্যাঁ/না সেটিং yes, no, true, false, 1 বা 0 নেয়। ফ্লিপবুক যে নাম বা মান চেনে না তা বাদ দেওয়া হয়, সাথে একটি নোট থাকে যা শুধু এর এডিটররা দেখেন।"
+
+#: build/index.js:6
+msgid "Every setting explained, in 2 minutes"
+msgstr "প্রতিটি সেটিং-এর ব্যাখ্যা, 2 মিনিটে"
+
+#: build/index.js:6
+msgid "The plugin in your language: 12 languages, in a minute"
+msgstr "আপনার ভাষায় প্লাগইন: ১২টি ভাষা, এক মিনিটে"
+
+#: build/index.js:6
+msgid "Email:"
+msgstr "ইমেইল:"
+
+#: build/index.js:6
+msgid "Source"
+msgstr "সোর্স"
+
+#: build/index.js:6
+msgid "Pages from"
+msgstr "পাতার উৎস"
+
+#: build/index.js:6
+msgid "PDF"
+msgstr "PDF"
+
+#: build/index.js:6
+msgid "PDFs from your Media Library always work. A link to a PDF on another website works only if that site allows it."
+msgstr "আপনার মিডিয়া লাইব্রেরির PDF সবসময় কাজ করে। অন্য ওয়েবসাইটের PDF-এর লিংক শুধু তখনই কাজ করে যখন সেই সাইট অনুমতি দেয়।"
+
+#: build/index.js:6
+msgid "Taking each post's PDF from a custom field (Meta Box, ACF), text readers can select and copy, and a text version search engines can read, are available in Pro."
+msgstr "প্রতিটি পোস্টের PDF কাস্টম ফিল্ড (Meta Box, ACF) থেকে নেওয়া, পাঠকেরা নির্বাচন ও কপি করতে পারেন এমন লেখা, এবং সার্চ ইঞ্জিন পড়তে পারে এমন টেক্সট সংস্করণ Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Watch: each post's own PDF from Meta Box or ACF"
+msgstr "দেখুন: Meta Box বা ACF থেকে প্রতিটি পোস্টের নিজস্ব PDF"
+
+#: build/index.js:6
+msgid "Links in the PDF"
+msgstr "PDF-এর লিংক"
+
+#: build/index.js:6
+msgid "Web, email and page links inside the PDF can be clicked. Web links open in a new tab, page links turn the book."
+msgstr "PDF-এর ভেতরের ওয়েব, ইমেইল ও পাতার লিংকে ক্লিক করা যায়। ওয়েব লিংক নতুন ট্যাবে খোলে, পাতার লিংক বইয়ের পাতা উল্টায়।"
+
+#: build/index.js:6
+msgid "Pages"
+msgstr "পাতাসমূহ"
+
+#: build/index.js:6
+msgid "Each image is one page. Drag them in the media window to change the order."
+msgstr "প্রতিটি ছবি একটি পাতা। ক্রম বদলাতে মিডিয়া উইন্ডোতে টেনে সরান।"
+
+#: build/index.js:6
+msgid "How pages move"
+msgstr "পাতা কীভাবে নড়ে"
+
+#: build/index.js:6
+msgid "Turn: like a book. Scroll: one page under the other, in a box as tall as the book, easier on long documents and small screens. Scroll on phones: scroll on phones, turn on bigger screens."
+msgstr "উল্টানো: বইয়ের মতো। স্ক্রল: একটি পাতার নিচে আরেকটি, বইয়ের সমান উঁচু একটি বাক্সে, লম্বা ডকুমেন্ট ও ছোট স্ক্রিনে সহজ। ফোনে স্ক্রল: ফোনে স্ক্রল, বড় স্ক্রিনে উল্টানো।"
+
+#: build/index.js:6
+msgid "Layout"
+msgstr "লেআউট"
+
+#: build/index.js:6
+msgid "Auto shows two pages side by side on wide screens and one page on phones. Or keep one layout everywhere."
+msgstr "অটো চওড়া স্ক্রিনে পাশাপাশি দুটি পাতা এবং ফোনে একটি পাতা দেখায়। অথবা সব জায়গায় একটি লেআউট রাখুন।"
+
+#: build/index.js:6
+msgid "Cover page"
+msgstr "প্রচ্ছদ পাতা"
+
+#: build/index.js:6
+msgid "The first and last pages turn on their own, like a printed book."
+msgstr "প্রথম ও শেষ পাতা আলাদা হয়ে ওল্টায়, ছাপা বইয়ের মতো।"
+
+#: build/index.js:6
+msgid "Page turn hint"
+msgstr "পাতা উল্টানোর ইঙ্গিত"
+
+#: build/index.js:6
+msgid "When the book first comes into view, the corner of the next page lifts once, so readers see they can turn it. Not for readers who ask their device for less motion."
+msgstr "বইটি প্রথম যখন চোখে পড়ে, পরের পাতার কোণ একবার উঠে আসে, যাতে পাঠকেরা বোঝেন পাতা উল্টানো যায়। যাঁরা ডিভাইসে কম অ্যানিমেশন চেয়েছেন তাঁদের জন্য নয়।"
+
+#: build/index.js:6
+msgid "The book opens at this page. A link ending in #page=5 opens it at page 5."
+msgstr "বইটি এই পাতায় খোলে। #page=5 দিয়ে শেষ হওয়া লিংক এটিকে পাতা 5-এ খোলে।"
+
+#: build/index.js:6
+msgid "Pages before page 1"
+msgstr "পাতা 1-এর আগের পাতা"
+
+#: build/index.js:6
+msgid "When the printed page numbers start later, such as after a cover and a contents page: the toolbar, the page box and the thumbnails then show the printed numbers, and the pages before get i, ii, iii. Links like #page=5 still count every page."
+msgstr "যখন ছাপা পাতার নম্বর পরে শুরু হয়, যেমন প্রচ্ছদ ও সূচিপত্রের পরে: তখন টুলবার, পাতার বাক্স ও থাম্বনেইলে ছাপা নম্বরগুলো দেখায়, আর আগের পাতাগুলো পায় i, ii, iii। #page=5-এর মতো লিংক তবুও প্রতিটি পাতা গোনে।"
+
+#: build/index.js:6
+msgid "Page number in the address"
+msgstr "ঠিকানায় পাতার নম্বর"
+
+#: build/index.js:6
+msgid "The address in the browser ends in #page=5 as the reader turns, so a copied address opens the same page."
+msgstr "পাঠক পাতা উল্টানোর সাথে সাথে ব্রাউজারের ঠিকানার শেষে #page=5-এর মতো অংশ বসে, তাই কপি করা ঠিকানা একই পাতা খোলে।"
+
+#: build/index.js:6
+msgid "Start with"
+msgstr "যা দিয়ে শুরু"
+
+#: build/index.js:6
+msgid "Readers first pick a page from the thumbnails or the table of contents (the PDF's bookmarks)."
+msgstr "পাঠকেরা প্রথমে থাম্বনেইল বা সূচিপত্র (PDF-এর বুকমার্ক) থেকে একটি পাতা বেছে নেন।"
+
+#: build/index.js:6
+msgid "The book"
+msgstr "বইটি"
+
+#: build/index.js:6
+msgid "The thumbnails"
+msgstr "থাম্বনেইল"
+
+#: build/index.js:6
+msgid "The table of contents"
+msgstr "সূচিপত্র"
+
+#: build/index.js:6
+msgid "Right to left"
+msgstr "ডান থেকে বামে"
+
+#: build/index.js:6
+msgid "For books read from right to left, such as Arabic, Hebrew or Urdu: the next page is on the left, and the arrows and arrow keys follow."
+msgstr "ডান থেকে বামে পড়া বইয়ের জন্য, যেমন আরবি, হিব্রু বা উর্দু: পরের পাতা বাম দিকে থাকে, আর তীরচিহ্ন ও অ্যারো কী সেই অনুযায়ী চলে।"
+
+#: build/index.js:6
+msgid "Turns the pages by itself while the book is on screen, on the published page. It holds while the mouse is over the book, stops when a reader takes over, and the toolbar gets a pause button."
+msgstr "প্রকাশিত পাতায় বইটি স্ক্রিনে থাকাকালীন নিজে নিজেই পাতা উল্টায়। মাউস বইয়ের ওপর থাকলে থেমে থাকে, পাঠক নিজে চালাতে শুরু করলে বন্ধ হয়, আর টুলবারে একটি পজ বাটন যোগ হয়।"
+
+#: build/index.js:6
+msgid "Seconds per page"
+msgstr "প্রতি পাতায় সেকেন্ড"
+
+#: build/index.js:6
+msgid "Start again at the end"
+msgstr "শেষে আবার শুরু করুন"
+
+#: build/index.js:6
+msgid "After the last page the book goes back to the first one and keeps playing."
+msgstr "শেষ পাতার পর বইটি প্রথম পাতায় ফিরে যায় এবং চলতে থাকে।"
+
+#: build/index.js:6
+msgid "Watch autoplay in 45 seconds"
+msgstr "45 সেকেন্ডে অটোপ্লে দেখুন"
+
+#: build/index.js:6
+msgid "Watch right to left and fullscreen on phones"
+msgstr "ডান থেকে বামে এবং ফোনে ফুল স্ক্রিন দেখুন"
+
+#: build/index.js:6
+msgid "Watch: Turn or Scroll, and the page turn hint"
+msgstr "দেখুন: উল্টানো বা স্ক্রল, এবং পাতা উল্টানোর ইঙ্গিত"
+
+#: build/index.js:6
+msgid "Toolbar"
+msgstr "টুলবার"
+
+#: build/index.js:6
+msgid "First and last page"
+msgstr "প্রথম ও শেষ পাতা"
+
+#: build/index.js:6
+msgid "Two more buttons beside the arrows that go straight to the first or the last page."
+msgstr "তীরচিহ্নের পাশে আরও দুটি বাটন, যা সরাসরি প্রথম বা শেষ পাতায় নিয়ে যায়।"
+
+#: build/index.js:6
+msgid "Page slider"
+msgstr "পাতা স্লাইডার"
+
+#: build/index.js:6
+msgid "A slider above the buttons: drag it to any page of a long book."
+msgstr "বাটনগুলোর ওপরে একটি স্লাইডার: লম্বা বইয়ের যেকোনো পাতায় যেতে এটি টানুন।"
+
+#: build/index.js:6
+msgid "Download button"
+msgstr "ডাউনলোড বাটন"
+
+#: build/index.js:6
+msgid "Lets visitors save the PDF."
+msgstr "ভিজিটরদের PDF সংরক্ষণ করতে দেয়।"
+
+#: build/index.js:6
+msgid "Print button"
+msgstr "প্রিন্ট বাটন"
+
+#: build/index.js:6
+msgid "Readers print the whole book. The pages are prepared in the browser first, so a long book takes a moment."
+msgstr "পাঠকেরা পুরো বই প্রিন্ট করেন। পাতাগুলো আগে ব্রাউজারে প্রস্তুত হয়, তাই লম্বা বইয়ে একটু সময় লাগে।"
+
+#: build/index.js:6
+msgid "Fullscreen button"
+msgstr "ফুল স্ক্রিন বাটন"
+
+#: build/index.js:6
+msgid "Fits the book to the screen and redraws the pages sharper."
+msgstr "বইটিকে স্ক্রিনের মাপে বসায় এবং পাতাগুলো আরও স্পষ্ট করে আঁকে।"
+
+#: build/index.js:6
+msgid "Fullscreen on phones"
+msgstr "ফোনে ফুল স্ক্রিন"
+
+#: build/index.js:6
+msgid "On a phone the book shows \"Tap to read\"; one tap opens it full screen, where the pages are easier to read."
+msgstr "ফোনে বইটিতে “পড়তে ট্যাপ করুন” দেখায়; একটি ট্যাপে এটি ফুল স্ক্রিনে খোলে, যেখানে পাতাগুলো পড়া সহজ।"
+
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Table of contents"
+msgstr "সূচিপত্র"
+
+#: build/index.js:6
+msgid "A button with the book's chapters, a click opens one: your own list below, else the PDF's bookmarks. Without either there is no button."
+msgstr "বইয়ের অধ্যায়সহ একটি বাটন, ক্লিক করলে একটি খোলে: নিচে আপনার নিজের তালিকা, নয়তো PDF-এর বুকমার্ক। দুটোর কোনোটি না থাকলে বাটন থাকে না।"
+
+#: build/index.js:6
+msgid "Your own chapters, in place of the PDF's bookmarks. Leave it empty to use them."
+msgstr "PDF-এর বুকমার্কের বদলে আপনার নিজের অধ্যায়। সেগুলো ব্যবহার করতে খালি রাখুন।"
+
+#: build/index.js:6
+msgid "Your own chapters, with the page each one starts on."
+msgstr "আপনার নিজের অধ্যায়, প্রতিটি যে পাতায় শুরু হয় সেটিসহ।"
+
+#: build/index.js:6
+msgid "One or two pages"
+msgstr "এক বা দুই পাতা"
+
+#: build/index.js:6
+msgid "A button that lets readers switch between one page and two pages side by side. Not on phones, which always show one page."
+msgstr "একটি বাটন যা দিয়ে পাঠকেরা এক পাতা ও পাশাপাশি দুই পাতার মধ্যে বদলাতে পারেন। ফোনে নয়, সেখানে সবসময় এক পাতা দেখায়।"
+
+#: build/index.js:6
+msgid "Colors for readers"
+msgstr "পাঠকদের জন্য রং"
+
+#: build/index.js:6
+msgid "A button that lets readers switch between the book colors, dark (or light) and high contrast. The choice is kept for every book on the site."
+msgstr "একটি বাটন যা দিয়ে পাঠকেরা বইয়ের রং, ডার্ক (বা লাইট) এবং হাই কনট্রাস্টের মধ্যে বদলাতে পারেন। পছন্দটি সাইটের প্রতিটি বইয়ের জন্য মনে রাখা হয়।"
+
+#: build/index.js:6
+msgid "A button that shows all pages, a click opens one."
+msgstr "একটি বাটন যা সব পাতা দেখায়, ক্লিক করলে একটি খোলে।"
+
+#: build/index.js:6
+msgid "Bookmarks, each reader coming back to the page they left, and the pages read aloud are available in Pro."
+msgstr "বুকমার্ক, প্রত্যেক পাঠক যে পাতায় ছেড়েছিলেন সেখানে ফিরে আসা, এবং পাতা জোরে পড়ে শোনানো Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Watch: bookmarks and selectable text"
+msgstr "দেখুন: বুকমার্ক ও নির্বাচনযোগ্য লেখা"
+
+#: build/index.js:6
+msgid "Zoom"
+msgstr "জুম"
+
+#: build/index.js:6
+msgid "Zoom buttons, pinch on phones and Ctrl + scroll on computers."
+msgstr "জুম বাটন, ফোনে পিঞ্চ এবং কম্পিউটারে Ctrl + স্ক্রল।"
+
+#: build/index.js:6
+msgid "A search box that lists the pages with the words, a click opens the page. PDFs only."
+msgstr "একটি সার্চ বক্স যা শব্দগুলো থাকা পাতার তালিকা দেয়, ক্লিক করলে পাতাটি খোলে। শুধু PDF-এর জন্য।"
+
+#: build/index.js:6
+msgid "A link to the page that is open: on Facebook, X, LinkedIn, Pinterest, by email or copied. Phones use their own share sheet."
+msgstr "খোলা পাতার একটি লিংক: Facebook, X, LinkedIn, Pinterest-এ, ইমেইলে বা কপি করে। ফোন তার নিজের শেয়ার শিট ব্যবহার করে।"
+
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Page turn sound"
+msgstr "পাতা উল্টানোর শব্দ"
+
+#: build/index.js:6
+msgid "Visitors can mute it from the toolbar."
+msgstr "ভিজিটররা টুলবার থেকে এটি মিউট করতে পারেন।"
+
+#: build/index.js:6
+msgid "Watch: first and last page, the page slider and your own contents"
+msgstr "দেখুন: প্রথম ও শেষ পাতা, পাতা স্লাইডার এবং আপনার নিজের সূচিপত্র"
+
+#: build/index.js:6
+msgid "Page buttons"
+msgstr "পাতার বাটন"
+
+#: build/index.js:6
+msgid "A button on a chosen page, such as a link or a WooCommerce product with its price, is available in Pro."
+msgstr "নির্বাচিত পাতায় একটি বাটন, যেমন একটি লিংক বা দামসহ একটি WooCommerce পণ্য, Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Watch page buttons in 45 seconds"
+msgstr "45 সেকেন্ডে পাতার বাটন দেখুন"
+
+#: build/index.js:6
+msgid "Hotspots"
+msgstr "হটস্পট"
+
+#: build/index.js:6
+msgid "Clickable areas on your pages, with a link, a video that plays over the book, a sound, or a WooCommerce product and its price, are available in Pro."
+msgstr "আপনার পাতায় ক্লিকযোগ্য জায়গা, যাতে থাকে একটি লিংক, বইয়ের ওপর চলা একটি ভিডিও, একটি শব্দ, বা দামসহ একটি WooCommerce পণ্য, Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Watch hotspots in 45 seconds"
+msgstr "45 সেকেন্ডে হটস্পট দেখুন"
+
+#: build/index.js:6
+msgid "Preview and paywall"
+msgstr "প্রিভিউ ও পেওয়াল"
+
+#: build/index.js:6
+msgid "A preview of the first pages for everyone, and the whole book only for logged-in readers or customers who bought a WooCommerce product, is available in Pro."
+msgstr "সবার জন্য প্রথম কয়েক পাতার প্রিভিউ, আর পুরো বই শুধু লগ-ইন করা পাঠক বা যে গ্রাহকেরা একটি WooCommerce পণ্য কিনেছেন তাঁদের জন্য, Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Asking readers for their email after a few pages is available in Pro. The leads are saved on your site."
+msgstr "কয়েক পাতার পর পাঠকদের কাছে ইমেইল চাওয়া Pro-তে পাওয়া যায়। লিডগুলো আপনার সাইটে সংরক্ষিত হয়।"
+
+#: build/index.js:6
+msgid "Watch lead capture in 45 seconds"
+msgstr "45 সেকেন্ডে লিড সংগ্রহ দেখুন"
+
+#: build/index.js:6
+msgid "Shelf"
+msgstr "তাক"
+
+#: build/index.js:6
+msgid "Showing many books on one shelf, each opening in a popup, or every book of a category, is available in Pro. The Room style puts the books in a lit bookcase: a click pulls a book out, turns it and opens it."
+msgstr "একটি তাকে অনেক বই দেখানো, যার প্রতিটি পপআপে খোলে, অথবা একটি বিভাগের সব বই দেখানো Pro-তে পাওয়া যায়। রুম স্টাইলে বইগুলো আলো-জ্বলা একটি বুকশেলফে থাকে: ক্লিক করলে একটি বই বেরিয়ে আসে, ঘুরে যায় এবং খুলে যায়।"
+
+#: build/index.js:6
+msgid "Watch the shelf in 45 seconds"
+msgstr "45 সেকেন্ডে তাক দেখুন"
+
+#: build/index.js:6
+msgid "Watch the Room style in 45 seconds"
+msgstr "45 সেকেন্ডে রুম স্টাইল দেখুন"
+
+#: build/index.js:6
+msgid "Protection"
+msgstr "সুরক্ষা"
+
+#: build/index.js:6
+msgid "Protecting the PDF (a password, no download button, no right-click, the PDF address kept out of the page) is available in Pro."
+msgstr "PDF সুরক্ষিত করা (পাসওয়ার্ড, ডাউনলোড বাটন নেই, রাইট-ক্লিক নেই, PDF-এর ঠিকানা পাতায় রাখা হয় না) Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Watch protection in 40 seconds"
+msgstr "40 সেকেন্ডে সুরক্ষা দেখুন"
+
+#: build/index.js:6
+msgid "Watermark"
+msgstr "ওয়াটারমার্ক"
+
+#: build/index.js:6
+msgid "Your words or logo drawn into every page, with the reader's name or email if you like, is available in Pro."
+msgstr "প্রতিটি পাতায় আঁকা আপনার লেখা বা লোগো, চাইলে পাঠকের নাম বা ইমেইলসহ, Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Display"
+msgstr "প্রদর্শন"
+
+#: build/index.js:6
+msgid "New"
+msgstr "নতুন"
+
+#: build/index.js:6
+msgid "Open in a lightbox"
+msgstr "পপআপে খুলুন"
+
+#: build/index.js:6
+msgid "Off: the book shows on the page. On: only a cover, button or link shows on the page, and a click opens the book in a popup over the page; the book loads only then."
+msgstr "বন্ধ: বইটি পাতায় দেখা যায়। চালু: পাতায় শুধু একটি প্রচ্ছদ, বাটন বা লিংক দেখা যায়, আর ক্লিক করলে বইটি পাতার ওপর পপআপে খোলে; বইটি তখনই লোড হয়।"
+
+#: build/index.js:6
+msgid "Title above the book"
+msgstr "বইয়ের ওপরে শিরোনাম"
+
+#: build/index.js:6
+msgid "Shown above the book, also in full screen. Leave it empty for no title."
+msgstr "বইয়ের ওপরে দেখায়, ফুল স্ক্রিনেও। শিরোনাম না চাইলে খালি রাখুন।"
+
+#: build/index.js:6
+msgid "Open with"
+msgstr "যা দিয়ে খুলবে"
+
+#: build/index.js:6
+msgid "Any link: nothing shows where the block is; any link to the name below opens the book, such as a menu item, a theme button or a link in your text."
+msgstr "যেকোনো লিংক: ব্লকের জায়গায় কিছুই দেখায় না; নিচের নামের যেকোনো লিংক বইটি খোলে, যেমন একটি মেনু আইটেম, থিমের বাটন বা আপনার লেখার ভেতরের একটি লিংক।"
+
+#: build/index.js:6
+msgid "Link name"
+msgstr "লিংকের নাম"
+
+#: build/index.js:6
+msgid "Letters, numbers and dashes. Use it as the link: #name on this page, or the page address followed by #name from anywhere else."
+msgstr "অক্ষর, সংখ্যা ও ড্যাশ। এটিকে লিংক হিসেবে ব্যবহার করুন: এই পাতায় #name, অথবা অন্য যেকোনো জায়গা থেকে পাতার ঠিকানার পরে #name।"
+
+#: build/index.js:6
+msgid "Link to:"
+msgstr "লিংক:"
+
+#: build/index.js:6
+msgid "Caption"
+msgstr "ক্যাপশন"
+
+#: build/index.js:6
+msgid "Text"
+msgstr "টেক্সট"
+
+#: build/index.js:6
+msgid "Shown under the cover. Leave it empty for no caption."
+msgstr "প্রচ্ছদের নিচে দেখায়। ক্যাপশন না চাইলে খালি রাখুন।"
+
+#: build/index.js:6
+msgid "Leave it empty for \"Read the flipbook\"."
+msgstr "খালি রাখলে “ফ্লিপবুকটি পড়ুন”।"
+
+#: build/index.js:6
+msgid "Cover image"
+msgstr "প্রচ্ছদের ছবি"
+
+#: build/index.js:6
+msgid "Without an image the first page is the cover."
+msgstr "ছবি না থাকলে প্রথম পাতাই প্রচ্ছদ।"
+
+#: build/index.js:6
+msgid "Replace image"
+msgstr "ছবি বদলান"
+
+#: build/index.js:6
+msgid "Choose image"
+msgstr "ছবি বেছে নিন"
+
+#: build/index.js:6
+msgid "Cover width (px)"
+msgstr "প্রচ্ছদের প্রস্থ (px)"
+
+#: build/index.js:6
+msgid "Narrow columns and phones make the cover smaller."
+msgstr "সরু কলাম ও ফোনে প্রচ্ছদ ছোট হয়ে যায়।"
+
+#: build/index.js:6
+msgid "Alignment"
+msgstr "সারিবদ্ধকরণ"
+
+#: build/index.js:6
+msgid "Popup size"
+msgstr "পপআপের আকার"
+
+#: build/index.js:6
+msgid "How much of the window height the book takes in the popup."
+msgstr "পপআপে বইটি উইন্ডোর উচ্চতার কতটা নেবে।"
+
+#: build/index.js:6
+msgid "Behind the book"
+msgstr "বইয়ের পেছনে"
+
+#: build/index.js:6
+msgid "What readers see around the book while it is open: a dark or light screen, or the page itself, blurred."
+msgstr "বই খোলা থাকাকালীন পাঠকেরা চারপাশে যা দেখেন: একটি ডার্ক বা লাইট পর্দা, অথবা ঝাপসা করা পাতাটিই।"
+
+#: build/index.js:6
+msgid "Open in full screen"
+msgstr "ফুল স্ক্রিনে খুলুন"
+
+#: build/index.js:6
+msgid "The book opens full screen at once; leaving full screen closes it. iPhones have no full screen for web pages, there the popup fills the window."
+msgstr "বইটি সঙ্গে সঙ্গে ফুল স্ক্রিনে খোলে; ফুল স্ক্রিন থেকে বেরোলে বন্ধ হয়ে যায়। iPhone-এ ওয়েব পাতার জন্য ফুল স্ক্রিন নেই, সেখানে পপআপ পুরো উইন্ডো ভরে দেয়।"
+
+#: build/index.js:6
+msgid "Opening the book in a new tab, on a page of its own, is available in Pro."
+msgstr "বইটি নতুন ট্যাবে, নিজস্ব একটি পাতায় খোলা Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Ask search engines not to follow"
+msgstr "সার্চ ইঞ্জিনকে অনুসরণ না করতে বলুন"
+
+#: build/index.js:6
+msgid "Adds rel=\"nofollow\" to the cover, button or link, which points to the PDF."
+msgstr "প্রচ্ছদ, বাটন বা লিংকে rel=\"nofollow\" যোগ করে, যা PDF-এর দিকে নির্দেশ করে।"
+
+#: build/index.js:6
+msgid "See the lightbox in action"
+msgstr "পপআপ কাজ করতে দেখুন"
+
+#: build/index.js:6
+msgid "Watch: popup size and background"
+msgstr "দেখুন: পপআপের আকার ও ব্যাকগ্রাউন্ড"
+
+#: build/index.js:6
+msgid "Hardcover puts the pages inside a cover, with the stack of page edges, a shadow at the spine and large arrows beside the book."
+msgstr "হার্ডকভার পাতাগুলোকে একটি প্রচ্ছদের ভেতরে রাখে, সাথে পাতার কিনারার স্তূপ, বাঁধাইয়ের কাছে ছায়া এবং বইয়ের পাশে বড় তীরচিহ্ন।"
+
+#: build/index.js:6
+msgid "Side arrows"
+msgstr "পাশের তীরচিহ্ন"
+
+#: build/index.js:6
+msgid "Large arrows beside the book. On phones they sit over the page edges."
+msgstr "বইয়ের পাশে বড় তীরচিহ্ন। ফোনে এগুলো পাতার কিনারার ওপর বসে।"
+
+#: build/index.js:6
+msgid "See the Hardcover design in action"
+msgstr "হার্ডকভার ডিজাইন কাজ করতে দেখুন"
+
+#: build/index.js:6
+msgid "Size"
+msgstr "আকার"
+
+#: build/index.js:6
+msgid "Fit the width"
+msgstr "প্রস্থ জুড়ে মানানো"
+
+#: build/index.js:6
+msgid "The book is as wide as the column and as tall as its pages need, with no height limit. Good for landscape brochures and small text."
+msgstr "বইটি কলামের সমান চওড়া এবং পাতার প্রয়োজন মতো উঁচু হয়, কোনো উচ্চতার সীমা ছাড়াই। আড়াআড়ি ব্রোশিওর ও ছোট লেখার জন্য ভালো।"
+
+#: build/index.js:6
+msgid "Maximum height (px)"
+msgstr "সর্বোচ্চ উচ্চতা (px)"
+
+#: build/index.js:6
+msgid "The book keeps the page shape and shrinks to fit smaller screens."
+msgstr "বইটি পাতার আকৃতি ধরে রাখে এবং ছোট স্ক্রিনে মানাতে ছোট হয়।"
+
+#: build/index.js:6
+msgid "On tablets and phones"
+msgstr "ট্যাবলেট ও ফোনে"
+
+#: build/index.js:6
+msgid "A different maximum height on tablets (under 1025 px wide) and phones (under 600 px). Leave a field empty to keep the height above. The editor's Tablet and Mobile previews show them."
+msgstr "ট্যাবলেটে (1025 px-এর কম চওড়া) ও ফোনে (600 px-এর কম) আলাদা সর্বোচ্চ উচ্চতা। ওপরের উচ্চতা রাখতে কোনো ঘর খালি রাখুন। এডিটরের ট্যাবলেট ও মোবাইল প্রিভিউতে এগুলো দেখা যায়।"
+
+#: build/index.js:6
+msgid "Tablet (px)"
+msgstr "ট্যাবলেট (px)"
+
+#: build/index.js:6
+msgid "Phone (px)"
+msgstr "ফোন (px)"
+
+#: build/index.js:6
+#: build/index.js:15
+#: build/view.js:10
+msgid "Colors"
+msgstr "রং"
+
+#: build/index.js:6
+msgid "Dark puts the book on a dark background with light controls. Auto follows the reader's device. A color you set below still wins."
+msgstr "ডার্ক বইটিকে হালকা কন্ট্রোলসহ গাঢ় ব্যাকগ্রাউন্ডে রাখে। অটো পাঠকের ডিভাইস অনুসরণ করে। নিচে আপনি যে রং সেট করেন সেটিই প্রাধান্য পায়।"
+
+#: build/index.js:6
+msgid "Toolbar background"
+msgstr "টুলবারের ব্যাকগ্রাউন্ড"
+
+#: build/index.js:6
+msgid "Toolbar icons and text"
+msgstr "টুলবারের আইকন ও লেখা"
+
+#: build/index.js:6
+msgid "Setting the colors, size and toolbar once for every flipbook on the site, and presets that give one book's look to others, are available in Pro."
+msgstr "সাইটের প্রতিটি ফ্লিপবুকের রং, আকার ও টুলবার একবারে সেট করা, এবং এক বইয়ের চেহারা অন্যগুলোকে দেওয়ার প্রিসেট Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Toolbar style"
+msgstr "টুলবারের স্টাইল"
+
+#: build/index.js:6
+msgid "The toolbar above the book, floating over it so the book gets more room, or no toolbar at all, is available in Pro."
+msgstr "বইয়ের ওপরে টুলবার, বইয়ের ওপর ভাসমান যাতে বই আরও জায়গা পায়, অথবা কোনো টুলবার না রাখা Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Branding"
+msgstr "ব্র্যান্ডিং"
+
+#: build/index.js:6
+msgid "Your logo in the toolbar, linked to your site, and your own picture behind the book are available in Pro."
+msgstr "টুলবারে আপনার সাইটের লিংকসহ লোগো, এবং বইয়ের পেছনে আপনার নিজের ছবি Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Watch branding in 40 seconds"
+msgstr "40 সেকেন্ডে ব্র্যান্ডিং দেখুন"
+
+#: build/index.js:6
+#: build/view.js:1
+msgid "Untitled"
+msgstr "শিরোনামহীন"
+
+#: build/index.js:6
+#: build/view.js:1
+msgid "Search in this book"
+msgstr "এই বইয়ে খুঁজুন"
+
+#: build/index.js:6
+#: build/view.js:1
+msgid "Searching…"
+msgstr "খোঁজা হচ্ছে…"
+
+#: build/index.js:7
+#: build/view.js:2
+#, js-format
+msgid "Found on %s page"
+msgid_plural "Found on %s pages"
+msgstr[0] "%s পাতায় পাওয়া গেছে"
+msgstr[1] "%s পাতায় পাওয়া গেছে"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "No pages found."
+msgstr "কোনো পাতা পাওয়া যায়নি।"
+
+#: build/index.js:7
+#: build/index.js:13
+#: build/view.js:2
+#: build/view.js:8
+msgid "Play"
+msgstr "চালান"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Pause"
+msgstr "বিরতি"
+
+#: build/index.js:7
+#: build/index.js:15
+#: build/view.js:2
+#: build/view.js:10
+msgid "Share this page"
+msgstr "এই পাতাটি শেয়ার করুন"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Copy link"
+msgstr "লিংক কপি করুন"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Link copied"
+msgstr "লিংক কপি হয়েছে"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Copy this link"
+msgstr "এই লিংকটি কপি করুন"
+
+#. translators: %d: page number
+#: build/index.js:9
+#: build/view.js:4
+#, js-format
+msgid "Page %d"
+msgstr "পাতা %d"
+
+#. translators: 1: visible page or pages, 2: total pages
+#: build/index.js:10
+#: build/index.js:17
+#: build/view.js:5
+#: build/view.js:12
+#, js-format
+msgid "%1$s / %2$s"
+msgstr "%1$s / %2$s"
+
+#. translators: 1: page number, 2: total pages
+#: build/index.js:11
+#: build/index.js:16
+#: build/view.js:6
+#: build/view.js:11
+#, js-format
+msgid "Page %1$s of %2$s"
+msgstr "পাতা %1$s, মোট %2$s"
+
+#. translators: %d: page number
+#: build/index.js:13
+#: build/view.js:8
+#, js-format
+msgid "Go to page %d"
+msgstr "পাতা %d-এ যান"
+
+#: build/index.js:13
+#: build/index.js:18
+#: build/view.js:8
+#: build/view.js:13
+msgid "Previous page"
+msgstr "আগের পাতা"
+
+#: build/index.js:13
+#: build/index.js:18
+#: build/view.js:8
+#: build/view.js:13
+msgid "Next page"
+msgstr "পরের পাতা"
+
+#: build/index.js:13
+#: build/view.js:8
+msgid "Go to page"
+msgstr "পাতায় যান"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "First page"
+msgstr "প্রথম পাতা"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "Last page"
+msgstr "শেষ পাতা"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "Zoom out"
+msgstr "ছোট করুন"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "Zoom in"
+msgstr "বড় করুন"
+
+#. translators: 1: page being prepared, 2: number of pages
+#: build/index.js:15
+#: build/view.js:10
+#, js-format
+msgid "Preparing pages %1$d / %2$d"
+msgstr "পাতা প্রস্তুত হচ্ছে %1$d / %2$d"
+
+#: build/index.js:15
+#: build/view.js:10
+msgid "The book could not be printed."
+msgstr "বইটি প্রিন্ট করা যায়নি।"
+
+#: build/index.js:15
+#: build/view.js:10
+msgid "Download PDF"
+msgstr "PDF ডাউনলোড করুন"
+
+#: build/index.js:15
+#: build/view.js:10
+msgid "Fullscreen"
+msgstr "ফুল স্ক্রিন"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Keyboard shortcuts"
+msgstr "কিবোর্ড শর্টকাট"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Turn the page left"
+msgstr "পাতা বাঁ দিকে উল্টান"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Turn the page right"
+msgstr "পাতা ডান দিকে উল্টান"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Turn the page"
+msgstr "পাতা উল্টান"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Zoom in or out"
+msgstr "জুম ইন বা আউট করুন"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Close this list"
+msgstr "এই তালিকা বন্ধ করুন"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Close a panel, the zoom or full screen"
+msgstr "একটি প্যানেল, জুম বা ফুল স্ক্রিন বন্ধ করুন"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Show or hide this list"
+msgstr "এই তালিকা দেখান বা লুকান"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Skip the flipbook"
+msgstr "ফ্লিপবুক এড়িয়ে যান"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Sharing works on the published page."
+msgstr "শেয়ার করা প্রকাশিত পাতায় কাজ করে।"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Book colors"
+msgstr "বইয়ের রং"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "High contrast"
+msgstr "হাই কনট্রাস্ট"
+
+#. translators: %s: the look the book has now: Book colors, Light, Dark or High contrast
+#: build/index.js:18
+#: build/view.js:13
+#, js-format
+msgid "Colors: %s"
+msgstr "রং: %s"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Page number"
+msgstr "পাতা নম্বর"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Tap to read"
+msgstr "পড়তে ট্যাপ করুন"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Press ? for keyboard shortcuts"
+msgstr "কিবোর্ড শর্টকাটের জন্য ? চাপুন"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "This is a link to a Google Drive folder, not to a PDF. Use the link of the PDF itself (in the folder, open the PDF, then Share and Copy link), or upload the PDF to your Media Library."
+msgstr "এটি একটি Google Drive ফোল্ডারের লিংক, PDF-এর নয়। PDF-টির নিজের লিংক ব্যবহার করুন (ফোল্ডারে PDF-টি খুলুন, তারপর “শেয়ার করুন” ও “লিংক কপি করুন”), অথবা PDF-টি আপনার মিডিয়া লাইব্রেরিতে আপলোড করুন।"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Google Drive does not let other websites show its files. Download the PDF from Drive and upload it to your Media Library."
+msgstr "Google Drive অন্য ওয়েবসাইটকে তার ফাইল দেখাতে দেয় না। Drive থেকে PDF-টি ডাউনলোড করে আপনার মিডিয়া লাইব্রেরিতে আপলোড করুন।"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "This PDF is on another website that does not allow it to be shown here. Upload the PDF to your Media Library instead."
+msgstr "এই PDF-টি এমন একটি ওয়েবসাইটে আছে যা এটিকে এখানে দেখাতে দেয় না। এর বদলে PDF-টি আপনার মিডিয়া লাইব্রেরিতে আপলোড করুন।"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "This flipbook could not be loaded."
+msgstr "এই ফ্লিপবুকটি লোড করা যায়নি।"
+
+#: build/index.js:18
+msgid "Flipbook popup"
+msgstr "ফ্লিপবুক পপআপ"
+
+#: build/index.js:18
+msgid "Nothing shows here on the page. Any link to this opens the book:"
+msgstr "পাতার এখানে কিছুই দেখায় না। এর যেকোনো লিংক বইটি খোলে:"
+
+#: build/index.js:18
+msgid "Pick the page images, in reading order."
+msgstr "পাতার ছবিগুলো পড়ার ক্রমে বেছে নিন।"
+
+#: build/index.js:18
+msgid "Pick your PDF: upload it, choose it from the Media Library or paste its link."
+msgstr "আপনার PDF বেছে নিন: আপলোড করুন, মিডিয়া লাইব্রেরি থেকে বেছে নিন বা এর লিংক পেস্ট করুন।"
+
+#: build/index.js:18
+msgid "Give the flipbook a title, change its look in the sidebar if you like, then click Publish."
+msgstr "ফ্লিপবুকটির একটি শিরোনাম দিন, চাইলে সাইডবারে এর চেহারা বদলান, তারপর প্রকাশ করুন-এ ক্লিক করুন।"
+
+#: build/index.js:18
+msgid "Copy its shortcode from the sidebar's Block tab and paste it in your page: the Classic Editor, an Elementor Shortcode widget or any page builder."
+msgstr "সাইডবারের ব্লক ট্যাব থেকে এর শর্টকোড কপি করে আপনার পাতায় পেস্ট করুন: ক্লাসিক এডিটর, একটি Elementor Shortcode উইজেট বা যেকোনো পেজ বিল্ডার।"
+
+#: build/index.js:18
+msgid "Change its look in the sidebar on the right: Classic or Hardcover, on the page or in a popup."
+msgstr "ডান দিকের সাইডবারে এর চেহারা বদলান: ক্লাসিক বা হার্ডকভার, পাতায় বা পপআপে।"
+
+#: build/index.js:18
+msgid "Click Publish: the flipbook shows on the page."
+msgstr "প্রকাশ করুন-এ ক্লিক করুন: ফ্লিপবুকটি পাতায় দেখা যাবে।"
+
+#: build/index.js:18
+msgid "Your flipbook is ready. Give it a title and click Publish, then copy its shortcode from the sidebar's Block tab."
+msgstr "আপনার ফ্লিপবুক তৈরি। একটি শিরোনাম দিয়ে প্রকাশ করুন-এ ক্লিক করুন, তারপর সাইডবারের ব্লক ট্যাব থেকে এর শর্টকোড কপি করুন।"
+
+#: build/index.js:18
+msgid "Your flipbook is ready. Change its look in the sidebar on the right, then click Publish."
+msgstr "আপনার ফ্লিপবুক তৈরি। ডান দিকের সাইডবারে এর চেহারা বদলান, তারপর প্রকাশ করুন-এ ক্লিক করুন।"
+
+#: build/index.js:18
+msgid "New here? Watch the 36-second tutorial"
+msgstr "নতুন? 36 সেকেন্ডের টিউটোরিয়ালটি দেখুন"
+
+#: build/index.js:18
+msgid "Use images instead"
+msgstr "বরং ছবি ব্যবহার করুন"
+
+#: build/index.js:18
+msgid "Use a PDF instead"
+msgstr "বরং PDF ব্যবহার করুন"
+
+#: build/index.js:18
+msgid "Replace PDF"
+msgstr "PDF বদলান"
+
+#: build/index.js:18
+msgid "Upload or pick the page images, in reading order."
+msgstr "পাতার ছবিগুলো আপলোড করুন বা বেছে নিন, পড়ার ক্রমে।"
+
+#: build/index.js:18
+msgid "Upload a PDF, pick one from the Media Library or paste a link."
+msgstr "একটি PDF আপলোড করুন, মিডিয়া লাইব্রেরি থেকে বেছে নিন বা একটি লিংক পেস্ট করুন।"
+
+#: build/index.js:18
+msgid "Flipbook Popup"
+msgstr "Flipbook পপআপ"
+
+#: build/index.js:18
+msgid "A cover on the page; a click opens the flipbook in a popup."
+msgstr "পাতায় একটি প্রচ্ছদ; ক্লিক করলে ফ্লিপবুকটি পপআপে খোলে।"
+
+#: build/index.js:18
+msgid "Flipbook Button"
+msgstr "Flipbook বাটন"
+
+#: build/index.js:18
+msgid "A button on the page that opens the flipbook in a popup."
+msgstr "পাতায় একটি বাটন, যা ফ্লিপবুকটি পপআপে খোলে।"
+
+#: build/index.js:18
+msgid "Flipbook Link"
+msgstr "Flipbook লিংক"
+
+#: build/index.js:18
+msgid "A text link on the page that opens the flipbook in a popup."
+msgstr "পাতায় একটি টেক্সট লিংক, যা ফ্লিপবুকটি পপআপে খোলে।"
+
+#: build/block.json
+msgctxt "block title"
+msgid "Flipbook"
+msgstr "Flipbook"
+
+#: build/block.json
+msgctxt "block description"
+msgid "Turn a PDF or a set of images into a page-turning flipbook."
+msgstr "একটি PDF বা একগুচ্ছ ছবিকে পাতা-উল্টানো ফ্লিপবুকে পরিণত করুন।"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "flipbook"
+msgstr "ফ্লিপবুক"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "pdf"
+msgstr "pdf"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "magazine"
+msgstr "ম্যাগাজিন"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "catalog"
+msgstr "ক্যাটালগ"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "brochure"
+msgstr "ব্রোশিওর"

@@ -25,6 +25,10 @@ class block {
 
     public function register() {
         register_block_type( ALFB_PLUGIN_PATH . 'build' );
+        // the block's scripts also read the translations kept in languages/
+        foreach ( array( 'editorScript', 'viewScript' ) as $script ) {
+            wp_set_script_translations( generate_block_asset_handle( 'softicon/flipbook', $script ), 'softicon-flipbook', ALFB_PLUGIN_PATH . 'languages' );
+        }
 
         // the real build url for the lazy chunks and pdf.js files, JS combine plugins move view.js elsewhere
         $build_url = 'window.alfbBuildUrl = ' . wp_json_encode( ALFB_PLUGIN_URL . 'build/' ) . ';';

@@ -2,10 +2,11 @@
 import { __, _n, sprintf } from '@wordpress/i18n';
 import { useState } from '@wordpress/element';
 import { MediaUpload, MediaUploadCheck, store as blockEditorStore } from '@wordpress/block-editor';
-import { Button, FormFileUpload, Spinner } from '@wordpress/components';
+import { Button, ExternalLink, FormFileUpload, Spinner } from '@wordpress/components';
 import { useDispatch, useSelect } from '@wordpress/data';
 import { icons } from '../../../../utils/icons';
 import { driveId } from '../../../../utils/drive';
+import { videos } from '../../../../utils/options';
 import ProNotice from '../../ProNotice';
 
 const editorInfo = window.alfbEditor || {};
@@ -119,6 +120,7 @@ export const PdfPicker = ({ pdfId, pdfUrl, onSelectPdf, onSelectPdfUrl }) => {
 		}} /> : <Button variant='secondary' className='alfbSourceBtn alfbSourceBtnWide' icon={icons.link} onClick={() => setTyping(true)} __next40pxDefaultSize>
 			{__('Insert from URL', 'softicon-flipbook')}
 		</Button>}
+		<p className='alfbHelp'><ExternalLink href={videos.drive}>{__('A PDF on Google Drive? Watch how, in a minute', 'softicon-flipbook')}</ExternalLink></p>
 	</div>;
 };
 

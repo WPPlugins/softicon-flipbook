@@ -83,6 +83,7 @@ const General = ({ attributes, setAttributes, onSelectPdf, onSelectPdfUrl, onSel
 			<HelpCards cards={helpCards} />
 			<p className='alfbHelp'><ExternalLink href={videos.settings}>{__('Every setting explained, in 2 minutes', 'softicon-flipbook')}</ExternalLink></p>
 			<p className='alfbHelp'><ExternalLink href={videos.whatsnew}>{__('What\'s new: every new option, step by step', 'softicon-flipbook')}</ExternalLink></p>
+			<p className='alfbHelp'><ExternalLink href={videos.languages}>{__('The plugin in your language: 12 languages, in a minute', 'softicon-flipbook')}</ExternalLink></p>
 			<p className='alfbHelp'>{__('Email:', 'softicon-flipbook')} <a href='mailto:support@softiconai.com'>support@softiconai.com</a></p>
 			<Shortcode />
 		</Panel>
@@ -206,8 +207,9 @@ const General = ({ attributes, setAttributes, onSelectPdf, onSelectPdfUrl, onSel
 					video={videos.leads} videoLabel={__('Watch lead capture in 45 seconds', 'softicon-flipbook')} />
 			</Panel>
 			<Panel id='shelf' title={__('Shelf', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
-				<ProNotice href={editorInfo.pricing} text={__('Showing many books on one shelf, each opening in a popup, or every book of a category, is available in Pro.', 'softicon-flipbook')}
+				<ProNotice href={editorInfo.pricing} text={__('Showing many books on one shelf, each opening in a popup, or every book of a category, is available in Pro. The Room style puts the books in a lit bookcase: a click pulls a book out, turns it and opens it.', 'softicon-flipbook')}
 					video={videos.shelf} videoLabel={__('Watch the shelf in 45 seconds', 'softicon-flipbook')} />
+				<p className='alfbHelp'><ExternalLink href={videos.room}>{__('Watch the Room style in 45 seconds', 'softicon-flipbook')}</ExternalLink></p>
 			</Panel>
 			<Panel id='protect' title={__('Protection', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
 				<ProNotice href={editorInfo.pricing} text={__('Protecting the PDF (a password, no download button, no right-click, the PDF address kept out of the page) is available in Pro.', 'softicon-flipbook')}

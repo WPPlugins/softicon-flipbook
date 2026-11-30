@@ -68,6 +68,10 @@ class dashboard {
             'https://www.youtube.com/watch?v=bkuMUupI92Y' => __('Autoplay', 'softicon-flipbook'),
             'https://www.youtube.com/watch?v=MzZs4jJInFA' => __('Right to left and fullscreen on phones', 'softicon-flipbook'),
             'https://www.youtube.com/watch?v=LtCj7-J2qXI' => __('Pro: every Pro feature in one minute', 'softicon-flipbook'),
+            'https://www.youtube.com/watch?v=esGMJ8md4HA' => __('Pro: the Room shelf', 'softicon-flipbook'),
+            'https://www.youtube.com/watch?v=GFwM7UV59NA' => __('The plugin in 12 languages', 'softicon-flipbook'),
+            'https://www.youtube.com/watch?v=VgHloxZaF0w' => __('Pro: PDFs from Google Drive', 'softicon-flipbook'),
+            'https://www.youtube.com/watch?v=pznoAE3-JzQ' => __('Pro: the book in each reader\'s language', 'softicon-flipbook'),
         );
         if ( self::is_pro() ) {
             $videos += array(

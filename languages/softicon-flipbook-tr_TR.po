@@ -1,0 +1,3038 @@
+# Turkish translation of SoftIcon Flipbook.
+msgid ""
+msgstr ""
+"Project-Id-Version: SoftIcon Flipbook\n"
+"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Last-Translator: SoftIcon\n"
+"Language-Team: SoftIcon\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Domain: softicon-flipbook\n"
+
+#. Plugin Name of the plugin
+#: softicon-flipbook.php
+msgid "SoftIcon Flipbook – PDF Flipbook & Magazine Viewer"
+msgstr "SoftIcon Flipbook – PDF Flipbook ve Dergi Görüntüleyici"
+
+#. Description of the plugin
+#: softicon-flipbook.php
+msgid "Turn any PDF or set of images into a page-turning flipbook with a block editor block. Single page on phones, two-page spreads on desktop."
+msgstr "Herhangi bir PDF’i veya görsel setini, blok düzenleyici bloğuyla sayfaları çevrilebilen bir flipbook’a dönüştürün. Telefonlarda tek sayfa, masaüstünde çift sayfa."
+
+#. Author of the plugin
+#: softicon-flipbook.php
+msgid "softiconai"
+msgstr "softiconai"
+
+#. Author URI of the plugin
+#: softicon-flipbook.php
+msgid "https://profiles.wordpress.org/softiconai/"
+msgstr "https://profiles.wordpress.org/softiconai/"
+
+#: build/render.php:24
+#: build/dashboard.js:3
+#: build/index.js:6
+#: build/index.js:18
+msgid "Read the flipbook"
+msgstr "Flipbook'u oku"
+
+#: build/render.php:70
+#: includes/dashboard.php:184
+#: includes/shortcode.php:40
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/index.js:18
+#: build/view.js:13
+msgid "Flipbook"
+msgstr "Flipbook"
+
+#: build/render.php:78
+msgid "Open the PDF"
+msgstr "PDF'i aç"
+
+#: includes/black-friday.php:35
+#: includes/dashboard.php:183
+#: includes/dashboard.php:192
+#: includes/dashboard.php:452
+msgid "SoftIcon Flipbook"
+msgstr "SoftIcon Flipbook"
+
+#: includes/black-friday.php:39
+msgid "Shelf of books"
+msgstr "Kitap rafı"
+
+#: includes/black-friday.php:39
+#: build/dashboard.js:10
+#: build/index.js:6
+msgid "Lead capture"
+msgstr "Potansiyel müşteri toplama"
+
+#: includes/black-friday.php:39
+#: build/dashboard.js:10
+msgid "Reading analytics"
+msgstr "Okuma analizleri"
+
+#: includes/black-friday.php:39
+msgid "PDF protection"
+msgstr "PDF koruması"
+
+#. translators: %s: the discount, e.g. 40%
+#: includes/black-friday.php:51
+#, php-format
+msgid "Black Friday: Save %s!"
+msgstr "Black Friday: %s tasarruf edin!"
+
+#. translators: 1: plugin name, 2: the discount, e.g. 40%
+#: includes/black-friday.php:91
+#, php-format
+msgid "%1$s's Biggest Black Friday Sale is Live – %2$s OFF!"
+msgstr "En büyük %1$s Black Friday indirimi başladı – %2$s indirim!"
+
+#. translators: 1: plugin name, 2: the discount, 3: the coupon code
+#: includes/black-friday.php:95
+#, php-format
+msgid "The biggest deal of the year: get %1$s Pro at %2$s off until 5 December with code %3$s, and unlock every Pro feature at the lowest price of the year."
+msgstr "Yılın en iyi fırsatı: %3$s koduyla 5 Aralık’a kadar %1$s Pro’yu %2$s indirimle alın ve tüm Pro özelliklerinin kilidini yılın en düşük fiyatıyla açın."
+
+#: includes/black-friday.php:97
+msgid "Unlock PRO Features →"
+msgstr "PRO özelliklerinin kilidini açın →"
+
+#: includes/black-friday.php:100
+msgid "Pro features"
+msgstr "Pro özellikleri"
+
+#: includes/black-friday.php:102
+msgid "And much more →"
+msgstr "Ve çok daha fazlası →"
+
+#: includes/black-friday.php:104
+msgid "Dismiss"
+msgstr "Yoksay"
+
+#: includes/dashboard.php:59
+msgid "Overview in one minute"
+msgstr "Bir dakikada genel bakış"
+
+#: includes/dashboard.php:60
+#: includes/shortcode.php:41
+#: includes/shortcode.php:42
+#: build/dashboard.js:3
+msgid "Add a flipbook"
+msgstr "Flipbook ekle"
+
+#: includes/dashboard.php:61
+msgid "Lightbox: covers that open a popup"
+msgstr "Lightbox: açılır pencere açan kapaklar"
+
+#: includes/dashboard.php:62
+msgid "Hardcover design"
+msgstr "Ciltli kapak tasarımı"
+
+#: includes/dashboard.php:63
+msgid "Reading features"
+msgstr "Okuma özellikleri"
+
+#: includes/dashboard.php:64
+#: build/index.js:6
+msgid "What's new: every new option, step by step"
+msgstr "Yenilikler: her yeni seçenek adım adım"
+
+#: includes/dashboard.php:65
+msgid "What's new in 30 seconds"
+msgstr "30 saniyede yenilikler"
+
+#: includes/dashboard.php:66
+msgid "Every setting explained"
+msgstr "Tüm ayarların açıklaması"
+
+#: includes/dashboard.php:67
+msgid "Shortcode: the Classic Editor and Elementor"
+msgstr "Kısa kod: Klasik düzenleyici ve Elementor"
+
+#: includes/dashboard.php:68
+#: build/index.js:6
+msgid "Autoplay"
+msgstr "Otomatik oynatma"
+
+#: includes/dashboard.php:69
+msgid "Right to left and fullscreen on phones"
+msgstr "Sağdan sola ve telefonlarda tam ekran"
+
+#: includes/dashboard.php:70
+msgid "Pro: every Pro feature in one minute"
+msgstr "Pro: bir dakikada tüm Pro özellikleri"
+
+#: includes/dashboard.php:71
+msgid "Pro: the Room shelf"
+msgstr "Pro: Oda rafı"
+
+#: includes/dashboard.php:72
+msgid "The plugin in 12 languages"
+msgstr "12 dilde eklenti"
+
+#: includes/dashboard.php:73
+msgid "Pro: PDFs from Google Drive"
+msgstr "Pro: Google Drive’dan PDF’ler"
+
+#: includes/dashboard.php:74
+msgid "Pro: the book in each reader's language"
+msgstr "Pro: kitap her okuyucunun kendi dilinde"
+
+#: includes/dashboard.php:78
+msgid "Pro: a shelf of books"
+msgstr "Pro: kitap rafı"
+
+#: includes/dashboard.php:79
+msgid "Pro: page buttons"
+msgstr "Pro: sayfa düğmeleri"
+
+#: includes/dashboard.php:80
+msgid "Pro: lead capture"
+msgstr "Pro: potansiyel müşteri toplama"
+
+#: includes/dashboard.php:81
+msgid "Pro: protection and password"
+msgstr "Pro: koruma ve parola"
+
+#: includes/dashboard.php:82
+msgid "Pro: hotspots"
+msgstr "Pro: etkin noktalar"
+
+#: includes/dashboard.php:83
+msgid "Pro: branding"
+msgstr "Pro: markalama"
+
+#: includes/dashboard.php:84
+msgid "Pro: reading analytics"
+msgstr "Pro: okuma analizleri"
+
+#: includes/dashboard.php:85
+msgid "Pro: each post's own PDF (Meta Box, ACF)"
+msgstr "Pro: her yazının kendi PDF'i (Meta Box, ACF)"
+
+#: includes/dashboard.php:86
+msgid "Pro: bookmarks and selectable text"
+msgstr "Pro: yer imleri ve seçilebilir metin"
+
+#: includes/dashboard.php:192
+#: includes/dashboard.php:196
+msgid "Dashboard"
+msgstr "Başlangıç"
+
+#: includes/dashboard.php:198
+#: includes/dashboard.php:259
+msgid "Free vs Pro"
+msgstr "Ücretsiz ve Pro karşılaştırması"
+
+#: includes/dashboard.php:205
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/dashboard.js:8
+#: build/index.js:2
+msgid "Video tutorials"
+msgstr "Video eğitimleri"
+
+#: includes/dashboard.php:237
+msgid "Manage"
+msgstr "Yönet"
+
+#: includes/dashboard.php:238
+msgid "Analytics"
+msgstr "Analizler"
+
+#: includes/dashboard.php:238
+msgid "Opens and pages read"
+msgstr "Açılmalar ve okunan sayfalar"
+
+#: includes/dashboard.php:239
+#: build/dashboard.js:9
+msgid "Leads"
+msgstr "Potansiyel müşteriler"
+
+#: includes/dashboard.php:239
+msgid "Emails from your readers"
+msgstr "Okuyucularınızdan gelen e-postalar"
+
+#: includes/dashboard.php:240
+msgid "Defaults"
+msgstr "Varsayılanlar"
+
+#: includes/dashboard.php:240
+msgid "One look for every book"
+msgstr "Tüm kitaplar için tek görünüm"
+
+#: includes/dashboard.php:241
+#: build/dashboard.js:10
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/dashboard.php:241
+msgid "Analytics and lead emails"
+msgstr "Analizler ve potansiyel müşteri e-postaları"
+
+#: includes/dashboard.php:248
+msgid "Welcome"
+msgstr "Hoş geldiniz"
+
+#: includes/dashboard.php:249
+msgid "Demos"
+msgstr "Demolar"
+
+#: includes/dashboard.php:258
+#: build/dashboard.js:8
+msgid "Pricing"
+msgstr "Fiyatlandırma"
+
+#: includes/dashboard.php:261
+#: build/index.js:6
+msgid "Help"
+msgstr "Yardım"
+
+#: includes/dashboard.php:347
+msgid "(no title)"
+msgstr "(başlık yok)"
+
+#: includes/dashboard.php:452
+msgid "SoftIcon Flipbook Pro"
+msgstr "SoftIcon Flipbook Pro"
+
+#: includes/dashboard.php:456
+msgid "The Flipbook dashboard needs JavaScript."
+msgstr "Flipbook başlangıç ekranı JavaScript gerektirir."
+
+#: includes/shortcode.php:39
+msgid "Flipbooks"
+msgstr "Flipbook'lar"
+
+#: includes/shortcode.php:43
+msgid "Edit flipbook"
+msgstr "Flipbook'u düzenle"
+
+#: includes/shortcode.php:44
+msgid "All Flipbooks"
+msgstr "Tüm flipbook'lar"
+
+#: includes/shortcode.php:45
+msgid "No flipbooks yet."
+msgstr "Henüz flipbook yok."
+
+#: includes/shortcode.php:46
+msgid "No flipbooks in the trash."
+msgstr "Çöpte flipbook yok."
+
+#: includes/shortcode.php:47
+msgid "Search flipbooks"
+msgstr "Flipbook'larda ara"
+
+#. translators: %s: the shortcode options that were left out, such as "heigth, theme=blue"
+#: includes/shortcode.php:87
+#, php-format
+msgid "Flipbook shortcode: left out %s (a setting the shortcode cannot change, or a value it cannot take). Only people who can edit this flipbook see this note."
+msgstr "Flipbook kısa kodu: %s dışarıda bırakıldı (kısa kodun değiştiremediği bir ayar veya alamadığı bir değer). Bu notu yalnızca bu flipbook'u düzenleyebilen kişiler görür."
+
+#: includes/shortcode.php:134
+#: includes/shortcode.php:139
+#: build/dashboard.js:3
+#: build/index.js:6
+msgid "Shortcode"
+msgstr "Kısa kod"
+
+#: includes/shortcode.php:139
+msgid "Click to copy"
+msgstr "Kopyalamak için tıklayın"
+
+#: includes/shortcode.php:149
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Copied"
+msgstr "Kopyalandı"
+
+#: vendor/fs-lite/fs-lite.php:74
+#: vendor/fs-lite/fs-lite.php:91
+msgid "Opt in"
+msgstr "Katıl"
+
+#: vendor/fs-lite/fs-lite.php:374
+msgid "You are not allowed to do this."
+msgstr "Bunu yapma izniniz yok."
+
+#: vendor/fs-lite/fs-lite.php:390
+msgid "This link has expired. Please opt in again from the Flipbook dashboard."
+msgstr "Bu bağlantının süresi doldu. Lütfen Flipbook başlangıç ekranından yeniden katılın."
+
+#: vendor/fs-lite/fs-lite.php:494
+#: vendor/fs-lite/fs-lite.php:568
+msgid "Could not reach Freemius. Please try again."
+msgstr "Freemius'a ulaşılamadı. Lütfen tekrar deneyin."
+
+#: vendor/fs-lite/fs-lite.php:506
+msgid "Opt Out"
+msgstr "Ayrıl"
+
+#: vendor/fs-lite/fs-lite.php:508
+msgid "Opt In"
+msgstr "Katıl"
+
+#: vendor/fs-lite/fs-lite.php:517
+msgid "I no longer need the plugin"
+msgstr "Eklentiye artık ihtiyacım yok"
+
+#: vendor/fs-lite/fs-lite.php:518
+msgid "I could not figure out how to set it up"
+msgstr "Nasıl kuracağımı çözemedim"
+
+#: vendor/fs-lite/fs-lite.php:518
+msgid "Where did you get stuck?"
+msgstr "Nerede takıldınız?"
+
+#: vendor/fs-lite/fs-lite.php:519
+msgid "It is not what I was looking for"
+msgstr "Aradığım şey bu değil"
+
+#: vendor/fs-lite/fs-lite.php:519
+msgid "What were you looking for?"
+msgstr "Ne arıyordunuz?"
+
+#: vendor/fs-lite/fs-lite.php:520
+msgid "I found a better plugin"
+msgstr "Daha iyi bir eklenti buldum"
+
+#: vendor/fs-lite/fs-lite.php:520
+msgid "Which plugin?"
+msgstr "Hangi eklenti?"
+
+#: vendor/fs-lite/fs-lite.php:521
+msgid "I only needed it for a short time"
+msgstr "Yalnızca kısa bir süre için gerekliydi"
+
+#: vendor/fs-lite/fs-lite.php:522
+msgid "It is not working"
+msgstr "Çalışmıyor"
+
+#: vendor/fs-lite/fs-lite.php:522
+msgid "What did not work? We would like to fix it."
+msgstr "Ne çalışmadı? Düzeltmek isteriz."
+
+#: vendor/fs-lite/fs-lite.php:523
+msgid "I need a feature it does not have"
+msgstr "Olmayan bir özelliğe ihtiyacım var"
+
+#: vendor/fs-lite/fs-lite.php:523
+msgid "Which feature?"
+msgstr "Hangi özellik?"
+
+#: vendor/fs-lite/fs-lite.php:524
+msgid "It broke my site"
+msgstr "Sitemi bozdu"
+
+#: vendor/fs-lite/fs-lite.php:525
+msgid "It is a temporary deactivation, I am fixing something"
+msgstr "Geçici olarak devre dışı bırakıyorum, bir şeyi düzeltiyorum"
+
+#: vendor/fs-lite/fs-lite.php:526
+msgid "Other"
+msgstr "Diğer"
+
+#: vendor/fs-lite/fs-lite.php:526
+msgid "A few words help us improve the plugin"
+msgstr "Birkaç kelime eklentiyi geliştirmemize yardımcı olur"
+
+#: vendor/fs-lite/fs-lite.php:567
+msgid "Stop sending usage data to SoftIcon through Freemius? You can opt in again at any time."
+msgstr "Freemius aracılığıyla SoftIcon'a kullanım verisi gönderilmesi durdurulsun mu? İstediğiniz zaman yeniden katılabilirsiniz."
+
+#: vendor/fs-lite/fs-lite.php:571
+msgid "Quick question before you go"
+msgstr "Gitmeden önce kısa bir soru"
+
+#: vendor/fs-lite/fs-lite.php:572
+msgid "Why are you deactivating SoftIcon Flipbook? Your answer helps us make it better."
+msgstr "SoftIcon Flipbook'u neden devre dışı bırakıyorsunuz? Yanıtınız onu daha iyi hâle getirmemize yardımcı olur."
+
+#: vendor/fs-lite/fs-lite.php:574
+msgid "Only your answer and an anonymous site ID are sent, when the plugin is deleted. No name or email unless you opted in before."
+msgstr "Eklenti silindiğinde yalnızca yanıtınız ve anonim bir site kimliği gönderilir. Daha önce katılmadıysanız ad veya e-posta gönderilmez."
+
+#: vendor/fs-lite/fs-lite.php:575
+msgid "Skip & Deactivate"
+msgstr "Atla ve devre dışı bırak"
+
+#: vendor/fs-lite/fs-lite.php:576
+#: build/index.js:2
+msgid "Cancel"
+msgstr "İptal"
+
+#: vendor/fs-lite/fs-lite.php:577
+msgid "Submit & Deactivate"
+msgstr "Gönder ve devre dışı bırak"
+
+#: vendor/fs-lite/fs-lite.php:596
+msgid "Never miss an important update"
+msgstr "Önemli bir güncellemeyi asla kaçırmayın"
+
+#. translators: %s: the admin's first name or user name
+#: vendor/fs-lite/fs-lite.php:598
+#, php-format
+msgid "Hi %s! Opt in to get emails about security fixes and new features, and to share some basic site data with SoftIcon through Freemius. It helps us make Flipbook better. If you skip, the plugin works just the same."
+msgstr "Merhaba %s! Güvenlik düzeltmeleri ve yeni özellikler hakkında e-posta almak ve bazı temel site verilerini Freemius aracılığıyla SoftIcon ile paylaşmak için katılın. Bu, Flipbook'u daha iyi hâle getirmemize yardımcı olur. Atlarsanız eklenti aynı şekilde çalışır."
+
+#: vendor/fs-lite/fs-lite.php:599
+msgid "What is shared"
+msgstr "Neler paylaşılır"
+
+#: vendor/fs-lite/fs-lite.php:601
+msgid "Your profile"
+msgstr "Profiliniz"
+
+#: vendor/fs-lite/fs-lite.php:601
+msgid "Name and email address"
+msgstr "Ad ve e-posta adresi"
+
+#: vendor/fs-lite/fs-lite.php:602
+msgid "Your site"
+msgstr "Siteniz"
+
+#: vendor/fs-lite/fs-lite.php:602
+msgid "Site address, title and language, WordPress and PHP versions"
+msgstr "Site adresi, başlığı ve dili, WordPress ve PHP sürümleri"
+
+#: vendor/fs-lite/fs-lite.php:603
+msgid "Plugin events"
+msgstr "Eklenti olayları"
+
+#: vendor/fs-lite/fs-lite.php:603
+msgid "Flipbook version, activation, deactivation and uninstall"
+msgstr "Flipbook sürümü, etkinleştirme, devre dışı bırakma ve kaldırma"
+
+#: vendor/fs-lite/fs-lite.php:605
+msgid "Nothing about your posts, visitors, other plugins or themes. You can opt out at any time from the Plugins page."
+msgstr "Yazılarınız, ziyaretçileriniz, diğer eklentileriniz veya temalarınız hakkında hiçbir şey paylaşılmaz. Eklentiler sayfasından istediğiniz zaman ayrılabilirsiniz."
+
+#: vendor/fs-lite/fs-lite.php:606
+msgid "Freemius privacy policy"
+msgstr "Freemius gizlilik politikası"
+
+#: vendor/fs-lite/fs-lite.php:610
+msgid "Allow & Continue"
+msgstr "İzin ver ve devam et"
+
+#: vendor/fs-lite/fs-lite.php:610
+msgid "Connecting…"
+msgstr "Bağlanıyor…"
+
+#: vendor/fs-lite/fs-lite.php:610
+#: vendor/fs-lite/fs-lite.php:648
+msgid "Could not reach Freemius right now. Please try again later."
+msgstr "Şu anda Freemius'a ulaşılamıyor. Lütfen daha sonra tekrar deneyin."
+
+#: vendor/fs-lite/fs-lite.php:612
+msgid "Skip"
+msgstr "Atla"
+
+#: vendor/fs-lite/fs-lite.php:616
+msgid "Check your email"
+msgstr "E-postanızı kontrol edin"
+
+#: vendor/fs-lite/fs-lite.php:617
+msgid "We sent a confirmation email to"
+msgstr "Şu adrese bir onay e-postası gönderdik:"
+
+#: vendor/fs-lite/fs-lite.php:619
+msgid "Click the button in that email to finish. Until then, nothing is sent."
+msgstr "Tamamlamak için o e-postadaki düğmeye tıklayın. O zamana kadar hiçbir şey gönderilmez."
+
+#: vendor/fs-lite/fs-lite.php:620
+msgid "Not in your inbox?"
+msgstr "Gelen kutunuzda yok mu?"
+
+#: vendor/fs-lite/fs-lite.php:621
+msgid "Look in your Spam or Junk folder (and Promotions in Gmail). Mark the email as \"Not spam\", then click the button in it."
+msgstr "Spam veya Gereksiz klasörünüze (Gmail'de Promosyonlar'a da) bakın. E-postayı \"Spam değil\" olarak işaretleyin, ardından içindeki düğmeye tıklayın."
+
+#: vendor/fs-lite/fs-lite.php:622
+msgid "Go to the Flipbook dashboard"
+msgstr "Flipbook başlangıç ekranına git"
+
+#: vendor/fs-lite/fs-lite.php:623
+msgid "Send the email again"
+msgstr "E-postayı tekrar gönder"
+
+#: vendor/fs-lite/fs-lite.php:626
+msgid "Powered by Freemius"
+msgstr "Freemius tarafından desteklenmektedir"
+
+#: vendor/fs-lite/fs-lite.php:627
+msgid "Privacy Policy"
+msgstr "Gizlilik politikası"
+
+#: vendor/fs-lite/fs-lite.php:628
+msgid "Terms of Service"
+msgstr "Hizmet şartları"
+
+#: vendor/fs-lite/fs-lite.php:641
+msgid "Thank you! You will now hear about important Flipbook updates."
+msgstr "Teşekkürler! Artık önemli Flipbook güncellemelerinden haberdar olacaksınız."
+
+#. translators: %s: email address
+#: vendor/fs-lite/fs-lite.php:645
+#, php-format
+msgid "Almost done: open the email we sent to %s and click the button in it. Not in your inbox? Look in your Spam or Junk folder and mark it as \"Not spam\"."
+msgstr "Neredeyse bitti: %s adresine gönderdiğimiz e-postayı açın ve içindeki düğmeye tıklayın. Gelen kutunuzda yok mu? Spam veya Gereksiz klasörünüze bakın ve \"Spam değil\" olarak işaretleyin."
+
+#: build/dashboard.js:1
+msgid "Flipbook Pro"
+msgstr "Flipbook Pro"
+
+#: build/dashboard.js:1
+msgid "Flipbook dashboard"
+msgstr "Flipbook başlangıç ekranı"
+
+#: build/dashboard.js:1
+msgid "Locked"
+msgstr "Kilitli"
+
+#: build/dashboard.js:1
+msgid "Our plugins"
+msgstr "Eklentilerimiz"
+
+#: build/dashboard.js:1
+msgid "Pro active"
+msgstr "Pro etkin"
+
+#: build/dashboard.js:1
+msgid "Upgrade to Pro"
+msgstr "Pro'ya yükselt"
+
+#: build/dashboard.js:1
+msgid "Video tutorial"
+msgstr "Video eğitimi"
+
+#: build/dashboard.js:1
+#: build/index.js:17
+#: build/view.js:12
+#: build/view.js:13
+msgid "Close"
+msgstr "Kapat"
+
+#: build/dashboard.js:1
+msgid "Dismiss this notice."
+msgstr "Bu bildirimi kapat."
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+msgid "Enjoying SoftIcon Flipbook?"
+msgstr "SoftIcon Flipbook'u beğendiniz mi?"
+
+#: build/dashboard.js:1
+msgid "A quick review on WordPress.org helps other people find it, and it means a lot to our small team."
+msgstr "WordPress.org'da kısa bir değerlendirme, diğer insanların onu bulmasına yardımcı olur ve küçük ekibimiz için çok şey ifade eder."
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+msgid "Leave a review"
+msgstr "Değerlendirme yaz"
+
+#: build/dashboard.js:1
+msgid "Maybe later"
+msgstr "Belki daha sonra"
+
+#: build/dashboard.js:1
+msgid "I already did"
+msgstr "Zaten yaptım"
+
+#: build/dashboard.js:1
+msgid "This is a Pro feature."
+msgstr "Bu bir Pro özelliğidir."
+
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/dashboard.js:8
+#: build/dashboard.js:10
+#: build/index.js:6
+msgid "Pro"
+msgstr "Pro"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "General"
+msgstr "Genel"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Style"
+msgstr "Stil"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:6
+msgid "Auto"
+msgstr "Otomatik"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:15
+#: build/index.js:17
+#: build/view.js:10
+#: build/view.js:12
+msgid "Two pages"
+msgstr "İki sayfa"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:17
+#: build/view.js:12
+msgid "One page"
+msgstr "Tek sayfa"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "PDF file"
+msgstr "PDF dosyası"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Images"
+msgstr "Görseller"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+msgid "Classic"
+msgstr "Klasik"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/dashboard.js:9
+#: build/index.js:2
+msgid "Hardcover"
+msgstr "Ciltli"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:6
+msgid "Cover"
+msgstr "Kapak"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Button"
+msgstr "Düğme"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Text link"
+msgstr "Metin bağlantısı"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Any link"
+msgstr "Herhangi bir bağlantı"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Turn"
+msgstr "Çevir"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Scroll"
+msgstr "Kaydır"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Scroll on phones"
+msgstr "Telefonlarda kaydır"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Full screen"
+msgstr "Tam ekran"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Large"
+msgstr "Büyük"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Medium"
+msgstr "Orta"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+#: build/index.js:6
+#: build/index.js:17
+#: build/view.js:12
+msgid "Dark"
+msgstr "Koyu"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+#: build/index.js:6
+#: build/index.js:17
+#: build/view.js:12
+msgid "Light"
+msgstr "Açık"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Blurred"
+msgstr "Bulanık"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Left"
+msgstr "Sol"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Center"
+msgstr "Orta"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Right"
+msgstr "Sağ"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Get support"
+msgstr "Destek alın"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Rate Flipbook"
+msgstr "Flipbook'u değerlendir"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+msgid "More plugins"
+msgstr "Diğer eklentiler"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Copy"
+msgstr "Kopyala"
+
+#: build/dashboard.js:1
+msgid "Your flipbooks"
+msgstr "Flipbook'larınız"
+
+#. translators: %s: flipbook title
+#: build/dashboard.js:2
+#, js-format
+msgid "Copy the shortcode of %s"
+msgstr "%s kısa kodunu kopyala"
+
+#. translators: %d: number of flipbooks
+#: build/dashboard.js:3
+#, js-format
+msgid "See all %d flipbook"
+msgid_plural "See all %d flipbooks"
+msgstr[0] "%d flipbook'u gör"
+msgstr[1] "%d flipbook'un tümünü gör"
+
+#: build/dashboard.js:3
+msgid "No flipbooks yet. Make one and its shortcode shows up here, ready to copy."
+msgstr "Henüz flipbook yok. Bir tane oluşturun, kısa kodu kopyalanmaya hazır şekilde burada görünür."
+
+#: build/dashboard.js:3
+msgid "Make the flipbook"
+msgstr "Flipbook'u oluşturun"
+
+#: build/dashboard.js:3
+msgid "Go to Flipbook → All Flipbooks → Add a flipbook. It opens with the Flipbook block: pick the PDF and the look, then publish."
+msgstr "Flipbook → Tüm flipbook'lar → Flipbook ekle bölümüne gidin. Flipbook bloğu ile açılır: PDF'i ve görünümü seçin, ardından yayımlayın."
+
+#: build/dashboard.js:3
+msgid "Copy its shortcode"
+msgstr "Kısa kodunu kopyalayın"
+
+#: build/dashboard.js:3
+msgid "Every flipbook has a shortcode in the All Flipbooks list and in the block's Help panel. Your flipbooks are listed here too."
+msgstr "Her flipbook'un Tüm flipbook'lar listesinde ve bloğun Yardım panelinde bir kısa kodu vardır. Flipbook'larınız burada da listelenir."
+
+#: build/dashboard.js:3
+msgid "Block editor"
+msgstr "Blok düzenleyici"
+
+#: build/dashboard.js:3
+msgid "Add the Flipbook block"
+msgstr "Flipbook bloğunu ekleyin"
+
+#: build/dashboard.js:3
+msgid "Create a flipbook page"
+msgstr "Bir flipbook sayfası oluştur"
+
+#: build/dashboard.js:3
+msgid "In any page or post, click <b>+</b> and search for <b>Flipbook</b>, or type <code>/flipbook</code> in an empty line."
+msgstr "Herhangi bir sayfa veya yazıda <b>+</b> simgesine tıklayın ve <b>Flipbook</b> arayın ya da boş bir satıra <code>/flipbook</code> yazın."
+
+#: build/dashboard.js:3
+msgid "Pick a PDF or images"
+msgstr "Bir PDF veya görseller seçin"
+
+#: build/dashboard.js:3
+msgid "Upload a PDF, choose one from the Media Library, paste a link, or build the book from your own images."
+msgstr "Bir PDF yükleyin, Ortam kütüphanesinden birini seçin, bir bağlantı yapıştırın veya kitabı kendi görsellerinizden oluşturun."
+
+#: build/dashboard.js:3
+msgid "Choose the look and publish"
+msgstr "Görünümü seçin ve yayımlayın"
+
+#: build/dashboard.js:3
+msgid "Classic or Hardcover, on the page or in a popup: every setting is in the block's sidebar, and the editor shows the finished book."
+msgstr "Klasik veya Ciltli, sayfada veya açılır pencerede: tüm ayarlar bloğun kenar çubuğundadır ve düzenleyici bitmiş kitabı gösterir."
+
+#: build/dashboard.js:3
+msgid "Add a flipbook in 36 seconds"
+msgstr "36 saniyede flipbook ekleyin"
+
+#: build/dashboard.js:3
+msgid "Classic editor"
+msgstr "Klasik düzenleyici"
+
+#: build/dashboard.js:3
+msgid "Paste it in the Classic Editor"
+msgstr "Klasik düzenleyiciye yapıştırın"
+
+#: build/dashboard.js:3
+msgid "Paste the shortcode where the book goes, in the Visual or the Text tab, then update the page. It works in text widgets too."
+msgstr "Kısa kodu kitabın yer alacağı yere, Görsel veya Metin sekmesinde yapıştırın, ardından sayfayı güncelleyin. Metin bileşenlerinde de çalışır."
+
+#: build/dashboard.js:3
+msgid "Copy the shortcode"
+msgstr "Kısa kodu kopyala"
+
+#: build/dashboard.js:3
+msgid "Where to paste the shortcode"
+msgstr "Kısa kod nereye yapıştırılır"
+
+#: build/dashboard.js:3
+msgid "Elementor & builders"
+msgstr "Elementor ve oluşturucular"
+
+#: build/dashboard.js:3
+msgid "Add a Shortcode widget"
+msgstr "Bir Kısa kod bileşeni ekleyin"
+
+#: build/dashboard.js:3
+msgid "In <b>Elementor</b>, drag the <b>Shortcode</b> widget onto the page and paste the shortcode; the book shows in Elementor's preview too. Other builders work the same way:"
+msgstr "<b>Elementor</b>'da <b>Kısa kod</b> bileşenini sayfaya sürükleyin ve kısa kodu yapıştırın; kitap Elementor'un önizlemesinde de görünür. Diğer oluşturucular da aynı şekilde çalışır:"
+
+#: build/dashboard.js:3
+msgid "Code module"
+msgstr "Kod modülü"
+
+#: build/dashboard.js:3
+msgid "HTML or Text Editor module"
+msgstr "HTML veya Metin düzenleyici modülü"
+
+#: build/dashboard.js:3
+msgid "Text Block"
+msgstr "Metin bloğu"
+
+#: build/dashboard.js:3
+msgid "Shortcode element"
+msgstr "Kısa kod öğesi"
+
+#: build/dashboard.js:3
+msgid "The shortcode in Elementor and more"
+msgstr "Elementor ve diğerlerinde kısa kod"
+
+#: build/dashboard.js:3
+msgid "Theme / PHP"
+msgstr "Tema / PHP"
+
+#: build/dashboard.js:3
+msgid "Block theme: add the block to a template"
+msgstr "Blok teması: bloğu bir şablona ekleyin"
+
+#: build/dashboard.js:3
+msgid "Open the Site Editor"
+msgstr "Site düzenleyiciyi aç"
+
+#: build/dashboard.js:3
+msgid "Your theme is a block theme. In Appearance → Editor → Templates, open a template and add the Flipbook block like on any page."
+msgstr "Temanız bir blok teması. Görünüm → Düzenleyici → Şablonlar bölümünde bir şablon açın ve Flipbook bloğunu herhangi bir sayfadaki gibi ekleyin."
+
+#: build/dashboard.js:3
+msgid "Any theme: print the shortcode"
+msgstr "Herhangi bir tema: kısa kodu yazdırın"
+
+#: build/dashboard.js:3
+msgid "Make the flipbook under All Flipbooks, then show it from a template file, such as <code>single.php</code>, with:"
+msgstr "Flipbook'u Tüm flipbook'lar altında oluşturun, ardından <code>single.php</code> gibi bir şablon dosyasından şununla gösterin:"
+
+#: build/dashboard.js:3
+msgid "Copy the PHP code"
+msgstr "PHP kodunu kopyala"
+
+#: build/dashboard.js:3
+msgid "One book for every post"
+msgstr "Her yazı için bir kitap"
+
+#: build/dashboard.js:3
+msgid "Keep each post's PDF in a Meta Box or ACF field, put one flipbook in the template, and turn on \"PDF from a custom field\" in its Source panel: every post shows its own book."
+msgstr "Her yazının PDF'ini bir Meta Box veya ACF alanında tutun, şablona bir flipbook koyun ve Kaynak panelinde \"Özel alandan PDF\" seçeneğini açın: her yazı kendi kitabını gösterir."
+
+#: build/dashboard.js:3
+msgid "With Pro, one flipbook in a template shows each post's own PDF from a Meta Box or ACF field. <a>See Pro</a>"
+msgstr "Pro ile bir şablondaki tek bir flipbook, her yazının kendi PDF'ini bir Meta Box veya ACF alanından gösterir. <a>Pro'yu görün</a>"
+
+#: build/dashboard.js:3
+msgid "Getting started"
+msgstr "Başlarken"
+
+#: build/dashboard.js:3
+msgid "Pick where you build your pages; the steps follow."
+msgstr "Sayfalarınızı nerede oluşturduğunuzu seçin; adımlar ardından gelir."
+
+#: build/dashboard.js:3
+msgid "Where you build your pages"
+msgstr "Sayfalarınızı nerede oluşturuyorsunuz"
+
+#: build/dashboard.js:3
+msgid "On this site"
+msgstr "Bu sitede"
+
+#: build/dashboard.js:3
+msgid "Fastest start"
+msgstr "En hızlı başlangıç"
+
+#: build/dashboard.js:3
+msgid "A new page opens with a sample book already in place; swap in your own PDF."
+msgstr "İçinde örnek bir kitap bulunan yeni bir sayfa açılır; kendi PDF'inizle değiştirin."
+
+#: build/dashboard.js:3
+msgid "Create a flipbook"
+msgstr "Flipbook oluştur"
+
+#: build/dashboard.js:3
+msgid "Block"
+msgstr "Blok"
+
+#: build/dashboard.js:3
+msgid "Add the flipbook right inside a page or post, in the block editor."
+msgstr "Flipbook'u blok düzenleyicide doğrudan bir sayfa veya yazının içine ekleyin."
+
+#: build/dashboard.js:3
+msgid "Open a new page"
+msgstr "Yeni bir sayfa aç"
+
+#: build/dashboard.js:3
+msgid "Make the flipbook once, then paste its shortcode in the Classic Editor, Elementor or any page builder."
+msgstr "Flipbook'u bir kez oluşturun, ardından kısa kodunu Klasik düzenleyiciye, Elementor'a veya herhangi bir sayfa oluşturucuya yapıştırın."
+
+#: build/dashboard.js:3
+msgid "Make a flipbook"
+msgstr "Flipbook oluştur"
+
+#: build/dashboard.js:3
+msgid "How do you want to add your flipbook?"
+msgstr "Flipbook'unuzu nasıl eklemek istersiniz?"
+
+#: build/dashboard.js:3
+msgid "Fits this site"
+msgstr "Bu siteye uygun"
+
+#: build/dashboard.js:3
+msgid "Or start from a sample book"
+msgstr "Veya örnek bir kitapla başlayın"
+
+#: build/dashboard.js:3
+msgid "See the demos"
+msgstr "Demoları görün"
+
+#: build/dashboard.js:3
+msgid "Open Document Viewer"
+msgstr "Document Viewer’ı aç"
+
+#: build/dashboard.js:3
+msgid "Activate"
+msgstr "Etkinleştir"
+
+#: build/dashboard.js:3
+msgid "Install free"
+msgstr "Ücretsiz yükle"
+
+#: build/dashboard.js:3
+msgid "More from SoftIcon"
+msgstr "SoftIcon’dan daha fazlası"
+
+#: build/dashboard.js:3
+msgid "Document Viewer"
+msgstr "Document Viewer"
+
+#: build/dashboard.js:3
+msgid "Active"
+msgstr "Etkin"
+
+#: build/dashboard.js:3
+msgid "Word, Excel and PowerPoint files, and PDFs read as plain pages, right on your pages. Visitors read and search them in the browser, no Google or Microsoft viewer. Free, as a block or a shortcode."
+msgstr "Word, Excel ve PowerPoint dosyaları ile PDF’ler, doğrudan sayfalarınızda sade sayfalar olarak okunur. Ziyaretçiler bunları tarayıcıda okur ve içinde arama yapar; Google veya Microsoft görüntüleyicisi gerekmez. Blok ya da kısa kod olarak ücretsiz."
+
+#: build/dashboard.js:3
+msgid "Details"
+msgstr "Ayrıntılar"
+
+#: build/dashboard.js:3
+msgid "Turn any PDF into a book people enjoy reading"
+msgstr "Herhangi bir PDF'i insanların okumaktan keyif aldığı bir kitaba dönüştürün"
+
+#: build/dashboard.js:3
+msgid "Catalogs, magazines, menus and brochures that turn like real pages, on phones and big screens, right inside the block editor."
+msgstr "Gerçek sayfalar gibi çevrilen kataloglar, dergiler, menüler ve broşürler; telefonlarda ve büyük ekranlarda, doğrudan blok düzenleyicinin içinde."
+
+#: build/dashboard.js:3
+msgid "Watch the video tutorials"
+msgstr "Video eğitimlerini izleyin"
+
+#: build/dashboard.js:3
+msgid "Something went wrong. Please try again."
+msgstr "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+
+#: build/dashboard.js:3
+msgid "Available in Pro"
+msgstr "Pro'da mevcut"
+
+#: build/dashboard.js:3
+msgid "Classic book"
+msgstr "Klasik kitap"
+
+#: build/dashboard.js:3
+msgid "The default look: two pages side by side, one page on phones, and the full toolbar."
+msgstr "Varsayılan görünüm: yan yana iki sayfa, telefonlarda tek sayfa ve tam araç çubuğu."
+
+#: build/dashboard.js:3
+msgid "Pages inside a cover, with the stack of page edges, a shadow at the spine and large arrows."
+msgstr "Bir kapağın içinde sayfalar; sayfa kenarlarının yığını, sırtta bir gölge ve büyük oklar."
+
+#: build/dashboard.js:3
+msgid "Chapters and links"
+msgstr "Bölümler ve bağlantılar"
+
+#: build/dashboard.js:3
+msgid "A PDF with bookmarks gets a table of contents, and the links inside it can be clicked."
+msgstr "Yer imleri olan bir PDF bir içindekiler tablosu alır ve içindeki bağlantılar tıklanabilir."
+
+#: build/dashboard.js:3
+msgid "Covers that open a popup"
+msgstr "Açılır pencere açan kapaklar"
+
+#: build/dashboard.js:3
+msgid "Only the covers show on the page. A click opens the book over the page, and it loads only then."
+msgstr "Sayfada yalnızca kapaklar görünür. Bir tıklama kitabı sayfanın üzerinde açar ve kitap ancak o zaman yüklenir."
+
+#: build/dashboard.js:3
+msgid "Spring Living 2026"
+msgstr "Spring Living 2026"
+
+#: build/dashboard.js:3
+msgid "Room Guide 2026"
+msgstr "Room Guide 2026"
+
+#: build/dashboard.js:3
+msgid "A button that opens a popup"
+msgstr "Açılır pencere açan bir düğme"
+
+#: build/dashboard.js:3
+msgid "A theme-styled button, or a plain text link, opens the book in a popup."
+msgstr "Tema stilinde bir düğme veya düz bir metin bağlantısı kitabı açılır pencerede açar."
+
+#: build/dashboard.js:3
+msgid "Open the room guide"
+msgstr "Oda rehberini aç"
+
+#: build/dashboard.js:3
+msgid "These are real flipbooks, try them. Add one to any page with the Flipbook block."
+msgstr "Bunlar gerçek flipbook'lar, deneyin. Flipbook bloğuyla herhangi bir sayfaya ekleyin."
+
+#: build/dashboard.js:3
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+#: build/dashboard.js:3
+msgid "Try Pro without risk"
+msgstr "Pro'yu risksiz deneyin"
+
+#: build/dashboard.js:4
+#, js-format
+msgid "If Pro is not right for you, tell us within %d days and you get all your money back, no questions asked."
+msgstr "Pro size uygun değilse %d gün içinde bize bildirin, hiçbir soru sorulmadan paranızın tamamını geri alın."
+
+#: build/dashboard.js:4
+msgid "If Pro is not right for you, tell us and we will make it right."
+msgstr "Pro size uygun değilse bize bildirin, sorunu çözelim."
+
+#: build/dashboard.js:4
+#, js-format
+msgid "Any problem or question? Email us at %s, a real person from our team will help you."
+msgstr "Bir sorun veya sorunuz mu var? Bize %s adresinden e-posta gönderin, ekibimizden gerçek bir kişi size yardımcı olacaktır."
+
+#: build/dashboard.js:4
+msgid "We build SoftIcon Flipbook for the people who use it, and your satisfaction comes first."
+msgstr "SoftIcon Flipbook'u onu kullanan insanlar için geliştiriyoruz ve memnuniyetiniz önceliğimizdir."
+
+#: build/dashboard.js:4
+#, js-format
+msgid "%d-day money-back guarantee"
+msgstr "%d gün para iade garantisi"
+
+#: build/dashboard.js:4
+#, js-format
+msgid "Questions? %s"
+msgstr "Sorularınız mı var? %s"
+
+#: build/dashboard.js:4
+#, js-format
+msgid "Black Friday: %d%% off"
+msgstr "Black Friday: %%%d indirim"
+
+#: build/dashboard.js:4
+msgid "one-time"
+msgstr "tek seferlik"
+
+#: build/dashboard.js:4
+msgid "per year"
+msgstr "yıllık"
+
+#: build/dashboard.js:4
+msgid "per month"
+msgstr "aylık"
+
+#. translators: %s: coupon code
+#: build/dashboard.js:5
+#, js-format
+msgid "Code %s is applied at checkout. The sale ends on 5 December."
+msgstr "%s kodu ödeme sırasında uygulanır. İndirim 5 Aralık’ta sona erer."
+
+#: build/dashboard.js:5
+msgid "Unlimited websites"
+msgstr "Sınırsız web sitesi"
+
+#: build/dashboard.js:6
+#, js-format
+msgid "%d website"
+msgid_plural "%d websites"
+msgstr[0] "%d web sitesi"
+msgstr[1] "%d web sitesi"
+
+#: build/dashboard.js:6
+msgid "Get Pro"
+msgstr "Pro'yu edinin"
+
+#. translators: %d: number of days
+#: build/dashboard.js:7
+#, js-format
+msgid "Start %d-day free trial"
+msgid_plural "Start %d-day free trial"
+msgstr[0] "%d günlük ücretsiz denemeyi başlat"
+msgstr[1] "%d günlük ücretsiz denemeyi başlat"
+
+#. translators: %d: number of days
+#: build/dashboard.js:8
+#, js-format
+msgid "Try Pro free for %d day"
+msgid_plural "Try Pro free for %d days"
+msgstr[0] "Pro'yu %d gün ücretsiz deneyin"
+msgstr[1] "Pro'yu %d gün ücretsiz deneyin"
+
+#: build/dashboard.js:8
+msgid "Every Pro feature on one website. Cancel before the trial ends and you pay nothing."
+msgstr "Tek bir web sitesinde tüm Pro özellikleri. Deneme süresi bitmeden iptal ederseniz hiçbir şey ödemezsiniz."
+
+#: build/dashboard.js:8
+msgid "Every Pro feature on one website, no card needed. When the trial ends, pick a plan or keep using the free plugin."
+msgstr "Tek bir web sitesinde tüm Pro özellikleri, kart gerekmez. Deneme süresi bittiğinde bir plan seçin veya ücretsiz eklentiyi kullanmaya devam edin."
+
+#: build/dashboard.js:8
+msgid "The Pro plans could not be loaded right now. Please try again later."
+msgstr "Pro planları şu anda yüklenemedi. Lütfen daha sonra tekrar deneyin."
+
+#: build/dashboard.js:8
+msgid "SoftIcon Flipbook Pro is coming soon."
+msgstr "SoftIcon Flipbook Pro yakında geliyor."
+
+#: build/dashboard.js:8
+msgid "Every Pro feature in one minute"
+msgstr "Bir dakikada tüm Pro özellikleri"
+
+#: build/dashboard.js:8
+msgid "Watch every Pro feature in one minute"
+msgstr "Tüm Pro özelliklerini bir dakikada izleyin"
+
+#: build/dashboard.js:8
+msgid "Pay once, use it for life"
+msgstr "Bir kez ödeyin, ömür boyu kullanın"
+
+#: build/dashboard.js:8
+msgid "Pick your plan"
+msgstr "Planınızı seçin"
+
+#: build/dashboard.js:8
+msgid "Every plan has all Pro features; pick how many websites you need."
+msgstr "Her planda tüm Pro özellikleri vardır; kaç web sitesine ihtiyacınız olduğunu seçin."
+
+#: build/dashboard.js:8
+msgid "Every free feature"
+msgstr "Tüm ücretsiz özellikler"
+
+#: build/dashboard.js:8
+msgid "Secure checkout by Freemius. Pro replaces the free plugin and keeps every book you made."
+msgstr "Freemius ile güvenli ödeme. Pro ücretsiz eklentinin yerini alır ve oluşturduğunuz tüm kitapları korur."
+
+#: build/dashboard.js:8
+#: build/dashboard.js:10
+msgid "Compare Free and Pro"
+msgstr "Ücretsiz ve Pro'yu karşılaştırın"
+
+#: build/dashboard.js:8
+msgid "Included"
+msgstr "Dahil"
+
+#: build/dashboard.js:8
+msgid "Not included"
+msgstr "Dahil değil"
+
+#: build/dashboard.js:8
+msgid "In Free and Pro"
+msgstr "Ücretsiz ve Pro'da"
+
+#: build/dashboard.js:8
+msgid "Only in Pro"
+msgstr "Yalnızca Pro'da"
+
+#: build/dashboard.js:8
+msgid "Compare"
+msgstr "Karşılaştır"
+
+#: build/dashboard.js:8
+msgid "Free vs Pro at a glance"
+msgstr "Bir bakışta Ücretsiz ve Pro"
+
+#: build/dashboard.js:8
+#, js-format
+msgid "See what you get when you upgrade. %s features are only in Pro."
+msgstr "Yükselttiğinizde neler elde edeceğinizi görün. %s özellik yalnızca Pro'da."
+
+#: build/dashboard.js:8
+msgid "Free"
+msgstr "Ücretsiz"
+
+#: build/dashboard.js:8
+msgid "Free forever, everything you need to put books on your site."
+msgstr "Sonsuza kadar ücretsiz; sitenize kitap koymak için ihtiyacınız olan her şey."
+
+#: build/dashboard.js:8
+msgid "forever"
+msgstr "sonsuza kadar"
+
+#: build/dashboard.js:8
+msgid "You already have it"
+msgstr "Zaten sizde"
+
+#: build/dashboard.js:8
+msgid "Plans for more websites"
+msgstr "Daha fazla web sitesi için planlar"
+
+#: build/dashboard.js:8
+msgid "Feature breakdown"
+msgstr "Özellik dökümü"
+
+#: build/dashboard.js:8
+msgid "Filter features"
+msgstr "Özellikleri filtrele"
+
+#: build/dashboard.js:8
+msgid "Filter features…"
+msgstr "Özellikleri filtrele…"
+
+#: build/dashboard.js:8
+msgid "Feature"
+msgstr "Özellik"
+
+#: build/dashboard.js:8
+msgid "No features match."
+msgstr "Eşleşen özellik yok."
+
+#: build/dashboard.js:8
+msgid "Plugin"
+msgstr "Eklenti"
+
+#: build/dashboard.js:8
+msgid "no license"
+msgstr "lisans yok"
+
+#: build/dashboard.js:8
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Theme"
+msgstr "Tema"
+
+#: build/dashboard.js:8
+msgid "Browser"
+msgstr "Tarayıcı"
+
+#: build/dashboard.js:8
+msgid "How do I add a flipbook?"
+msgstr "Nasıl flipbook eklerim?"
+
+#: build/dashboard.js:8
+msgid "Edit a page, open the block inserter, search for Flipbook and add the block. Pick a PDF from your Media Library or upload one, and the book appears right away."
+msgstr "Bir sayfayı düzenleyin, blok ekleyiciyi açın, Flipbook arayın ve bloğu ekleyin. Ortam kütüphanenizden bir PDF seçin veya yükleyin; kitap hemen görünür."
+
+#: build/dashboard.js:8
+msgid "Does it work with the Classic Editor, Elementor or other page builders?"
+msgstr "Klasik düzenleyici, Elementor veya diğer sayfa oluşturucularla çalışır mı?"
+
+#: build/dashboard.js:8
+msgid "Yes. Go to Flipbook → All Flipbooks, add a flipbook, set it up and publish it. The list shows its shortcode, such as [softicon_flipbook id=\"123\"]; paste it where the flipbook should be."
+msgstr "Evet. Flipbook → Tüm flipbook'lar bölümüne gidin, bir flipbook ekleyin, ayarlayın ve yayımlayın. Liste, [softicon_flipbook id=\"123\"] gibi kısa kodunu gösterir; flipbook'un olması gereken yere yapıştırın."
+
+#: build/dashboard.js:8
+msgid "My PDF from another website does not load"
+msgstr "Başka bir web sitesindeki PDF'im yüklenmiyor"
+
+#: build/dashboard.js:8
+msgid "Browsers only read a PDF from another website when that site allows it (CORS). Upload the PDF to your Media Library and it always works."
+msgstr "Tarayıcılar başka bir web sitesindeki PDF'i yalnızca o site izin verirse (CORS) okur. PDF'i Ortam kütüphanenize yükleyin, her zaman çalışır."
+
+#: build/dashboard.js:8
+msgid "Can the flipbook open in a popup?"
+msgstr "Flipbook açılır pencerede açılabilir mi?"
+
+#: build/dashboard.js:8
+msgid "Yes. Select the flipbook, open the Style tab and turn on Open in a lightbox under Display. A cover, a button or a text link shows on the page, and a click opens the book."
+msgstr "Evet. Flipbook'u seçin, Stil sekmesini açın ve Görüntüleme altında Lightbox'ta aç seçeneğini açın. Sayfada bir kapak, düğme veya metin bağlantısı görünür ve bir tıklama kitabı açar."
+
+#: build/dashboard.js:8
+msgid "How do I link to a page of the book?"
+msgstr "Kitabın bir sayfasına nasıl bağlantı veririm?"
+
+#: build/dashboard.js:8
+msgid "Add #page= and the number to the page address, for example example.com/catalog/#page=12. Links like <a href=\"#page=8\"> on the same page turn the book there."
+msgstr "Sayfa adresine #page= ve sayı ekleyin, örneğin example.com/catalog/#page=12. Aynı sayfadaki <a href=\"#page=8\"> gibi bağlantılar kitabı o sayfaya çevirir."
+
+#: build/dashboard.js:8
+msgid "How do I hide the download button?"
+msgstr "İndirme düğmesini nasıl gizlerim?"
+
+#: build/dashboard.js:8
+msgid "Select the flipbook and turn off Download button in the Toolbar panel of the General tab."
+msgstr "Flipbook'u seçin ve Genel sekmesinin Araç çubuğu panelinde İndirme düğmesi seçeneğini kapatın."
+
+#: build/dashboard.js:8
+msgid "Does it work with caching and minify plugins?"
+msgstr "Önbellek ve küçültme eklentileriyle çalışır mı?"
+
+#: build/dashboard.js:8
+msgid "Yes. The block tells its script where the plugin's files are, so combining or moving scripts does not break the flipbook. After an update, clear your cache once."
+msgstr "Evet. Blok, betiğine eklentinin dosyalarının nerede olduğunu söyler, bu yüzden betikleri birleştirmek veya taşımak flipbook'u bozmaz. Bir güncellemeden sonra önbelleğinizi bir kez temizleyin."
+
+#: build/dashboard.js:8
+msgid "Does it slow down my pages?"
+msgstr "Sayfalarımı yavaşlatır mı?"
+
+#: build/dashboard.js:8
+msgid "The page gets a 35 KB script (12 KB compressed). The PDF engine loads only when a flipbook comes near the screen, or when a lightbox is opened."
+msgstr "Sayfa 35 KB'lık bir betik alır (sıkıştırılmış 12 KB). PDF motoru yalnızca bir flipbook ekrana yaklaştığında veya bir lightbox açıldığında yüklenir."
+
+#: build/dashboard.js:8
+msgid "Open a support ticket"
+msgstr "Destek talebi açın"
+
+#: build/dashboard.js:8
+msgid "Use the email you bought Pro with, and the developers answer you."
+msgstr "Pro'yu satın aldığınız e-postayı kullanın, geliştiriciler size yanıt verir."
+
+#: build/dashboard.js:8
+msgid "Tell us what happened; the people who build the plugin answer."
+msgstr "Ne olduğunu bize anlatın; eklentiyi geliştiren kişiler yanıt verir."
+
+#: build/dashboard.js:8
+msgid "Write to us"
+msgstr "Bize yazın"
+
+#: build/dashboard.js:8
+msgid "Documentation"
+msgstr "Belgeler"
+
+#: build/dashboard.js:8
+msgid "Guides for every setting, step by step."
+msgstr "Her ayar için adım adım kılavuzlar."
+
+#: build/dashboard.js:8
+msgid "Read the docs"
+msgstr "Belgeleri okuyun"
+
+#: build/dashboard.js:8
+msgid "Short videos, most under a minute."
+msgstr "Kısa videolar, çoğu bir dakikanın altında."
+
+#: build/dashboard.js:8
+msgid "Watch here"
+msgstr "Burada izleyin"
+
+#: build/dashboard.js:8
+msgid "Community forum"
+msgstr "Topluluk forumu"
+
+#: build/dashboard.js:8
+msgid "Ask in public on WordPress.org, and search past answers."
+msgstr "WordPress.org'da herkese açık sorun ve geçmiş yanıtlarda arayın."
+
+#: build/dashboard.js:8
+msgid "Visit the forum"
+msgstr "Foruma git"
+
+#: build/dashboard.js:8
+msgid "Fastest"
+msgstr "En hızlı"
+
+#: build/dashboard.js:8
+msgid "Support"
+msgstr "Destek"
+
+#: build/dashboard.js:8
+msgid "How can we help?"
+msgstr "Size nasıl yardımcı olabiliriz?"
+
+#: build/dashboard.js:8
+msgid "Free or Pro, a real person reads every message: the developers who build SoftIcon Flipbook."
+msgstr "Ücretsiz veya Pro, her mesajı gerçek bir kişi okur: SoftIcon Flipbook'u geliştiren geliştiriciler."
+
+#: build/dashboard.js:8
+msgid "Search the answers"
+msgstr "Yanıtlarda ara"
+
+#: build/dashboard.js:8
+msgid "Quick answers"
+msgstr "Hızlı yanıtlar"
+
+#. translators: %d: the number of answers that match the search
+#: build/dashboard.js:9
+#, js-format
+msgid "%d found"
+msgstr "%d bulundu"
+
+#: build/dashboard.js:9
+msgid "The questions people ask most"
+msgstr "En çok sorulan sorular"
+
+#: build/dashboard.js:9
+msgid "Watch how"
+msgstr "Nasıl yapıldığını izleyin"
+
+#: build/dashboard.js:9
+msgid "No quick answer for that."
+msgstr "Bunun için hızlı bir yanıt yok."
+
+#: build/dashboard.js:9
+msgid "Ask us instead"
+msgstr "Bunun yerine bize sorun"
+
+#: build/dashboard.js:9
+msgid "All questions and answers"
+msgstr "Tüm sorular ve yanıtlar"
+
+#: build/dashboard.js:9
+msgid "Your site details"
+msgstr "Site bilgileriniz"
+
+#: build/dashboard.js:9
+msgid "Paste these into your ticket with the address of the page and what you see. They are only copied, never sent."
+msgstr "Bunları sayfanın adresi ve gördüklerinizle birlikte destek talebinize yapıştırın. Yalnızca kopyalanırlar, asla gönderilmezler."
+
+#: build/dashboard.js:9
+#: build/index.js:7
+#: build/view.js:2
+msgid "Email"
+msgstr "E-posta"
+
+#: build/dashboard.js:9
+msgid "Licenses and downloads"
+msgstr "Lisanslar ve indirmeler"
+
+#: build/dashboard.js:9
+msgid "Your account"
+msgstr "Hesabınız"
+
+#: build/dashboard.js:9
+msgid "Sales and billing"
+msgstr "Satış ve faturalandırma"
+
+#: build/dashboard.js:9
+msgid "14-day money-back on Pro"
+msgstr "Pro'da 14 gün para iadesi"
+
+#: build/dashboard.js:9
+msgid "Pro plans"
+msgstr "Pro planları"
+
+#: build/dashboard.js:9
+msgid "A review helps other people find it and keeps it free."
+msgstr "Bir değerlendirme, diğer insanların onu bulmasına yardımcı olur ve onu ücretsiz tutar."
+
+#: build/dashboard.js:9
+msgid "Source on GitHub"
+msgstr "GitHub'daki kaynak kodu"
+
+#: build/dashboard.js:9
+msgid "Spring catalog"
+msgstr "Bahar kataloğu"
+
+#: build/dashboard.js:9
+msgid "Room guide"
+msgstr "Oda rehberi"
+
+#: build/dashboard.js:9
+msgid "Price list"
+msgstr "Fiyat listesi"
+
+#: build/dashboard.js:9
+msgid "Period"
+msgstr "Dönem"
+
+#: build/dashboard.js:9
+msgid "7 days"
+msgstr "7 gün"
+
+#: build/dashboard.js:9
+msgid "30 days"
+msgstr "30 gün"
+
+#: build/dashboard.js:9
+msgid "90 days"
+msgstr "90 gün"
+
+#: build/dashboard.js:9
+msgid "Views"
+msgstr "Görüntülenme"
+
+#: build/dashboard.js:9
+msgid "Pages read"
+msgstr "Okunan sayfalar"
+
+#: build/dashboard.js:9
+msgid "Pages per view"
+msgstr "Görüntülenme başına sayfa"
+
+#: build/dashboard.js:9
+msgid "Downloads"
+msgstr "İndirmeler"
+
+#: build/dashboard.js:9
+msgid "Views per day"
+msgstr "Günlük görüntülenme"
+
+#: build/dashboard.js:9
+msgid "Book"
+msgstr "Kitap"
+
+#: build/dashboard.js:9
+msgid "Today"
+msgstr "Bugün"
+
+#: build/dashboard.js:9
+msgid "Yesterday"
+msgstr "Dün"
+
+#: build/dashboard.js:9
+msgid "2 days ago"
+msgstr "2 gün önce"
+
+#: build/dashboard.js:9
+msgid "3 days ago"
+msgstr "3 gün önce"
+
+#: build/dashboard.js:9
+msgid "Search leads"
+msgstr "Potansiyel müşterilerde ara"
+
+#: build/dashboard.js:9
+msgid "Download CSV"
+msgstr "CSV indir"
+
+#: build/dashboard.js:9
+msgid "Name"
+msgstr "Ad"
+
+#: build/dashboard.js:9
+msgid "Asked at page"
+msgstr "Sorulduğu sayfa"
+
+#: build/dashboard.js:9
+msgid "When"
+msgstr "Ne zaman"
+
+#: build/dashboard.js:9
+msgid "No sample lead matches."
+msgstr "Eşleşen örnek potansiyel müşteri yok."
+
+#: build/dashboard.js:9
+msgid "Toolbar on every book"
+msgstr "Tüm kitaplarda araç çubuğu"
+
+#: build/dashboard.js:9
+msgid "Download"
+msgstr "İndir"
+
+#: build/dashboard.js:9
+#: build/index.js:13
+#: build/view.js:8
+msgid "Print"
+msgstr "Yazdır"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Thumbnails"
+msgstr "Küçük resimler"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Search"
+msgstr "Ara"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Share"
+msgstr "Paylaş"
+
+#: build/dashboard.js:9
+msgid "Sound"
+msgstr "Ses"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Design"
+msgstr "Tasarım"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Background"
+msgstr "Arka plan"
+
+#: build/dashboard.js:9
+msgid "Theme color"
+msgstr "Tema rengi"
+
+#: build/dashboard.js:9
+msgid "Count opens and pages read"
+msgstr "Açılmaları ve okunan sayfaları say"
+
+#: build/dashboard.js:9
+msgid "Reading analytics for every book. Nothing personal is stored and no cookies are set."
+msgstr "Tüm kitaplar için okuma analizleri. Kişisel hiçbir şey saklanmaz ve çerez kullanılmaz."
+
+#: build/dashboard.js:9
+msgid "Do not count logged-in editors"
+msgstr "Giriş yapmış editörleri sayma"
+
+#: build/dashboard.js:9
+msgid "Your own visits while you work on the site are left out."
+msgstr "Sitede çalışırken yaptığınız kendi ziyaretleriniz dahil edilmez."
+
+#: build/dashboard.js:9
+msgid "Email me each new lead"
+msgstr "Her yeni potansiyel müşteriyi bana e-postayla bildir"
+
+#: build/dashboard.js:9
+msgid "Sent to the site admin email."
+msgstr "Site yöneticisinin e-posta adresine gönderilir."
+
+#: build/dashboard.js:9
+msgid "Show other plugins' flipbooks"
+msgstr "Diğer eklentilerin flipbook'larını göster"
+
+#: build/dashboard.js:9
+msgid "Switching from DearFlip, 3D FlipBook, Real3D, Flipa, TNC or PDF Embedder: once it is deactivated, its books in your posts show as SoftIcon flipbooks."
+msgstr "DearFlip, 3D FlipBook, Real3D, Flipa, TNC veya PDF Embedder'dan geçiş: o eklenti devre dışı bırakıldığında, yazılarınızdaki kitapları SoftIcon flipbook'ları olarak görünür."
+
+#: build/dashboard.js:9
+msgid "Send events to Google Analytics"
+msgstr "Olayları Google Analytics'e gönder"
+
+#: build/dashboard.js:9
+msgid "When the site already has Google Analytics or Tag Manager: opens, pages read, finished books and downloads."
+msgstr "Sitede zaten Google Analytics veya Tag Manager varsa: açılmalar, okunan sayfalar, bitirilen kitaplar ve indirmeler."
+
+#: build/dashboard.js:9
+msgid "Save settings"
+msgstr "Ayarları kaydet"
+
+#: build/dashboard.js:9
+msgid "Try it"
+msgstr "Deneyin"
+
+#. translators: %s: the Pro feature, such as Reading analytics
+#: build/dashboard.js:10
+#, js-format
+msgid "A working demo of %s with sample data. Click around; nothing is saved."
+msgstr "Örnek verilerle çalışan bir %s demosu. Dilediğiniz yere tıklayın; hiçbir şey kaydedilmez."
+
+#: build/dashboard.js:10
+msgid "Insights"
+msgstr "İçgörüler"
+
+#: build/dashboard.js:10
+msgid "See how many people open each book and how far they read."
+msgstr "Her kitabı kaç kişinin açtığını ve ne kadar okuduğunu görün."
+
+#: build/dashboard.js:10
+msgid "Views, pages read and downloads for every book"
+msgstr "Her kitap için görüntülenmeler, okunan sayfalar ve indirmeler"
+
+#: build/dashboard.js:10
+msgid "A chart per day, for 7, 30 or 90 days"
+msgstr "7, 30 veya 90 gün için günlük grafik"
+
+#: build/dashboard.js:10
+msgid "No cookies and nothing personal stored"
+msgstr "Çerez yok ve kişisel hiçbir şey saklanmaz"
+
+#: build/dashboard.js:10
+msgid "Download the numbers as a CSV file"
+msgstr "Sayıları CSV dosyası olarak indirin"
+
+#: build/dashboard.js:10
+msgid "Audience"
+msgstr "Kitle"
+
+#: build/dashboard.js:10
+msgid "Readers leave their email to keep reading after a few pages."
+msgstr "Okuyucular birkaç sayfadan sonra okumaya devam etmek için e-postalarını bırakır."
+
+#: build/dashboard.js:10
+msgid "Choose after how many pages the form shows"
+msgstr "Formun kaç sayfadan sonra görüneceğini seçin"
+
+#: build/dashboard.js:10
+msgid "Every lead saved on your own site"
+msgstr "Her potansiyel müşteri kendi sitenizde saklanır"
+
+#: build/dashboard.js:10
+msgid "An email to you for each new lead"
+msgstr "Her yeni potansiyel müşteri için size bir e-posta"
+
+#: build/dashboard.js:10
+msgid "Download your leads as a CSV file"
+msgstr "Potansiyel müşterilerinizi CSV dosyası olarak indirin"
+
+#: build/dashboard.js:10
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: build/dashboard.js:10
+msgid "Site defaults"
+msgstr "Site varsayılanları"
+
+#: build/dashboard.js:10
+msgid "Set the toolbar, size, colors and more once, and every flipbook uses them. A book can still change any setting for itself."
+msgstr "Araç çubuğunu, boyutu, renkleri ve daha fazlasını bir kez ayarlayın; tüm flipbook'lar bunları kullanır. Bir kitap yine de herhangi bir ayarı kendisi için değiştirebilir."
+
+#: build/dashboard.js:10
+msgid "Hide the download button on every book at once"
+msgstr "İndirme düğmesini tüm kitaplarda tek seferde gizleyin"
+
+#: build/dashboard.js:10
+msgid "Your brand colors and height on each new book"
+msgstr "Her yeni kitapta marka renkleriniz ve yüksekliğiniz"
+
+#: build/dashboard.js:10
+msgid "Right to left for every book on an Arabic, Hebrew or Urdu site"
+msgstr "Arapça, İbranice veya Urduca bir sitede tüm kitaplar için sağdan sola"
+
+#: build/dashboard.js:10
+msgid "A live preview before you save"
+msgstr "Kaydetmeden önce canlı önizleme"
+
+#: build/dashboard.js:10
+msgid "Presets: save a book's look and give it to other books in one click"
+msgstr "Hazır ayarlar: bir kitabın görünümünü kaydedin ve tek tıklamayla diğer kitaplara verin"
+
+#: build/dashboard.js:10
+msgid "Move the defaults and presets to another site in one file"
+msgstr "Varsayılanları ve hazır ayarları tek dosyayla başka bir siteye taşıyın"
+
+#: build/dashboard.js:10
+msgid "Site"
+msgstr "Site"
+
+#: build/dashboard.js:10
+msgid "The site-wide switches for reading analytics, lead emails, Google Analytics, PDF links and books from other flipbook plugins."
+msgstr "Okuma analizleri, potansiyel müşteri e-postaları, Google Analytics, PDF bağlantıları ve diğer flipbook eklentilerinin kitapları için site genelindeki anahtarlar."
+
+#: build/dashboard.js:10
+msgid "Turn reading analytics on or off"
+msgstr "Okuma analizlerini açın veya kapatın"
+
+#: build/dashboard.js:10
+msgid "Leave out your own visits while you work"
+msgstr "Çalışırken kendi ziyaretlerinizi dışarıda bırakın"
+
+#: build/dashboard.js:10
+msgid "Get an email for each new lead"
+msgstr "Her yeni potansiyel müşteri için e-posta alın"
+
+#: build/dashboard.js:10
+msgid "Send opens and pages read to Google Analytics"
+msgstr "Açılmaları ve okunan sayfaları Google Analytics'e gönderin"
+
+#: build/dashboard.js:10
+msgid "Show the books of a flipbook plugin you left as SoftIcon flipbooks"
+msgstr "Bıraktığınız bir flipbook eklentisinin kitaplarını SoftIcon flipbook'ları olarak gösterin"
+
+#: build/dashboard.js:10
+msgid "Open every link to a PDF of your site as a flipbook"
+msgstr "Sitenizdeki bir PDF'e giden her bağlantıyı flipbook olarak açın"
+
+#: build/dashboard.js:10
+msgid "See Pro plans"
+msgstr "Pro planlarını görün"
+
+#: build/dashboard.js:10
+msgid "Watch it in action"
+msgstr "Uygulamada izleyin"
+
+#: build/index.js:1
+msgid "Reset"
+msgstr "Sıfırla"
+
+#: build/index.js:2
+#, js-format
+msgid "%s color"
+msgstr "%s rengi"
+
+#: build/index.js:2
+msgid "(opens in a new tab)"
+msgstr "(yeni sekmede açılır)"
+
+#: build/index.js:2
+msgid "Pro feature"
+msgstr "Pro özelliği"
+
+#: build/index.js:2
+msgid "Unlock with Pro"
+msgstr "Pro ile kilidi açın"
+
+#: build/index.js:2
+msgid "Uploading…"
+msgstr "Yükleniyor…"
+
+#: build/index.js:2
+msgid "Upload"
+msgstr "Yükle"
+
+#: build/index.js:2
+msgid "PDF link"
+msgstr "PDF bağlantısı"
+
+#: build/index.js:2
+msgid "Apply"
+msgstr "Uygula"
+
+#: build/index.js:2
+msgid "In the Media Library"
+msgstr "Ortam kütüphanesinde"
+
+#. translators: %s: the website the PDF link points to
+#: build/index.js:3
+#, js-format
+msgid "Link to %s"
+msgstr "%s bağlantısı"
+
+#: build/index.js:3
+msgid "a website"
+msgstr "bir web sitesi"
+
+#: build/index.js:3
+#: build/index.js:4
+msgid "Media Library"
+msgstr "Ortam kütüphanesi"
+
+#: build/index.js:3
+msgid "Showing a PDF from Google Drive, or from a website that does not allow it, is available in Pro."
+msgstr "Google Drive'dan veya buna izin vermeyen bir web sitesinden PDF göstermek Pro'da mevcuttur."
+
+#: build/index.js:3
+msgid "Insert from URL"
+msgstr "URL'den ekle"
+
+#: build/index.js:3
+msgid "A PDF on Google Drive? Watch how, in a minute"
+msgstr "Google Drive’da bir PDF mi? Nasıl yapıldığını bir dakikada izleyin"
+
+#. translators: %d: how many pages the book has
+#: build/index.js:4
+#, js-format
+msgid "%d page"
+msgid_plural "%d pages"
+msgstr[0] "%d sayfa"
+msgstr[1] "%d sayfa"
+
+#: build/index.js:4
+#: build/index.js:18
+msgid "Edit pages"
+msgstr "Sayfaları düzenle"
+
+#: build/index.js:4
+msgid "Chapter title"
+msgstr "Bölüm başlığı"
+
+#. translators: %d: the entry's number in the list
+#: build/index.js:5
+#, js-format
+msgid "Title of entry %d"
+msgstr "%d. girdinin başlığı"
+
+#: build/index.js:5
+#: build/index.js:15
+#: build/view.js:10
+msgid "Page"
+msgstr "Sayfa"
+
+#. translators: %d: the entry's number in the list
+#: build/index.js:6
+#, js-format
+msgid "Page of entry %d"
+msgstr "%d. girdinin sayfası"
+
+#: build/index.js:6
+msgid "Move up"
+msgstr "Yukarı taşı"
+
+#: build/index.js:6
+msgid "Move down"
+msgstr "Aşağı taşı"
+
+#: build/index.js:6
+msgid "Remove"
+msgstr "Kaldır"
+
+#: build/index.js:6
+msgid "Add entry"
+msgstr "Girdi ekle"
+
+#: build/index.js:6
+msgid "Open at page"
+msgstr "Açılış sayfası"
+
+#: build/index.js:6
+msgid "Paste it in the Classic Editor, Elementor or any page builder to show this flipbook there."
+msgstr "Bu flipbook'u orada göstermek için Klasik düzenleyiciye, Elementor'a veya herhangi bir sayfa oluşturucuya yapıştırın."
+
+#: build/index.js:6
+msgid "It shows the flipbook once it is published."
+msgstr "Flipbook yayımlandıktan sonra gösterir."
+
+#: build/index.js:6
+msgid "Where to paste it: the Classic Editor, Elementor and more"
+msgstr "Nereye yapıştırılır: Klasik düzenleyici, Elementor ve daha fazlası"
+
+#: build/index.js:6
+msgid "Change a setting in one place"
+msgstr "Bir ayarı tek bir yerde değiştirin"
+
+#: build/index.js:6
+msgid "Add a setting to the shortcode to change it only where you paste it; this flipbook keeps its own everywhere else. For example:"
+msgstr "Bir ayarı yalnızca yapıştırdığınız yerde değiştirmek için kısa koda ekleyin; bu flipbook başka her yerde kendi ayarını korur. Örneğin:"
+
+#: build/index.js:6
+msgid "More:"
+msgstr "Daha fazlası:"
+
+#: build/index.js:6
+msgid "Yes or no settings take yes, no, true, false, 1 or 0. A name or value the flipbook does not know is left out, with a note that only its editors see."
+msgstr "Evet veya hayır ayarları yes, no, true, false, 1 veya 0 alır. Flipbook'un tanımadığı bir ad veya değer dışarıda bırakılır ve bunu yalnızca editörlerinin gördüğü bir not gösterilir."
+
+#: build/index.js:6
+msgid "Every setting explained, in 2 minutes"
+msgstr "2 dakikada tüm ayarların açıklaması"
+
+#: build/index.js:6
+msgid "The plugin in your language: 12 languages, in a minute"
+msgstr "Eklenti kendi dilinizde: 12 dil, bir dakikada"
+
+#: build/index.js:6
+msgid "Email:"
+msgstr "E-posta:"
+
+#: build/index.js:6
+msgid "Source"
+msgstr "Kaynak"
+
+#: build/index.js:6
+msgid "Pages from"
+msgstr "Sayfaların kaynağı"
+
+#: build/index.js:6
+msgid "PDF"
+msgstr "PDF"
+
+#: build/index.js:6
+msgid "PDFs from your Media Library always work. A link to a PDF on another website works only if that site allows it."
+msgstr "Ortam kütüphanenizdeki PDF'ler her zaman çalışır. Başka bir web sitesindeki PDF bağlantısı yalnızca o site izin veriyorsa çalışır."
+
+#: build/index.js:6
+msgid "Taking each post's PDF from a custom field (Meta Box, ACF), text readers can select and copy, and a text version search engines can read, are available in Pro."
+msgstr "Her yazının PDF'ini özel bir alandan (Meta Box, ACF) almak, okuyucuların seçip kopyalayabileceği metin ve arama motorlarının okuyabileceği bir metin sürümü Pro'da mevcuttur."
+
+#: build/index.js:6
+msgid "Watch: each post's own PDF from Meta Box or ACF"
+msgstr "İzleyin: Meta Box veya ACF ile her yazının kendi PDF'i"
+
+#: build/index.js:6
+msgid "Links in the PDF"
+msgstr "PDF'teki bağlantılar"
+
+#: build/index.js:6
+msgid "Web, email and page links inside the PDF can be clicked. Web links open in a new tab, page links turn the book."
+msgstr "PDF içindeki web, e-posta ve sayfa bağlantılarına tıklanabilir. Web bağlantıları yeni sekmede açılır, sayfa bağlantıları kitabı çevirir."
+
+#: build/index.js:6
+msgid "Pages"
+msgstr "Sayfalar"
+
+#: build/index.js:6
+msgid "Each image is one page. Drag them in the media window to change the order."
+msgstr "Her görsel bir sayfadır. Sırayı değiştirmek için ortam penceresinde sürükleyin."
+
+#: build/index.js:6
+msgid "How pages move"
+msgstr "Sayfalar nasıl hareket eder"
+
+#: build/index.js:6
+msgid "Turn: like a book. Scroll: one page under the other, in a box as tall as the book, easier on long documents and small screens. Scroll on phones: scroll on phones, turn on bigger screens."
+msgstr "Çevir: bir kitap gibi. Kaydır: kitap kadar yüksek bir kutuda sayfalar alt alta; uzun belgelerde ve küçük ekranlarda daha kolay. Telefonlarda kaydır: telefonlarda kaydır, büyük ekranlarda çevir."
+
+#: build/index.js:6
+msgid "Layout"
+msgstr "Yerleşim"
+
+#: build/index.js:6
+msgid "Auto shows two pages side by side on wide screens and one page on phones. Or keep one layout everywhere."
+msgstr "Otomatik, geniş ekranlarda iki sayfayı yan yana, telefonlarda tek sayfa gösterir. Ya da her yerde tek bir yerleşim kullanın."
+
+#: build/index.js:6
+msgid "Cover page"
+msgstr "Kapak sayfası"
+
+#: build/index.js:6
+msgid "The first and last pages turn on their own, like a printed book."
+msgstr "İlk ve son sayfalar, basılı bir kitap gibi tek başına çevrilir."
+
+#: build/index.js:6
+msgid "Page turn hint"
+msgstr "Sayfa çevirme ipucu"
+
+#: build/index.js:6
+msgid "When the book first comes into view, the corner of the next page lifts once, so readers see they can turn it. Not for readers who ask their device for less motion."
+msgstr "Kitap ilk kez görünür olduğunda, sonraki sayfanın köşesi bir kez kalkar, böylece okuyucular sayfayı çevirebileceklerini görür. Cihazından daha az hareket isteyen okuyucular için gösterilmez."
+
+#: build/index.js:6
+msgid "The book opens at this page. A link ending in #page=5 opens it at page 5."
+msgstr "Kitap bu sayfada açılır. #page=5 ile biten bir bağlantı onu 5. sayfada açar."
+
+#: build/index.js:6
+msgid "Pages before page 1"
+msgstr "1. sayfadan önceki sayfalar"
+
+#: build/index.js:6
+msgid "When the printed page numbers start later, such as after a cover and a contents page: the toolbar, the page box and the thumbnails then show the printed numbers, and the pages before get i, ii, iii. Links like #page=5 still count every page."
+msgstr "Basılı sayfa numaraları daha sonra başlıyorsa, örneğin bir kapak ve içindekiler sayfasından sonra: araç çubuğu, sayfa kutusu ve küçük resimler basılı numaraları gösterir, önceki sayfalar i, ii, iii alır. #page=5 gibi bağlantılar yine her sayfayı sayar."
+
+#: build/index.js:6
+msgid "Page number in the address"
+msgstr "Adreste sayfa numarası"
+
+#: build/index.js:6
+msgid "The address in the browser ends in #page=5 as the reader turns, so a copied address opens the same page."
+msgstr "Okuyucu sayfa çevirdikçe tarayıcıdaki adres #page=5 ile biter, böylece kopyalanan adres aynı sayfayı açar."
+
+#: build/index.js:6
+msgid "Start with"
+msgstr "Şununla başla"
+
+#: build/index.js:6
+msgid "Readers first pick a page from the thumbnails or the table of contents (the PDF's bookmarks)."
+msgstr "Okuyucular önce küçük resimlerden veya içindekiler tablosundan (PDF'in yer imleri) bir sayfa seçer."
+
+#: build/index.js:6
+msgid "The book"
+msgstr "Kitap"
+
+#: build/index.js:6
+msgid "The thumbnails"
+msgstr "Küçük resimler"
+
+#: build/index.js:6
+msgid "The table of contents"
+msgstr "İçindekiler tablosu"
+
+#: build/index.js:6
+msgid "Right to left"
+msgstr "Sağdan sola"
+
+#: build/index.js:6
+msgid "For books read from right to left, such as Arabic, Hebrew or Urdu: the next page is on the left, and the arrows and arrow keys follow."
+msgstr "Arapça, İbranice veya Urduca gibi sağdan sola okunan kitaplar için: sonraki sayfa soldadır ve oklar ile ok tuşları da buna uyar."
+
+#: build/index.js:6
+msgid "Turns the pages by itself while the book is on screen, on the published page. It holds while the mouse is over the book, stops when a reader takes over, and the toolbar gets a pause button."
+msgstr "Yayımlanan sayfada kitap ekrandayken sayfaları kendiliğinden çevirir. Fare kitabın üzerindeyken bekler, bir okuyucu devraldığında durur ve araç çubuğuna bir duraklat düğmesi eklenir."
+
+#: build/index.js:6
+msgid "Seconds per page"
+msgstr "Sayfa başına saniye"
+
+#: build/index.js:6
+msgid "Start again at the end"
+msgstr "Sonda yeniden başla"
+
+#: build/index.js:6
+msgid "After the last page the book goes back to the first one and keeps playing."
+msgstr "Son sayfadan sonra kitap ilk sayfaya döner ve oynatmaya devam eder."
+
+#: build/index.js:6
+msgid "Watch autoplay in 45 seconds"
+msgstr "Otomatik oynatmayı 45 saniyede izleyin"
+
+#: build/index.js:6
+msgid "Watch right to left and fullscreen on phones"
+msgstr "Sağdan sola ve telefonlarda tam ekranı izleyin"
+
+#: build/index.js:6
+msgid "Watch: Turn or Scroll, and the page turn hint"
+msgstr "İzleyin: Çevir veya Kaydır ve sayfa çevirme ipucu"
+
+#: build/index.js:6
+msgid "Toolbar"
+msgstr "Araç çubuğu"
+
+#: build/index.js:6
+msgid "First and last page"
+msgstr "İlk ve son sayfa"
+
+#: build/index.js:6
+msgid "Two more buttons beside the arrows that go straight to the first or the last page."
+msgstr "Okların yanında doğrudan ilk veya son sayfaya giden iki düğme daha."
+
+#: build/index.js:6
+msgid "Page slider"
+msgstr "Sayfa kaydırıcısı"
+
+#: build/index.js:6
+msgid "A slider above the buttons: drag it to any page of a long book."
+msgstr "Düğmelerin üzerinde bir kaydırıcı: uzun bir kitabın herhangi bir sayfasına sürükleyin."
+
+#: build/index.js:6
+msgid "Download button"
+msgstr "İndirme düğmesi"
+
+#: build/index.js:6
+msgid "Lets visitors save the PDF."
+msgstr "Ziyaretçilerin PDF'i kaydetmesine izin verir."
+
+#: build/index.js:6
+msgid "Print button"
+msgstr "Yazdır düğmesi"
+
+#: build/index.js:6
+msgid "Readers print the whole book. The pages are prepared in the browser first, so a long book takes a moment."
+msgstr "Okuyucular kitabın tamamını yazdırır. Sayfalar önce tarayıcıda hazırlanır, bu yüzden uzun bir kitap biraz zaman alır."
+
+#: build/index.js:6
+msgid "Fullscreen button"
+msgstr "Tam ekran düğmesi"
+
+#: build/index.js:6
+msgid "Fits the book to the screen and redraws the pages sharper."
+msgstr "Kitabı ekrana sığdırır ve sayfaları daha net yeniden çizer."
+
+#: build/index.js:6
+msgid "Fullscreen on phones"
+msgstr "Telefonlarda tam ekran"
+
+#: build/index.js:6
+msgid "On a phone the book shows \"Tap to read\"; one tap opens it full screen, where the pages are easier to read."
+msgstr "Telefonda kitap \"Okumak için dokunun\" gösterir; tek dokunuş onu sayfaların daha kolay okunduğu tam ekranda açar."
+
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Table of contents"
+msgstr "İçindekiler"
+
+#: build/index.js:6
+msgid "A button with the book's chapters, a click opens one: your own list below, else the PDF's bookmarks. Without either there is no button."
+msgstr "Kitabın bölümlerini gösteren bir düğme; bir tıklama birini açar: aşağıdaki kendi listeniz, yoksa PDF'in yer imleri. İkisi de yoksa düğme gösterilmez."
+
+#: build/index.js:6
+msgid "Your own chapters, in place of the PDF's bookmarks. Leave it empty to use them."
+msgstr "PDF'in yer imleri yerine kendi bölümleriniz. Yer imlerini kullanmak için boş bırakın."
+
+#: build/index.js:6
+msgid "Your own chapters, with the page each one starts on."
+msgstr "Kendi bölümleriniz ve her birinin başladığı sayfa."
+
+#: build/index.js:6
+msgid "One or two pages"
+msgstr "Bir veya iki sayfa"
+
+#: build/index.js:6
+msgid "A button that lets readers switch between one page and two pages side by side. Not on phones, which always show one page."
+msgstr "Okuyucuların tek sayfa ile yan yana iki sayfa arasında geçiş yapmasını sağlayan bir düğme. Her zaman tek sayfa gösteren telefonlarda yoktur."
+
+#: build/index.js:6
+msgid "Colors for readers"
+msgstr "Okuyucular için renkler"
+
+#: build/index.js:6
+msgid "A button that lets readers switch between the book colors, dark (or light) and high contrast. The choice is kept for every book on the site."
+msgstr "Okuyucuların kitap renkleri, koyu (veya açık) ve yüksek kontrast arasında geçiş yapmasını sağlayan bir düğme. Seçim sitedeki tüm kitaplar için korunur."
+
+#: build/index.js:6
+msgid "A button that shows all pages, a click opens one."
+msgstr "Tüm sayfaları gösteren bir düğme; bir tıklama birini açar."
+
+#: build/index.js:6
+msgid "Bookmarks, each reader coming back to the page they left, and the pages read aloud are available in Pro."
+msgstr "Yer imleri, her okuyucunun bıraktığı sayfaya geri dönmesi ve sayfaların sesli okunması Pro'da mevcuttur."
+
+#: build/index.js:6
+msgid "Watch: bookmarks and selectable text"
+msgstr "İzleyin: yer imleri ve seçilebilir metin"
+
+#: build/index.js:6
+msgid "Zoom"
+msgstr "Yakınlaştırma"
+
+#: build/index.js:6
+msgid "Zoom buttons, pinch on phones and Ctrl + scroll on computers."
+msgstr "Yakınlaştırma düğmeleri, telefonlarda iki parmakla sıkıştırma ve bilgisayarlarda Ctrl + kaydırma."
+
+#: build/index.js:6
+msgid "A search box that lists the pages with the words, a click opens the page. PDFs only."
+msgstr "Kelimelerin geçtiği sayfaları listeleyen bir arama kutusu; bir tıklama sayfayı açar. Yalnızca PDF'ler."
+
+#: build/index.js:6
+msgid "A link to the page that is open: on Facebook, X, LinkedIn, Pinterest, by email or copied. Phones use their own share sheet."
+msgstr "Açık olan sayfaya bir bağlantı: Facebook, X, LinkedIn, Pinterest'te, e-postayla veya kopyalanarak. Telefonlar kendi paylaşım menülerini kullanır."
+
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Page turn sound"
+msgstr "Sayfa çevirme sesi"
+
+#: build/index.js:6
+msgid "Visitors can mute it from the toolbar."
+msgstr "Ziyaretçiler sesi araç çubuğundan kapatabilir."
+
+#: build/index.js:6
+msgid "Watch: first and last page, the page slider and your own contents"
+msgstr "İzleyin: ilk ve son sayfa, sayfa kaydırıcısı ve kendi içindekileriniz"
+
+#: build/index.js:6
+msgid "Page buttons"
+msgstr "Sayfa düğmeleri"
+
+#: build/index.js:6
+msgid "A button on a chosen page, such as a link or a WooCommerce product with its price, is available in Pro."
+msgstr "Seçilen bir sayfada bağlantı veya fiyatıyla birlikte bir WooCommerce ürünü gibi bir düğme Pro'da mevcuttur."
+
+#: build/index.js:6
+msgid "Watch page buttons in 45 seconds"
+msgstr "Sayfa düğmelerini 45 saniyede izleyin"
+
+#: build/index.js:6
+msgid "Hotspots"
+msgstr "Etkin noktalar"
+
+#: build/index.js:6
+msgid "Clickable areas on your pages, with a link, a video that plays over the book, a sound, or a WooCommerce product and its price, are available in Pro."
+msgstr "Sayfalarınızda bağlantı, kitabın üzerinde oynatılan bir video, bir ses veya fiyatıyla birlikte bir WooCommerce ürünü içeren tıklanabilir alanlar Pro'da mevcuttur."
+
+#: build/index.js:6
+msgid "Watch hotspots in 45 seconds"
+msgstr "Etkin noktaları 45 saniyede izleyin"
+
+#: build/index.js:6
+msgid "Preview and paywall"
+msgstr "Önizleme ve ödeme duvarı"
+
+#: build/index.js:6
+msgid "A preview of the first pages for everyone, and the whole book only for logged-in readers or customers who bought a WooCommerce product, is available in Pro."
+msgstr "Herkes için ilk sayfaların önizlemesi ve kitabın tamamının yalnızca giriş yapmış okuyuculara veya bir WooCommerce ürünü satın almış müşterilere açılması Pro'da mevcuttur."
+
+#: build/index.js:6
+msgid "Asking readers for their email after a few pages is available in Pro. The leads are saved on your site."
+msgstr "Birkaç sayfadan sonra okuyuculardan e-postalarını istemek Pro'da mevcuttur. Potansiyel müşteriler sitenizde saklanır."
+
+#: build/index.js:6
+msgid "Watch lead capture in 45 seconds"
+msgstr "Potansiyel müşteri toplamayı 45 saniyede izleyin"
+
+#: build/index.js:6
+msgid "Shelf"
+msgstr "Raf"
+
+#: build/index.js:6
+msgid "Showing many books on one shelf, each opening in a popup, or every book of a category, is available in Pro. The Room style puts the books in a lit bookcase: a click pulls a book out, turns it and opens it."
+msgstr "Her biri açılır pencerede açılan birçok kitabı tek bir rafta veya bir kategorinin tüm kitaplarını göstermek Pro’da mevcuttur. Oda stili kitapları ışıklı bir kitaplığa yerleştirir: bir tıklama kitabı dışarı çeker, çevirir ve açar."
+
+#: build/index.js:6
+msgid "Watch the shelf in 45 seconds"
+msgstr "Rafı 45 saniyede izleyin"
+
+#: build/index.js:6
+msgid "Watch the Room style in 45 seconds"
+msgstr "Oda stilini 45 saniyede izleyin"
+
+#: build/index.js:6
+msgid "Protection"
+msgstr "Koruma"
+
+#: build/index.js:6
+msgid "Protecting the PDF (a password, no download button, no right-click, the PDF address kept out of the page) is available in Pro."
+msgstr "PDF'i korumak (parola, indirme düğmesi yok, sağ tıklama yok, PDF adresi sayfanın dışında) Pro'da mevcuttur."
+
+#: build/index.js:6
+msgid "Watch protection in 40 seconds"
+msgstr "Korumayı 40 saniyede izleyin"
+
+#: build/index.js:6
+msgid "Watermark"
+msgstr "Filigran"
+
+#: build/index.js:6
+msgid "Your words or logo drawn into every page, with the reader's name or email if you like, is available in Pro."
+msgstr "Her sayfaya çizilen kendi sözleriniz veya logonuz, isterseniz okuyucunun adı veya e-postasıyla birlikte, Pro'da mevcuttur."
+
+#: build/index.js:6
+msgid "Display"
+msgstr "Görüntüleme"
+
+#: build/index.js:6
+msgid "New"
+msgstr "Yeni"
+
+#: build/index.js:6
+msgid "Open in a lightbox"
+msgstr "Lightbox'ta aç"
+
+#: build/index.js:6
+msgid "Off: the book shows on the page. On: only a cover, button or link shows on the page, and a click opens the book in a popup over the page; the book loads only then."
+msgstr "Kapalı: kitap sayfada görünür. Açık: sayfada yalnızca bir kapak, düğme veya bağlantı görünür ve bir tıklama kitabı sayfanın üzerinde açılır pencerede açar; kitap ancak o zaman yüklenir."
+
+#: build/index.js:6
+msgid "Title above the book"
+msgstr "Kitabın üstündeki başlık"
+
+#: build/index.js:6
+msgid "Shown above the book, also in full screen. Leave it empty for no title."
+msgstr "Kitabın üstünde, tam ekranda da gösterilir. Başlık olmaması için boş bırakın."
+
+#: build/index.js:6
+msgid "Open with"
+msgstr "Açma şekli"
+
+#: build/index.js:6
+msgid "Any link: nothing shows where the block is; any link to the name below opens the book, such as a menu item, a theme button or a link in your text."
+msgstr "Herhangi bir bağlantı: bloğun olduğu yerde hiçbir şey görünmez; aşağıdaki ada giden herhangi bir bağlantı, örneğin bir menü öğesi, tema düğmesi veya metninizdeki bir bağlantı, kitabı açar."
+
+#: build/index.js:6
+msgid "Link name"
+msgstr "Bağlantı adı"
+
+#: build/index.js:6
+msgid "Letters, numbers and dashes. Use it as the link: #name on this page, or the page address followed by #name from anywhere else."
+msgstr "Harfler, rakamlar ve tireler. Bağlantı olarak kullanın: bu sayfada #ad, başka herhangi bir yerden sayfa adresi ve ardından #ad."
+
+#: build/index.js:6
+msgid "Link to:"
+msgstr "Bağlantı:"
+
+#: build/index.js:6
+msgid "Caption"
+msgstr "Alt yazı"
+
+#: build/index.js:6
+msgid "Text"
+msgstr "Metin"
+
+#: build/index.js:6
+msgid "Shown under the cover. Leave it empty for no caption."
+msgstr "Kapağın altında gösterilir. Alt yazı olmaması için boş bırakın."
+
+#: build/index.js:6
+msgid "Leave it empty for \"Read the flipbook\"."
+msgstr "\"Flipbook'u oku\" için boş bırakın."
+
+#: build/index.js:6
+msgid "Cover image"
+msgstr "Kapak görseli"
+
+#: build/index.js:6
+msgid "Without an image the first page is the cover."
+msgstr "Görsel yoksa ilk sayfa kapak olur."
+
+#: build/index.js:6
+msgid "Replace image"
+msgstr "Görseli değiştir"
+
+#: build/index.js:6
+msgid "Choose image"
+msgstr "Görsel seç"
+
+#: build/index.js:6
+msgid "Cover width (px)"
+msgstr "Kapak genişliği (px)"
+
+#: build/index.js:6
+msgid "Narrow columns and phones make the cover smaller."
+msgstr "Dar sütunlar ve telefonlar kapağı küçültür."
+
+#: build/index.js:6
+msgid "Alignment"
+msgstr "Hizalama"
+
+#: build/index.js:6
+msgid "Popup size"
+msgstr "Açılır pencere boyutu"
+
+#: build/index.js:6
+msgid "How much of the window height the book takes in the popup."
+msgstr "Kitabın açılır pencerede pencere yüksekliğinin ne kadarını kapladığı."
+
+#: build/index.js:6
+msgid "Behind the book"
+msgstr "Kitabın arkası"
+
+#: build/index.js:6
+msgid "What readers see around the book while it is open: a dark or light screen, or the page itself, blurred."
+msgstr "Kitap açıkken okuyucuların çevresinde gördükleri: koyu veya açık bir ekran ya da bulanıklaştırılmış sayfanın kendisi."
+
+#: build/index.js:6
+msgid "Open in full screen"
+msgstr "Tam ekranda aç"
+
+#: build/index.js:6
+msgid "The book opens full screen at once; leaving full screen closes it. iPhones have no full screen for web pages, there the popup fills the window."
+msgstr "Kitap hemen tam ekranda açılır; tam ekrandan çıkmak onu kapatır. iPhone'larda web sayfaları için tam ekran yoktur, orada açılır pencere pencereyi doldurur."
+
+#: build/index.js:6
+msgid "Opening the book in a new tab, on a page of its own, is available in Pro."
+msgstr "Kitabı yeni bir sekmede, kendine ait bir sayfada açmak Pro'da mevcuttur."
+
+#: build/index.js:6
+msgid "Ask search engines not to follow"
+msgstr "Arama motorlarından takip etmemelerini iste"
+
+#: build/index.js:6
+msgid "Adds rel=\"nofollow\" to the cover, button or link, which points to the PDF."
+msgstr "PDF'e işaret eden kapağa, düğmeye veya bağlantıya rel=\"nofollow\" ekler."
+
+#: build/index.js:6
+msgid "See the lightbox in action"
+msgstr "Lightbox'ı uygulamada görün"
+
+#: build/index.js:6
+msgid "Watch: popup size and background"
+msgstr "İzleyin: açılır pencere boyutu ve arka plan"
+
+#: build/index.js:6
+msgid "Hardcover puts the pages inside a cover, with the stack of page edges, a shadow at the spine and large arrows beside the book."
+msgstr "Ciltli, sayfaları bir kapağın içine koyar; sayfa kenarlarının yığını, sırtta bir gölge ve kitabın yanında büyük oklar."
+
+#: build/index.js:6
+msgid "Side arrows"
+msgstr "Yan oklar"
+
+#: build/index.js:6
+msgid "Large arrows beside the book. On phones they sit over the page edges."
+msgstr "Kitabın yanında büyük oklar. Telefonlarda sayfa kenarlarının üzerinde dururlar."
+
+#: build/index.js:6
+msgid "See the Hardcover design in action"
+msgstr "Ciltli tasarımı uygulamada görün"
+
+#: build/index.js:6
+msgid "Size"
+msgstr "Boyut"
+
+#: build/index.js:6
+msgid "Fit the width"
+msgstr "Genişliğe sığdır"
+
+#: build/index.js:6
+msgid "The book is as wide as the column and as tall as its pages need, with no height limit. Good for landscape brochures and small text."
+msgstr "Kitap sütun kadar geniş ve sayfalarının gerektirdiği kadar yüksektir, yükseklik sınırı yoktur. Yatay broşürler ve küçük metinler için uygundur."
+
+#: build/index.js:6
+msgid "Maximum height (px)"
+msgstr "En fazla yükseklik (px)"
+
+#: build/index.js:6
+msgid "The book keeps the page shape and shrinks to fit smaller screens."
+msgstr "Kitap sayfa şeklini korur ve küçük ekranlara sığacak şekilde küçülür."
+
+#: build/index.js:6
+msgid "On tablets and phones"
+msgstr "Tabletlerde ve telefonlarda"
+
+#: build/index.js:6
+msgid "A different maximum height on tablets (under 1025 px wide) and phones (under 600 px). Leave a field empty to keep the height above. The editor's Tablet and Mobile previews show them."
+msgstr "Tabletlerde (1025 px genişliğin altı) ve telefonlarda (600 px'in altı) farklı bir en fazla yükseklik. Yukarıdaki yüksekliği korumak için bir alanı boş bırakın. Düzenleyicinin Tablet ve Mobil önizlemeleri bunları gösterir."
+
+#: build/index.js:6
+msgid "Tablet (px)"
+msgstr "Tablet (px)"
+
+#: build/index.js:6
+msgid "Phone (px)"
+msgstr "Telefon (px)"
+
+#: build/index.js:6
+#: build/index.js:15
+#: build/view.js:10
+msgid "Colors"
+msgstr "Renkler"
+
+#: build/index.js:6
+msgid "Dark puts the book on a dark background with light controls. Auto follows the reader's device. A color you set below still wins."
+msgstr "Koyu, kitabı açık renkli kontrollerle koyu bir arka plana koyar. Otomatik, okuyucunun cihazını izler. Aşağıda ayarladığınız bir renk yine de önceliklidir."
+
+#: build/index.js:6
+msgid "Toolbar background"
+msgstr "Araç çubuğu arka planı"
+
+#: build/index.js:6
+msgid "Toolbar icons and text"
+msgstr "Araç çubuğu simgeleri ve metni"
+
+#: build/index.js:6
+msgid "Setting the colors, size and toolbar once for every flipbook on the site, and presets that give one book's look to others, are available in Pro."
+msgstr "Sitedeki tüm flipbook'lar için renkleri, boyutu ve araç çubuğunu bir kez ayarlamak ve bir kitabın görünümünü diğerlerine veren hazır ayarlar Pro'da mevcuttur."
+
+#: build/index.js:6
+msgid "Toolbar style"
+msgstr "Araç çubuğu stili"
+
+#: build/index.js:6
+msgid "The toolbar above the book, floating over it so the book gets more room, or no toolbar at all, is available in Pro."
+msgstr "Kitabın üstündeki araç çubuğu, kitaba daha fazla yer kalması için üzerinde yüzen araç çubuğu veya hiç araç çubuğu olmaması Pro'da mevcuttur."
+
+#: build/index.js:6
+msgid "Branding"
+msgstr "Markalama"
+
+#: build/index.js:6
+msgid "Your logo in the toolbar, linked to your site, and your own picture behind the book are available in Pro."
+msgstr "Araç çubuğunda sitenize bağlantılı logonuz ve kitabın arkasında kendi resminiz Pro'da mevcuttur."
+
+#: build/index.js:6
+msgid "Watch branding in 40 seconds"
+msgstr "Markalamayı 40 saniyede izleyin"
+
+#: build/index.js:6
+#: build/view.js:1
+msgid "Untitled"
+msgstr "Başlıksız"
+
+#: build/index.js:6
+#: build/view.js:1
+msgid "Search in this book"
+msgstr "Bu kitapta ara"
+
+#: build/index.js:6
+#: build/view.js:1
+msgid "Searching…"
+msgstr "Aranıyor…"
+
+#: build/index.js:7
+#: build/view.js:2
+#, js-format
+msgid "Found on %s page"
+msgid_plural "Found on %s pages"
+msgstr[0] "%s sayfada bulundu"
+msgstr[1] "%s sayfada bulundu"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "No pages found."
+msgstr "Sayfa bulunamadı."
+
+#: build/index.js:7
+#: build/index.js:13
+#: build/view.js:2
+#: build/view.js:8
+msgid "Play"
+msgstr "Oynat"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Pause"
+msgstr "Duraklat"
+
+#: build/index.js:7
+#: build/index.js:15
+#: build/view.js:2
+#: build/view.js:10
+msgid "Share this page"
+msgstr "Bu sayfayı paylaş"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Copy link"
+msgstr "Bağlantıyı kopyala"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Link copied"
+msgstr "Bağlantı kopyalandı"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Copy this link"
+msgstr "Bu bağlantıyı kopyala"
+
+#. translators: %d: page number
+#: build/index.js:9
+#: build/view.js:4
+#, js-format
+msgid "Page %d"
+msgstr "Sayfa %d"
+
+#. translators: 1: visible page or pages, 2: total pages
+#: build/index.js:10
+#: build/index.js:17
+#: build/view.js:5
+#: build/view.js:12
+#, js-format
+msgid "%1$s / %2$s"
+msgstr "%1$s / %2$s"
+
+#. translators: 1: page number, 2: total pages
+#: build/index.js:11
+#: build/index.js:16
+#: build/view.js:6
+#: build/view.js:11
+#, js-format
+msgid "Page %1$s of %2$s"
+msgstr "Sayfa %1$s / %2$s"
+
+#. translators: %d: page number
+#: build/index.js:13
+#: build/view.js:8
+#, js-format
+msgid "Go to page %d"
+msgstr "%d. sayfaya git"
+
+#: build/index.js:13
+#: build/index.js:18
+#: build/view.js:8
+#: build/view.js:13
+msgid "Previous page"
+msgstr "Önceki sayfa"
+
+#: build/index.js:13
+#: build/index.js:18
+#: build/view.js:8
+#: build/view.js:13
+msgid "Next page"
+msgstr "Sonraki sayfa"
+
+#: build/index.js:13
+#: build/view.js:8
+msgid "Go to page"
+msgstr "Sayfaya git"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "First page"
+msgstr "İlk sayfa"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "Last page"
+msgstr "Son sayfa"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "Zoom out"
+msgstr "Uzaklaştır"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "Zoom in"
+msgstr "Yakınlaştır"
+
+#. translators: 1: page being prepared, 2: number of pages
+#: build/index.js:15
+#: build/view.js:10
+#, js-format
+msgid "Preparing pages %1$d / %2$d"
+msgstr "Sayfalar hazırlanıyor %1$d / %2$d"
+
+#: build/index.js:15
+#: build/view.js:10
+msgid "The book could not be printed."
+msgstr "Kitap yazdırılamadı."
+
+#: build/index.js:15
+#: build/view.js:10
+msgid "Download PDF"
+msgstr "PDF indir"
+
+#: build/index.js:15
+#: build/view.js:10
+msgid "Fullscreen"
+msgstr "Tam ekran"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Keyboard shortcuts"
+msgstr "Klavye kısayolları"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Turn the page left"
+msgstr "Sayfayı sola çevir"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Turn the page right"
+msgstr "Sayfayı sağa çevir"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Turn the page"
+msgstr "Sayfayı çevir"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Zoom in or out"
+msgstr "Yakınlaştır veya uzaklaştır"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Close this list"
+msgstr "Bu listeyi kapat"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Close a panel, the zoom or full screen"
+msgstr "Bir paneli, yakınlaştırmayı veya tam ekranı kapat"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Show or hide this list"
+msgstr "Bu listeyi göster veya gizle"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Skip the flipbook"
+msgstr "Flipbook'u atla"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Sharing works on the published page."
+msgstr "Paylaşım yayımlanan sayfada çalışır."
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Book colors"
+msgstr "Kitap renkleri"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "High contrast"
+msgstr "Yüksek kontrast"
+
+#. translators: %s: the look the book has now: Book colors, Light, Dark or High contrast
+#: build/index.js:18
+#: build/view.js:13
+#, js-format
+msgid "Colors: %s"
+msgstr "Renkler: %s"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Page number"
+msgstr "Sayfa numarası"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Tap to read"
+msgstr "Okumak için dokunun"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Press ? for keyboard shortcuts"
+msgstr "Klavye kısayolları için ? tuşuna basın"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "This is a link to a Google Drive folder, not to a PDF. Use the link of the PDF itself (in the folder, open the PDF, then Share and Copy link), or upload the PDF to your Media Library."
+msgstr "Bu bir PDF'e değil, bir Google Drive klasörüne giden bağlantı. PDF'in kendi bağlantısını kullanın (klasörde PDF'i açın, ardından Paylaş ve Bağlantıyı kopyala) veya PDF'i Ortam kütüphanenize yükleyin."
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Google Drive does not let other websites show its files. Download the PDF from Drive and upload it to your Media Library."
+msgstr "Google Drive diğer web sitelerinin dosyalarını göstermesine izin vermiyor. PDF'i Drive'dan indirin ve Ortam kütüphanenize yükleyin."
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "This PDF is on another website that does not allow it to be shown here. Upload the PDF to your Media Library instead."
+msgstr "Bu PDF, burada gösterilmesine izin vermeyen başka bir web sitesinde. Bunun yerine PDF'i Ortam kütüphanenize yükleyin."
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "This flipbook could not be loaded."
+msgstr "Bu flipbook yüklenemedi."
+
+#: build/index.js:18
+msgid "Flipbook popup"
+msgstr "Flipbook açılır penceresi"
+
+#: build/index.js:18
+msgid "Nothing shows here on the page. Any link to this opens the book:"
+msgstr "Sayfada burada hiçbir şey görünmez. Buraya giden herhangi bir bağlantı kitabı açar:"
+
+#: build/index.js:18
+msgid "Pick the page images, in reading order."
+msgstr "Sayfa görsellerini okuma sırasına göre seçin."
+
+#: build/index.js:18
+msgid "Pick your PDF: upload it, choose it from the Media Library or paste its link."
+msgstr "PDF'inizi seçin: yükleyin, Ortam kütüphanesinden seçin veya bağlantısını yapıştırın."
+
+#: build/index.js:18
+msgid "Give the flipbook a title, change its look in the sidebar if you like, then click Publish."
+msgstr "Flipbook'a bir başlık verin, isterseniz kenar çubuğunda görünümünü değiştirin, ardından Yayımla'ya tıklayın."
+
+#: build/index.js:18
+msgid "Copy its shortcode from the sidebar's Block tab and paste it in your page: the Classic Editor, an Elementor Shortcode widget or any page builder."
+msgstr "Kısa kodunu kenar çubuğunun Blok sekmesinden kopyalayın ve sayfanıza yapıştırın: Klasik düzenleyici, bir Elementor Kısa kod bileşeni veya herhangi bir sayfa oluşturucu."
+
+#: build/index.js:18
+msgid "Change its look in the sidebar on the right: Classic or Hardcover, on the page or in a popup."
+msgstr "Görünümünü sağdaki kenar çubuğunda değiştirin: Klasik veya Ciltli, sayfada veya açılır pencerede."
+
+#: build/index.js:18
+msgid "Click Publish: the flipbook shows on the page."
+msgstr "Yayımla'ya tıklayın: flipbook sayfada görünür."
+
+#: build/index.js:18
+msgid "Your flipbook is ready. Give it a title and click Publish, then copy its shortcode from the sidebar's Block tab."
+msgstr "Flipbook'unuz hazır. Bir başlık verin ve Yayımla'ya tıklayın, ardından kısa kodunu kenar çubuğunun Blok sekmesinden kopyalayın."
+
+#: build/index.js:18
+msgid "Your flipbook is ready. Change its look in the sidebar on the right, then click Publish."
+msgstr "Flipbook'unuz hazır. Görünümünü sağdaki kenar çubuğunda değiştirin, ardından Yayımla'ya tıklayın."
+
+#: build/index.js:18
+msgid "New here? Watch the 36-second tutorial"
+msgstr "Yeni misiniz? 36 saniyelik eğitimi izleyin"
+
+#: build/index.js:18
+msgid "Use images instead"
+msgstr "Bunun yerine görselleri kullan"
+
+#: build/index.js:18
+msgid "Use a PDF instead"
+msgstr "Bunun yerine PDF kullan"
+
+#: build/index.js:18
+msgid "Replace PDF"
+msgstr "PDF'i değiştir"
+
+#: build/index.js:18
+msgid "Upload or pick the page images, in reading order."
+msgstr "Sayfa görsellerini okuma sırasına göre yükleyin veya seçin."
+
+#: build/index.js:18
+msgid "Upload a PDF, pick one from the Media Library or paste a link."
+msgstr "Bir PDF yükleyin, Ortam kütüphanesinden birini seçin veya bir bağlantı yapıştırın."
+
+#: build/index.js:18
+msgid "Flipbook Popup"
+msgstr "Flipbook açılır penceresi"
+
+#: build/index.js:18
+msgid "A cover on the page; a click opens the flipbook in a popup."
+msgstr "Sayfada bir kapak; bir tıklama flipbook'u açılır pencerede açar."
+
+#: build/index.js:18
+msgid "Flipbook Button"
+msgstr "Flipbook düğmesi"
+
+#: build/index.js:18
+msgid "A button on the page that opens the flipbook in a popup."
+msgstr "Sayfada flipbook'u açılır pencerede açan bir düğme."
+
+#: build/index.js:18
+msgid "Flipbook Link"
+msgstr "Flipbook bağlantısı"
+
+#: build/index.js:18
+msgid "A text link on the page that opens the flipbook in a popup."
+msgstr "Sayfada flipbook'u açılır pencerede açan bir metin bağlantısı."
+
+#: build/block.json
+msgctxt "block title"
+msgid "Flipbook"
+msgstr "Flipbook"
+
+#: build/block.json
+msgctxt "block description"
+msgid "Turn a PDF or a set of images into a page-turning flipbook."
+msgstr "Bir PDF'i veya bir görsel setini sayfaları çevrilen bir flipbook'a dönüştürün."
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "flipbook"
+msgstr "flipbook"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "pdf"
+msgstr "pdf"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "magazine"
+msgstr "dergi"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "catalog"
+msgstr "katalog"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "brochure"
+msgstr "broşür"

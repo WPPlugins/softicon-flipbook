@@ -31,8 +31,12 @@ export const videos = {
 	shortcode: 'https://www.youtube.com/watch?v=slQlR4GTghg' + LIST,
 	autoplay: 'https://www.youtube.com/watch?v=bkuMUupI92Y' + LIST,
 	rtl: 'https://www.youtube.com/watch?v=MzZs4jJInFA' + LIST,
+	languages: 'https://www.youtube.com/watch?v=GFwM7UV59NA' + LIST,
 	// Pro features
 	shelf: 'https://www.youtube.com/watch?v=9UY2KNYzkGk' + LIST,
+	room: 'https://www.youtube.com/watch?v=esGMJ8md4HA' + LIST,
+	drive: 'https://www.youtube.com/watch?v=VgHloxZaF0w' + LIST,
+	multilingual: 'https://www.youtube.com/watch?v=pznoAE3-JzQ' + LIST,
 	buttons: 'https://www.youtube.com/watch?v=fS5RMGkPQXk' + LIST,
 	leads: 'https://www.youtube.com/watch?v=GxbrW_pyAdA' + LIST,
 	protect: 'https://www.youtube.com/watch?v=5UNgRO22s_Q' + LIST,

@@ -1,0 +1,3038 @@
+# Portuguese (Brazil) translation of SoftIcon Flipbook.
+msgid ""
+msgstr ""
+"Project-Id-Version: SoftIcon Flipbook\n"
+"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Last-Translator: SoftIcon\n"
+"Language-Team: SoftIcon\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Domain: softicon-flipbook\n"
+
+#. Plugin Name of the plugin
+#: softicon-flipbook.php
+msgid "SoftIcon Flipbook – PDF Flipbook & Magazine Viewer"
+msgstr "SoftIcon Flipbook – Visualizador de PDF em flipbook e revistas"
+
+#. Description of the plugin
+#: softicon-flipbook.php
+msgid "Turn any PDF or set of images into a page-turning flipbook with a block editor block. Single page on phones, two-page spreads on desktop."
+msgstr "Transforme qualquer PDF ou conjunto de imagens em um flipbook com virada de página, com um bloco do editor de blocos. Uma página no celular, páginas duplas no computador."
+
+#. Author of the plugin
+#: softicon-flipbook.php
+msgid "softiconai"
+msgstr "softiconai"
+
+#. Author URI of the plugin
+#: softicon-flipbook.php
+msgid "https://profiles.wordpress.org/softiconai/"
+msgstr "https://profiles.wordpress.org/softiconai/"
+
+#: build/render.php:24
+#: build/dashboard.js:3
+#: build/index.js:6
+#: build/index.js:18
+msgid "Read the flipbook"
+msgstr "Ler o flipbook"
+
+#: build/render.php:70
+#: includes/dashboard.php:184
+#: includes/shortcode.php:40
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/index.js:18
+#: build/view.js:13
+msgid "Flipbook"
+msgstr "Flipbook"
+
+#: build/render.php:78
+msgid "Open the PDF"
+msgstr "Abrir o PDF"
+
+#: includes/black-friday.php:35
+#: includes/dashboard.php:183
+#: includes/dashboard.php:192
+#: includes/dashboard.php:452
+msgid "SoftIcon Flipbook"
+msgstr "SoftIcon Flipbook"
+
+#: includes/black-friday.php:39
+msgid "Shelf of books"
+msgstr "Estante de livros"
+
+#: includes/black-friday.php:39
+#: build/dashboard.js:10
+#: build/index.js:6
+msgid "Lead capture"
+msgstr "Captura de leads"
+
+#: includes/black-friday.php:39
+#: build/dashboard.js:10
+msgid "Reading analytics"
+msgstr "Estatísticas de leitura"
+
+#: includes/black-friday.php:39
+msgid "PDF protection"
+msgstr "Proteção de PDF"
+
+#. translators: %s: the discount, e.g. 40%
+#: includes/black-friday.php:51
+#, php-format
+msgid "Black Friday: Save %s!"
+msgstr "Black Friday: economize %s!"
+
+#. translators: 1: plugin name, 2: the discount, e.g. 40%
+#: includes/black-friday.php:91
+#, php-format
+msgid "%1$s's Biggest Black Friday Sale is Live – %2$s OFF!"
+msgstr "A maior promoção de Black Friday do %1$s começou – %2$s OFF!"
+
+#. translators: 1: plugin name, 2: the discount, 3: the coupon code
+#: includes/black-friday.php:95
+#, php-format
+msgid "The biggest deal of the year: get %1$s Pro at %2$s off until 5 December with code %3$s, and unlock every Pro feature at the lowest price of the year."
+msgstr "A melhor oferta do ano: leve o %1$s Pro com %2$s de desconto até 5 de dezembro com o código %3$s e desbloqueie todos os recursos Pro pelo menor preço do ano."
+
+#: includes/black-friday.php:97
+msgid "Unlock PRO Features →"
+msgstr "Desbloqueie os recursos PRO →"
+
+#: includes/black-friday.php:100
+msgid "Pro features"
+msgstr "Recursos Pro"
+
+#: includes/black-friday.php:102
+msgid "And much more →"
+msgstr "E muito mais →"
+
+#: includes/black-friday.php:104
+msgid "Dismiss"
+msgstr "Dispensar"
+
+#: includes/dashboard.php:59
+msgid "Overview in one minute"
+msgstr "Visão geral em um minuto"
+
+#: includes/dashboard.php:60
+#: includes/shortcode.php:41
+#: includes/shortcode.php:42
+#: build/dashboard.js:3
+msgid "Add a flipbook"
+msgstr "Adicionar um flipbook"
+
+#: includes/dashboard.php:61
+msgid "Lightbox: covers that open a popup"
+msgstr "Pop-up: capas que abrem o livro em um pop-up"
+
+#: includes/dashboard.php:62
+msgid "Hardcover design"
+msgstr "Design de capa dura"
+
+#: includes/dashboard.php:63
+msgid "Reading features"
+msgstr "Recursos de leitura"
+
+#: includes/dashboard.php:64
+#: build/index.js:6
+msgid "What's new: every new option, step by step"
+msgstr "Novidades: cada nova opção, passo a passo"
+
+#: includes/dashboard.php:65
+msgid "What's new in 30 seconds"
+msgstr "Novidades em 30 segundos"
+
+#: includes/dashboard.php:66
+msgid "Every setting explained"
+msgstr "Todas as configurações explicadas"
+
+#: includes/dashboard.php:67
+msgid "Shortcode: the Classic Editor and Elementor"
+msgstr "Shortcode: o Editor Clássico e o Elementor"
+
+#: includes/dashboard.php:68
+#: build/index.js:6
+msgid "Autoplay"
+msgstr "Reprodução automática"
+
+#: includes/dashboard.php:69
+msgid "Right to left and fullscreen on phones"
+msgstr "Da direita para a esquerda e tela cheia em celulares"
+
+#: includes/dashboard.php:70
+msgid "Pro: every Pro feature in one minute"
+msgstr "Pro: todos os recursos Pro em um minuto"
+
+#: includes/dashboard.php:71
+msgid "Pro: the Room shelf"
+msgstr "Pro: a estante Sala"
+
+#: includes/dashboard.php:72
+msgid "The plugin in 12 languages"
+msgstr "O plugin em 12 idiomas"
+
+#: includes/dashboard.php:73
+msgid "Pro: PDFs from Google Drive"
+msgstr "Pro: PDFs do Google Drive"
+
+#: includes/dashboard.php:74
+msgid "Pro: the book in each reader's language"
+msgstr "Pro: o livro no idioma de cada leitor"
+
+#: includes/dashboard.php:78
+msgid "Pro: a shelf of books"
+msgstr "Pro: uma estante de livros"
+
+#: includes/dashboard.php:79
+msgid "Pro: page buttons"
+msgstr "Pro: botões de página"
+
+#: includes/dashboard.php:80
+msgid "Pro: lead capture"
+msgstr "Pro: captura de leads"
+
+#: includes/dashboard.php:81
+msgid "Pro: protection and password"
+msgstr "Pro: proteção e senha"
+
+#: includes/dashboard.php:82
+msgid "Pro: hotspots"
+msgstr "Pro: áreas interativas"
+
+#: includes/dashboard.php:83
+msgid "Pro: branding"
+msgstr "Pro: marca"
+
+#: includes/dashboard.php:84
+msgid "Pro: reading analytics"
+msgstr "Pro: estatísticas de leitura"
+
+#: includes/dashboard.php:85
+msgid "Pro: each post's own PDF (Meta Box, ACF)"
+msgstr "Pro: o PDF próprio de cada post (Meta Box, ACF)"
+
+#: includes/dashboard.php:86
+msgid "Pro: bookmarks and selectable text"
+msgstr "Pro: marcadores e texto selecionável"
+
+#: includes/dashboard.php:192
+#: includes/dashboard.php:196
+msgid "Dashboard"
+msgstr "Painel"
+
+#: includes/dashboard.php:198
+#: includes/dashboard.php:259
+msgid "Free vs Pro"
+msgstr "Gratuito vs Pro"
+
+#: includes/dashboard.php:205
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/dashboard.js:8
+#: build/index.js:2
+msgid "Video tutorials"
+msgstr "Tutoriais em vídeo"
+
+#: includes/dashboard.php:237
+msgid "Manage"
+msgstr "Gerenciar"
+
+#: includes/dashboard.php:238
+msgid "Analytics"
+msgstr "Estatísticas"
+
+#: includes/dashboard.php:238
+msgid "Opens and pages read"
+msgstr "Aberturas e páginas lidas"
+
+#: includes/dashboard.php:239
+#: build/dashboard.js:9
+msgid "Leads"
+msgstr "Leads"
+
+#: includes/dashboard.php:239
+msgid "Emails from your readers"
+msgstr "E-mails dos seus leitores"
+
+#: includes/dashboard.php:240
+msgid "Defaults"
+msgstr "Padrões"
+
+#: includes/dashboard.php:240
+msgid "One look for every book"
+msgstr "Um visual para todos os livros"
+
+#: includes/dashboard.php:241
+#: build/dashboard.js:10
+msgid "Settings"
+msgstr "Configurações"
+
+#: includes/dashboard.php:241
+msgid "Analytics and lead emails"
+msgstr "Estatísticas e e-mails de leads"
+
+#: includes/dashboard.php:248
+msgid "Welcome"
+msgstr "Boas-vindas"
+
+#: includes/dashboard.php:249
+msgid "Demos"
+msgstr "Demonstrações"
+
+#: includes/dashboard.php:258
+#: build/dashboard.js:8
+msgid "Pricing"
+msgstr "Preços"
+
+#: includes/dashboard.php:261
+#: build/index.js:6
+msgid "Help"
+msgstr "Ajuda"
+
+#: includes/dashboard.php:347
+msgid "(no title)"
+msgstr "(sem título)"
+
+#: includes/dashboard.php:452
+msgid "SoftIcon Flipbook Pro"
+msgstr "SoftIcon Flipbook Pro"
+
+#: includes/dashboard.php:456
+msgid "The Flipbook dashboard needs JavaScript."
+msgstr "O painel do Flipbook precisa de JavaScript."
+
+#: includes/shortcode.php:39
+msgid "Flipbooks"
+msgstr "Flipbooks"
+
+#: includes/shortcode.php:43
+msgid "Edit flipbook"
+msgstr "Editar flipbook"
+
+#: includes/shortcode.php:44
+msgid "All Flipbooks"
+msgstr "Todos os flipbooks"
+
+#: includes/shortcode.php:45
+msgid "No flipbooks yet."
+msgstr "Nenhum flipbook ainda."
+
+#: includes/shortcode.php:46
+msgid "No flipbooks in the trash."
+msgstr "Nenhum flipbook na lixeira."
+
+#: includes/shortcode.php:47
+msgid "Search flipbooks"
+msgstr "Pesquisar flipbooks"
+
+#. translators: %s: the shortcode options that were left out, such as "heigth, theme=blue"
+#: includes/shortcode.php:87
+#, php-format
+msgid "Flipbook shortcode: left out %s (a setting the shortcode cannot change, or a value it cannot take). Only people who can edit this flipbook see this note."
+msgstr "Shortcode do flipbook: %s foi ignorado (uma configuração que o shortcode não pode alterar ou um valor que ele não aceita). Somente quem pode editar este flipbook vê esta nota."
+
+#: includes/shortcode.php:134
+#: includes/shortcode.php:139
+#: build/dashboard.js:3
+#: build/index.js:6
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: includes/shortcode.php:139
+msgid "Click to copy"
+msgstr "Clique para copiar"
+
+#: includes/shortcode.php:149
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Copied"
+msgstr "Copiado"
+
+#: vendor/fs-lite/fs-lite.php:74
+#: vendor/fs-lite/fs-lite.php:91
+msgid "Opt in"
+msgstr "Participar"
+
+#: vendor/fs-lite/fs-lite.php:374
+msgid "You are not allowed to do this."
+msgstr "Você não tem permissão para fazer isso."
+
+#: vendor/fs-lite/fs-lite.php:390
+msgid "This link has expired. Please opt in again from the Flipbook dashboard."
+msgstr "Este link expirou. Participe novamente pelo painel do Flipbook."
+
+#: vendor/fs-lite/fs-lite.php:494
+#: vendor/fs-lite/fs-lite.php:568
+msgid "Could not reach Freemius. Please try again."
+msgstr "Não foi possível acessar o Freemius. Tente novamente."
+
+#: vendor/fs-lite/fs-lite.php:506
+msgid "Opt Out"
+msgstr "Deixar de participar"
+
+#: vendor/fs-lite/fs-lite.php:508
+msgid "Opt In"
+msgstr "Participar"
+
+#: vendor/fs-lite/fs-lite.php:517
+msgid "I no longer need the plugin"
+msgstr "Não preciso mais do plugin"
+
+#: vendor/fs-lite/fs-lite.php:518
+msgid "I could not figure out how to set it up"
+msgstr "Não consegui entender como configurá-lo"
+
+#: vendor/fs-lite/fs-lite.php:518
+msgid "Where did you get stuck?"
+msgstr "Onde você travou?"
+
+#: vendor/fs-lite/fs-lite.php:519
+msgid "It is not what I was looking for"
+msgstr "Não é o que eu procurava"
+
+#: vendor/fs-lite/fs-lite.php:519
+msgid "What were you looking for?"
+msgstr "O que você procurava?"
+
+#: vendor/fs-lite/fs-lite.php:520
+msgid "I found a better plugin"
+msgstr "Encontrei um plugin melhor"
+
+#: vendor/fs-lite/fs-lite.php:520
+msgid "Which plugin?"
+msgstr "Qual plugin?"
+
+#: vendor/fs-lite/fs-lite.php:521
+msgid "I only needed it for a short time"
+msgstr "Só precisei dele por pouco tempo"
+
+#: vendor/fs-lite/fs-lite.php:522
+msgid "It is not working"
+msgstr "Não está funcionando"
+
+#: vendor/fs-lite/fs-lite.php:522
+msgid "What did not work? We would like to fix it."
+msgstr "O que não funcionou? Gostaríamos de corrigir."
+
+#: vendor/fs-lite/fs-lite.php:523
+msgid "I need a feature it does not have"
+msgstr "Preciso de um recurso que ele não tem"
+
+#: vendor/fs-lite/fs-lite.php:523
+msgid "Which feature?"
+msgstr "Qual recurso?"
+
+#: vendor/fs-lite/fs-lite.php:524
+msgid "It broke my site"
+msgstr "Ele quebrou meu site"
+
+#: vendor/fs-lite/fs-lite.php:525
+msgid "It is a temporary deactivation, I am fixing something"
+msgstr "É uma desativação temporária, estou corrigindo algo"
+
+#: vendor/fs-lite/fs-lite.php:526
+msgid "Other"
+msgstr "Outro"
+
+#: vendor/fs-lite/fs-lite.php:526
+msgid "A few words help us improve the plugin"
+msgstr "Algumas palavras nos ajudam a melhorar o plugin"
+
+#: vendor/fs-lite/fs-lite.php:567
+msgid "Stop sending usage data to SoftIcon through Freemius? You can opt in again at any time."
+msgstr "Parar de enviar dados de uso para a SoftIcon pelo Freemius? Você pode voltar a participar a qualquer momento."
+
+#: vendor/fs-lite/fs-lite.php:571
+msgid "Quick question before you go"
+msgstr "Uma pergunta rápida antes de você ir"
+
+#: vendor/fs-lite/fs-lite.php:572
+msgid "Why are you deactivating SoftIcon Flipbook? Your answer helps us make it better."
+msgstr "Por que você está desativando o SoftIcon Flipbook? Sua resposta nos ajuda a melhorá-lo."
+
+#: vendor/fs-lite/fs-lite.php:574
+msgid "Only your answer and an anonymous site ID are sent, when the plugin is deleted. No name or email unless you opted in before."
+msgstr "Apenas sua resposta e um ID anônimo do site são enviados, quando o plugin é excluído. Nenhum nome ou e-mail, a menos que você tenha optado por participar antes."
+
+#: vendor/fs-lite/fs-lite.php:575
+msgid "Skip & Deactivate"
+msgstr "Pular e desativar"
+
+#: vendor/fs-lite/fs-lite.php:576
+#: build/index.js:2
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: vendor/fs-lite/fs-lite.php:577
+msgid "Submit & Deactivate"
+msgstr "Enviar e desativar"
+
+#: vendor/fs-lite/fs-lite.php:596
+msgid "Never miss an important update"
+msgstr "Nunca perca uma atualização importante"
+
+#. translators: %s: the admin's first name or user name
+#: vendor/fs-lite/fs-lite.php:598
+#, php-format
+msgid "Hi %s! Opt in to get emails about security fixes and new features, and to share some basic site data with SoftIcon through Freemius. It helps us make Flipbook better. If you skip, the plugin works just the same."
+msgstr "Olá, %s! Participe para receber e-mails sobre correções de segurança e novos recursos, e para compartilhar alguns dados básicos do site com a SoftIcon pelo Freemius. Isso nos ajuda a melhorar o Flipbook. Se você pular, o plugin funciona do mesmo jeito."
+
+#: vendor/fs-lite/fs-lite.php:599
+msgid "What is shared"
+msgstr "O que é compartilhado"
+
+#: vendor/fs-lite/fs-lite.php:601
+msgid "Your profile"
+msgstr "Seu perfil"
+
+#: vendor/fs-lite/fs-lite.php:601
+msgid "Name and email address"
+msgstr "Nome e endereço de e-mail"
+
+#: vendor/fs-lite/fs-lite.php:602
+msgid "Your site"
+msgstr "Seu site"
+
+#: vendor/fs-lite/fs-lite.php:602
+msgid "Site address, title and language, WordPress and PHP versions"
+msgstr "Endereço, título e idioma do site, versões do WordPress e do PHP"
+
+#: vendor/fs-lite/fs-lite.php:603
+msgid "Plugin events"
+msgstr "Eventos do plugin"
+
+#: vendor/fs-lite/fs-lite.php:603
+msgid "Flipbook version, activation, deactivation and uninstall"
+msgstr "Versão do Flipbook, ativação, desativação e desinstalação"
+
+#: vendor/fs-lite/fs-lite.php:605
+msgid "Nothing about your posts, visitors, other plugins or themes. You can opt out at any time from the Plugins page."
+msgstr "Nada sobre seus posts, visitantes, outros plugins ou temas. Você pode deixar de participar a qualquer momento na página de Plugins."
+
+#: vendor/fs-lite/fs-lite.php:606
+msgid "Freemius privacy policy"
+msgstr "Política de privacidade do Freemius"
+
+#: vendor/fs-lite/fs-lite.php:610
+msgid "Allow & Continue"
+msgstr "Permitir e continuar"
+
+#: vendor/fs-lite/fs-lite.php:610
+msgid "Connecting…"
+msgstr "Conectando…"
+
+#: vendor/fs-lite/fs-lite.php:610
+#: vendor/fs-lite/fs-lite.php:648
+msgid "Could not reach Freemius right now. Please try again later."
+msgstr "Não foi possível acessar o Freemius agora. Tente novamente mais tarde."
+
+#: vendor/fs-lite/fs-lite.php:612
+msgid "Skip"
+msgstr "Pular"
+
+#: vendor/fs-lite/fs-lite.php:616
+msgid "Check your email"
+msgstr "Verifique seu e-mail"
+
+#: vendor/fs-lite/fs-lite.php:617
+msgid "We sent a confirmation email to"
+msgstr "Enviamos um e-mail de confirmação para"
+
+#: vendor/fs-lite/fs-lite.php:619
+msgid "Click the button in that email to finish. Until then, nothing is sent."
+msgstr "Clique no botão desse e-mail para concluir. Até lá, nada é enviado."
+
+#: vendor/fs-lite/fs-lite.php:620
+msgid "Not in your inbox?"
+msgstr "Não está na caixa de entrada?"
+
+#: vendor/fs-lite/fs-lite.php:621
+msgid "Look in your Spam or Junk folder (and Promotions in Gmail). Mark the email as \"Not spam\", then click the button in it."
+msgstr "Procure na pasta de spam ou lixo eletrônico (e em Promoções no Gmail). Marque o e-mail como “Não é spam” e clique no botão dele."
+
+#: vendor/fs-lite/fs-lite.php:622
+msgid "Go to the Flipbook dashboard"
+msgstr "Ir para o painel do Flipbook"
+
+#: vendor/fs-lite/fs-lite.php:623
+msgid "Send the email again"
+msgstr "Enviar o e-mail novamente"
+
+#: vendor/fs-lite/fs-lite.php:626
+msgid "Powered by Freemius"
+msgstr "Fornecido por Freemius"
+
+#: vendor/fs-lite/fs-lite.php:627
+msgid "Privacy Policy"
+msgstr "Política de privacidade"
+
+#: vendor/fs-lite/fs-lite.php:628
+msgid "Terms of Service"
+msgstr "Termos de serviço"
+
+#: vendor/fs-lite/fs-lite.php:641
+msgid "Thank you! You will now hear about important Flipbook updates."
+msgstr "Obrigado! Agora você ficará sabendo das atualizações importantes do Flipbook."
+
+#. translators: %s: email address
+#: vendor/fs-lite/fs-lite.php:645
+#, php-format
+msgid "Almost done: open the email we sent to %s and click the button in it. Not in your inbox? Look in your Spam or Junk folder and mark it as \"Not spam\"."
+msgstr "Quase pronto: abra o e-mail que enviamos para %s e clique no botão dele. Não está na caixa de entrada? Procure na pasta de spam ou lixo eletrônico e marque-o como “Não é spam”."
+
+#: build/dashboard.js:1
+msgid "Flipbook Pro"
+msgstr "Flipbook Pro"
+
+#: build/dashboard.js:1
+msgid "Flipbook dashboard"
+msgstr "Painel do Flipbook"
+
+#: build/dashboard.js:1
+msgid "Locked"
+msgstr "Bloqueado"
+
+#: build/dashboard.js:1
+msgid "Our plugins"
+msgstr "Nossos plugins"
+
+#: build/dashboard.js:1
+msgid "Pro active"
+msgstr "Pro ativo"
+
+#: build/dashboard.js:1
+msgid "Upgrade to Pro"
+msgstr "Fazer upgrade para o Pro"
+
+#: build/dashboard.js:1
+msgid "Video tutorial"
+msgstr "Tutorial em vídeo"
+
+#: build/dashboard.js:1
+#: build/index.js:17
+#: build/view.js:12
+#: build/view.js:13
+msgid "Close"
+msgstr "Fechar"
+
+#: build/dashboard.js:1
+msgid "Dismiss this notice."
+msgstr "Dispensar este aviso."
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+msgid "Enjoying SoftIcon Flipbook?"
+msgstr "Está gostando do SoftIcon Flipbook?"
+
+#: build/dashboard.js:1
+msgid "A quick review on WordPress.org helps other people find it, and it means a lot to our small team."
+msgstr "Uma avaliação rápida no WordPress.org ajuda outras pessoas a encontrá-lo, e significa muito para a nossa pequena equipe."
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+msgid "Leave a review"
+msgstr "Deixar uma avaliação"
+
+#: build/dashboard.js:1
+msgid "Maybe later"
+msgstr "Talvez mais tarde"
+
+#: build/dashboard.js:1
+msgid "I already did"
+msgstr "Já avaliei"
+
+#: build/dashboard.js:1
+msgid "This is a Pro feature."
+msgstr "Este é um recurso Pro."
+
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/dashboard.js:8
+#: build/dashboard.js:10
+#: build/index.js:6
+msgid "Pro"
+msgstr "Pro"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "General"
+msgstr "Geral"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Style"
+msgstr "Estilo"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:6
+msgid "Auto"
+msgstr "Automático"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:15
+#: build/index.js:17
+#: build/view.js:10
+#: build/view.js:12
+msgid "Two pages"
+msgstr "Duas páginas"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:17
+#: build/view.js:12
+msgid "One page"
+msgstr "Uma página"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "PDF file"
+msgstr "Arquivo PDF"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Images"
+msgstr "Imagens"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+msgid "Classic"
+msgstr "Clássico"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:3
+#: build/dashboard.js:9
+#: build/index.js:2
+msgid "Hardcover"
+msgstr "Capa dura"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+#: build/index.js:6
+msgid "Cover"
+msgstr "Capa"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Button"
+msgstr "Botão"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Text link"
+msgstr "Link de texto"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Any link"
+msgstr "Qualquer link"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Turn"
+msgstr "Virar página"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Scroll"
+msgstr "Rolagem"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Scroll on phones"
+msgstr "Rolagem em celulares"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Full screen"
+msgstr "Tela cheia"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Large"
+msgstr "Grande"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Medium"
+msgstr "Médio"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+#: build/index.js:6
+#: build/index.js:17
+#: build/view.js:12
+msgid "Dark"
+msgstr "Escuro"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+#: build/index.js:6
+#: build/index.js:17
+#: build/view.js:12
+msgid "Light"
+msgstr "Claro"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Blurred"
+msgstr "Desfocado"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Left"
+msgstr "Esquerda"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Center"
+msgstr "Centro"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Right"
+msgstr "Direita"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Get support"
+msgstr "Obter suporte"
+
+#: build/dashboard.js:1
+#: build/index.js:2
+msgid "Rate Flipbook"
+msgstr "Avaliar o Flipbook"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:2
+msgid "More plugins"
+msgstr "Mais plugins"
+
+#: build/dashboard.js:1
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Copy"
+msgstr "Copiar"
+
+#: build/dashboard.js:1
+msgid "Your flipbooks"
+msgstr "Seus flipbooks"
+
+#. translators: %s: flipbook title
+#: build/dashboard.js:2
+#, js-format
+msgid "Copy the shortcode of %s"
+msgstr "Copiar o shortcode de %s"
+
+#. translators: %d: number of flipbooks
+#: build/dashboard.js:3
+#, js-format
+msgid "See all %d flipbook"
+msgid_plural "See all %d flipbooks"
+msgstr[0] "Ver %d flipbook"
+msgstr[1] "Ver todos os %d flipbooks"
+
+#: build/dashboard.js:3
+msgid "No flipbooks yet. Make one and its shortcode shows up here, ready to copy."
+msgstr "Nenhum flipbook ainda. Crie um e o shortcode dele aparece aqui, pronto para copiar."
+
+#: build/dashboard.js:3
+msgid "Make the flipbook"
+msgstr "Crie o flipbook"
+
+#: build/dashboard.js:3
+msgid "Go to Flipbook → All Flipbooks → Add a flipbook. It opens with the Flipbook block: pick the PDF and the look, then publish."
+msgstr "Vá em Flipbook → Todos os flipbooks → Adicionar um flipbook. Ele abre com o bloco Flipbook: escolha o PDF e o visual e publique."
+
+#: build/dashboard.js:3
+msgid "Copy its shortcode"
+msgstr "Copie o shortcode"
+
+#: build/dashboard.js:3
+msgid "Every flipbook has a shortcode in the All Flipbooks list and in the block's Help panel. Your flipbooks are listed here too."
+msgstr "Cada flipbook tem um shortcode na lista Todos os flipbooks e no painel Ajuda do bloco. Seus flipbooks também aparecem aqui."
+
+#: build/dashboard.js:3
+msgid "Block editor"
+msgstr "Editor de blocos"
+
+#: build/dashboard.js:3
+msgid "Add the Flipbook block"
+msgstr "Adicione o bloco Flipbook"
+
+#: build/dashboard.js:3
+msgid "Create a flipbook page"
+msgstr "Criar uma página de flipbook"
+
+#: build/dashboard.js:3
+msgid "In any page or post, click <b>+</b> and search for <b>Flipbook</b>, or type <code>/flipbook</code> in an empty line."
+msgstr "Em qualquer página ou post, clique em <b>+</b> e pesquise por <b>Flipbook</b>, ou digite <code>/flipbook</code> em uma linha vazia."
+
+#: build/dashboard.js:3
+msgid "Pick a PDF or images"
+msgstr "Escolha um PDF ou imagens"
+
+#: build/dashboard.js:3
+msgid "Upload a PDF, choose one from the Media Library, paste a link, or build the book from your own images."
+msgstr "Envie um PDF, escolha um da Biblioteca de mídia, cole um link ou monte o livro com suas próprias imagens."
+
+#: build/dashboard.js:3
+msgid "Choose the look and publish"
+msgstr "Escolha o visual e publique"
+
+#: build/dashboard.js:3
+msgid "Classic or Hardcover, on the page or in a popup: every setting is in the block's sidebar, and the editor shows the finished book."
+msgstr "Clássico ou Capa dura, na página ou em um pop-up: todas as configurações estão na barra lateral do bloco, e o editor mostra o livro pronto."
+
+#: build/dashboard.js:3
+msgid "Add a flipbook in 36 seconds"
+msgstr "Adicione um flipbook em 36 segundos"
+
+#: build/dashboard.js:3
+msgid "Classic editor"
+msgstr "Editor Clássico"
+
+#: build/dashboard.js:3
+msgid "Paste it in the Classic Editor"
+msgstr "Cole no Editor Clássico"
+
+#: build/dashboard.js:3
+msgid "Paste the shortcode where the book goes, in the Visual or the Text tab, then update the page. It works in text widgets too."
+msgstr "Cole o shortcode onde o livro deve ficar, na aba Visual ou Texto, e atualize a página. Funciona também em widgets de texto."
+
+#: build/dashboard.js:3
+msgid "Copy the shortcode"
+msgstr "Copiar o shortcode"
+
+#: build/dashboard.js:3
+msgid "Where to paste the shortcode"
+msgstr "Onde colar o shortcode"
+
+#: build/dashboard.js:3
+msgid "Elementor & builders"
+msgstr "Elementor e construtores"
+
+#: build/dashboard.js:3
+msgid "Add a Shortcode widget"
+msgstr "Adicione um widget Shortcode"
+
+#: build/dashboard.js:3
+msgid "In <b>Elementor</b>, drag the <b>Shortcode</b> widget onto the page and paste the shortcode; the book shows in Elementor's preview too. Other builders work the same way:"
+msgstr "No <b>Elementor</b>, arraste o widget <b>Shortcode</b> para a página e cole o shortcode; o livro aparece também na pré-visualização do Elementor. Outros construtores funcionam do mesmo jeito:"
+
+#: build/dashboard.js:3
+msgid "Code module"
+msgstr "Módulo Code"
+
+#: build/dashboard.js:3
+msgid "HTML or Text Editor module"
+msgstr "Módulo HTML ou Text Editor"
+
+#: build/dashboard.js:3
+msgid "Text Block"
+msgstr "Text Block"
+
+#: build/dashboard.js:3
+msgid "Shortcode element"
+msgstr "Elemento Shortcode"
+
+#: build/dashboard.js:3
+msgid "The shortcode in Elementor and more"
+msgstr "O shortcode no Elementor e outros"
+
+#: build/dashboard.js:3
+msgid "Theme / PHP"
+msgstr "Tema / PHP"
+
+#: build/dashboard.js:3
+msgid "Block theme: add the block to a template"
+msgstr "Tema de blocos: adicione o bloco a um modelo"
+
+#: build/dashboard.js:3
+msgid "Open the Site Editor"
+msgstr "Abrir o Editor do site"
+
+#: build/dashboard.js:3
+msgid "Your theme is a block theme. In Appearance → Editor → Templates, open a template and add the Flipbook block like on any page."
+msgstr "Seu tema é um tema de blocos. Em Aparência → Editor → Modelos, abra um modelo e adicione o bloco Flipbook como em qualquer página."
+
+#: build/dashboard.js:3
+msgid "Any theme: print the shortcode"
+msgstr "Qualquer tema: exiba o shortcode"
+
+#: build/dashboard.js:3
+msgid "Make the flipbook under All Flipbooks, then show it from a template file, such as <code>single.php</code>, with:"
+msgstr "Crie o flipbook em Todos os flipbooks e exiba-o a partir de um arquivo de modelo, como <code>single.php</code>, com:"
+
+#: build/dashboard.js:3
+msgid "Copy the PHP code"
+msgstr "Copiar o código PHP"
+
+#: build/dashboard.js:3
+msgid "One book for every post"
+msgstr "Um livro para cada post"
+
+#: build/dashboard.js:3
+msgid "Keep each post's PDF in a Meta Box or ACF field, put one flipbook in the template, and turn on \"PDF from a custom field\" in its Source panel: every post shows its own book."
+msgstr "Guarde o PDF de cada post em um campo do Meta Box ou ACF, coloque um flipbook no modelo e ative “PDF de um campo personalizado” no painel Origem: cada post mostra o próprio livro."
+
+#: build/dashboard.js:3
+msgid "With Pro, one flipbook in a template shows each post's own PDF from a Meta Box or ACF field. <a>See Pro</a>"
+msgstr "Com o Pro, um flipbook em um modelo mostra o PDF próprio de cada post a partir de um campo do Meta Box ou ACF. <a>Ver o Pro</a>"
+
+#: build/dashboard.js:3
+msgid "Getting started"
+msgstr "Primeiros passos"
+
+#: build/dashboard.js:3
+msgid "Pick where you build your pages; the steps follow."
+msgstr "Escolha onde você cria suas páginas; os passos vêm em seguida."
+
+#: build/dashboard.js:3
+msgid "Where you build your pages"
+msgstr "Onde você cria suas páginas"
+
+#: build/dashboard.js:3
+msgid "On this site"
+msgstr "Neste site"
+
+#: build/dashboard.js:3
+msgid "Fastest start"
+msgstr "Início mais rápido"
+
+#: build/dashboard.js:3
+msgid "A new page opens with a sample book already in place; swap in your own PDF."
+msgstr "Uma nova página abre com um livro de exemplo já no lugar; troque pelo seu próprio PDF."
+
+#: build/dashboard.js:3
+msgid "Create a flipbook"
+msgstr "Criar um flipbook"
+
+#: build/dashboard.js:3
+msgid "Block"
+msgstr "Bloco"
+
+#: build/dashboard.js:3
+msgid "Add the flipbook right inside a page or post, in the block editor."
+msgstr "Adicione o flipbook diretamente em uma página ou post, no editor de blocos."
+
+#: build/dashboard.js:3
+msgid "Open a new page"
+msgstr "Abrir uma nova página"
+
+#: build/dashboard.js:3
+msgid "Make the flipbook once, then paste its shortcode in the Classic Editor, Elementor or any page builder."
+msgstr "Crie o flipbook uma vez e cole o shortcode no Editor Clássico, no Elementor ou em qualquer construtor de páginas."
+
+#: build/dashboard.js:3
+msgid "Make a flipbook"
+msgstr "Criar um flipbook"
+
+#: build/dashboard.js:3
+msgid "How do you want to add your flipbook?"
+msgstr "Como você quer adicionar seu flipbook?"
+
+#: build/dashboard.js:3
+msgid "Fits this site"
+msgstr "Ideal para este site"
+
+#: build/dashboard.js:3
+msgid "Or start from a sample book"
+msgstr "Ou comece com um livro de exemplo"
+
+#: build/dashboard.js:3
+msgid "See the demos"
+msgstr "Ver as demonstrações"
+
+#: build/dashboard.js:3
+msgid "Open Document Viewer"
+msgstr "Abrir o Document Viewer"
+
+#: build/dashboard.js:3
+msgid "Activate"
+msgstr "Ativar"
+
+#: build/dashboard.js:3
+msgid "Install free"
+msgstr "Instalar grátis"
+
+#: build/dashboard.js:3
+msgid "More from SoftIcon"
+msgstr "Mais da SoftIcon"
+
+#: build/dashboard.js:3
+msgid "Document Viewer"
+msgstr "Document Viewer"
+
+#: build/dashboard.js:3
+msgid "Active"
+msgstr "Ativo"
+
+#: build/dashboard.js:3
+msgid "Word, Excel and PowerPoint files, and PDFs read as plain pages, right on your pages. Visitors read and search them in the browser, no Google or Microsoft viewer. Free, as a block or a shortcode."
+msgstr "Arquivos do Word, Excel e PowerPoint, e PDFs, lidos como páginas simples, direto nas suas páginas. Os visitantes leem e pesquisam neles no navegador, sem o visualizador do Google ou da Microsoft. Grátis, como bloco ou shortcode."
+
+#: build/dashboard.js:3
+msgid "Details"
+msgstr "Detalhes"
+
+#: build/dashboard.js:3
+msgid "Turn any PDF into a book people enjoy reading"
+msgstr "Transforme qualquer PDF em um livro que as pessoas gostam de ler"
+
+#: build/dashboard.js:3
+msgid "Catalogs, magazines, menus and brochures that turn like real pages, on phones and big screens, right inside the block editor."
+msgstr "Catálogos, revistas, cardápios e folhetos que viram como páginas de verdade, em celulares e telas grandes, direto no editor de blocos."
+
+#: build/dashboard.js:3
+msgid "Watch the video tutorials"
+msgstr "Assistir aos tutoriais em vídeo"
+
+#: build/dashboard.js:3
+msgid "Something went wrong. Please try again."
+msgstr "Algo deu errado. Tente novamente."
+
+#: build/dashboard.js:3
+msgid "Available in Pro"
+msgstr "Disponível no Pro"
+
+#: build/dashboard.js:3
+msgid "Classic book"
+msgstr "Livro clássico"
+
+#: build/dashboard.js:3
+msgid "The default look: two pages side by side, one page on phones, and the full toolbar."
+msgstr "O visual padrão: duas páginas lado a lado, uma página em celulares e a barra de ferramentas completa."
+
+#: build/dashboard.js:3
+msgid "Pages inside a cover, with the stack of page edges, a shadow at the spine and large arrows."
+msgstr "Páginas dentro de uma capa, com a pilha de bordas das páginas, uma sombra na lombada e setas grandes."
+
+#: build/dashboard.js:3
+msgid "Chapters and links"
+msgstr "Capítulos e links"
+
+#: build/dashboard.js:3
+msgid "A PDF with bookmarks gets a table of contents, and the links inside it can be clicked."
+msgstr "Um PDF com marcadores ganha um sumário, e os links dentro dele podem ser clicados."
+
+#: build/dashboard.js:3
+msgid "Covers that open a popup"
+msgstr "Capas que abrem um pop-up"
+
+#: build/dashboard.js:3
+msgid "Only the covers show on the page. A click opens the book over the page, and it loads only then."
+msgstr "Só as capas aparecem na página. Um clique abre o livro sobre a página, e ele só carrega nesse momento."
+
+#: build/dashboard.js:3
+msgid "Spring Living 2026"
+msgstr "Vida na primavera 2026"
+
+#: build/dashboard.js:3
+msgid "Room Guide 2026"
+msgstr "Guia da Sala 2026"
+
+#: build/dashboard.js:3
+msgid "A button that opens a popup"
+msgstr "Um botão que abre um pop-up"
+
+#: build/dashboard.js:3
+msgid "A theme-styled button, or a plain text link, opens the book in a popup."
+msgstr "Um botão com o estilo do tema, ou um simples link de texto, abre o livro em um pop-up."
+
+#: build/dashboard.js:3
+msgid "Open the room guide"
+msgstr "Abrir o guia da sala"
+
+#: build/dashboard.js:3
+msgid "These are real flipbooks, try them. Add one to any page with the Flipbook block."
+msgstr "Estes são flipbooks reais, experimente. Adicione um a qualquer página com o bloco Flipbook."
+
+#: build/dashboard.js:3
+msgid "Loading…"
+msgstr "Carregando…"
+
+#: build/dashboard.js:3
+msgid "Try Pro without risk"
+msgstr "Experimente o Pro sem risco"
+
+#: build/dashboard.js:4
+#, js-format
+msgid "If Pro is not right for you, tell us within %d days and you get all your money back, no questions asked."
+msgstr "Se o Pro não for para você, avise-nos em até %d dias e você recebe todo o seu dinheiro de volta, sem perguntas."
+
+#: build/dashboard.js:4
+msgid "If Pro is not right for you, tell us and we will make it right."
+msgstr "Se o Pro não for para você, avise-nos e vamos resolver."
+
+#: build/dashboard.js:4
+#, js-format
+msgid "Any problem or question? Email us at %s, a real person from our team will help you."
+msgstr "Algum problema ou dúvida? Envie um e-mail para %s; uma pessoa real da nossa equipe vai ajudar você."
+
+#: build/dashboard.js:4
+msgid "We build SoftIcon Flipbook for the people who use it, and your satisfaction comes first."
+msgstr "Criamos o SoftIcon Flipbook para as pessoas que o usam, e a sua satisfação vem em primeiro lugar."
+
+#: build/dashboard.js:4
+#, js-format
+msgid "%d-day money-back guarantee"
+msgstr "Garantia de reembolso de %d dias"
+
+#: build/dashboard.js:4
+#, js-format
+msgid "Questions? %s"
+msgstr "Dúvidas? %s"
+
+#: build/dashboard.js:4
+#, js-format
+msgid "Black Friday: %d%% off"
+msgstr "Black Friday: %d%% de desconto"
+
+#: build/dashboard.js:4
+msgid "one-time"
+msgstr "pagamento único"
+
+#: build/dashboard.js:4
+msgid "per year"
+msgstr "por ano"
+
+#: build/dashboard.js:4
+msgid "per month"
+msgstr "por mês"
+
+#. translators: %s: coupon code
+#: build/dashboard.js:5
+#, js-format
+msgid "Code %s is applied at checkout. The sale ends on 5 December."
+msgstr "O código %s é aplicado no checkout. A promoção termina em 5 de dezembro."
+
+#: build/dashboard.js:5
+msgid "Unlimited websites"
+msgstr "Sites ilimitados"
+
+#: build/dashboard.js:6
+#, js-format
+msgid "%d website"
+msgid_plural "%d websites"
+msgstr[0] "%d site"
+msgstr[1] "%d sites"
+
+#: build/dashboard.js:6
+msgid "Get Pro"
+msgstr "Obter o Pro"
+
+#. translators: %d: number of days
+#: build/dashboard.js:7
+#, js-format
+msgid "Start %d-day free trial"
+msgid_plural "Start %d-day free trial"
+msgstr[0] "Iniciar avaliação gratuita de %d dia"
+msgstr[1] "Iniciar avaliação gratuita de %d dias"
+
+#. translators: %d: number of days
+#: build/dashboard.js:8
+#, js-format
+msgid "Try Pro free for %d day"
+msgid_plural "Try Pro free for %d days"
+msgstr[0] "Experimente o Pro grátis por %d dia"
+msgstr[1] "Experimente o Pro grátis por %d dias"
+
+#: build/dashboard.js:8
+msgid "Every Pro feature on one website. Cancel before the trial ends and you pay nothing."
+msgstr "Todos os recursos Pro em um site. Cancele antes do fim da avaliação e você não paga nada."
+
+#: build/dashboard.js:8
+msgid "Every Pro feature on one website, no card needed. When the trial ends, pick a plan or keep using the free plugin."
+msgstr "Todos os recursos Pro em um site, sem cartão. Quando a avaliação terminar, escolha um plano ou continue usando o plugin gratuito."
+
+#: build/dashboard.js:8
+msgid "The Pro plans could not be loaded right now. Please try again later."
+msgstr "Não foi possível carregar os planos Pro agora. Tente novamente mais tarde."
+
+#: build/dashboard.js:8
+msgid "SoftIcon Flipbook Pro is coming soon."
+msgstr "O SoftIcon Flipbook Pro chega em breve."
+
+#: build/dashboard.js:8
+msgid "Every Pro feature in one minute"
+msgstr "Todos os recursos Pro em um minuto"
+
+#: build/dashboard.js:8
+msgid "Watch every Pro feature in one minute"
+msgstr "Veja todos os recursos Pro em um minuto"
+
+#: build/dashboard.js:8
+msgid "Pay once, use it for life"
+msgstr "Pague uma vez, use para sempre"
+
+#: build/dashboard.js:8
+msgid "Pick your plan"
+msgstr "Escolha seu plano"
+
+#: build/dashboard.js:8
+msgid "Every plan has all Pro features; pick how many websites you need."
+msgstr "Todos os planos têm todos os recursos Pro; escolha de quantos sites você precisa."
+
+#: build/dashboard.js:8
+msgid "Every free feature"
+msgstr "Todos os recursos gratuitos"
+
+#: build/dashboard.js:8
+msgid "Secure checkout by Freemius. Pro replaces the free plugin and keeps every book you made."
+msgstr "Pagamento seguro pelo Freemius. O Pro substitui o plugin gratuito e mantém todos os livros que você criou."
+
+#: build/dashboard.js:8
+#: build/dashboard.js:10
+msgid "Compare Free and Pro"
+msgstr "Comparar Gratuito e Pro"
+
+#: build/dashboard.js:8
+msgid "Included"
+msgstr "Incluído"
+
+#: build/dashboard.js:8
+msgid "Not included"
+msgstr "Não incluído"
+
+#: build/dashboard.js:8
+msgid "In Free and Pro"
+msgstr "No Gratuito e no Pro"
+
+#: build/dashboard.js:8
+msgid "Only in Pro"
+msgstr "Somente no Pro"
+
+#: build/dashboard.js:8
+msgid "Compare"
+msgstr "Comparar"
+
+#: build/dashboard.js:8
+msgid "Free vs Pro at a glance"
+msgstr "Gratuito vs Pro em resumo"
+
+#: build/dashboard.js:8
+#, js-format
+msgid "See what you get when you upgrade. %s features are only in Pro."
+msgstr "Veja o que você ganha ao fazer upgrade. %s recursos estão só no Pro."
+
+#: build/dashboard.js:8
+msgid "Free"
+msgstr "Gratuito"
+
+#: build/dashboard.js:8
+msgid "Free forever, everything you need to put books on your site."
+msgstr "Gratuito para sempre, tudo o que você precisa para colocar livros no seu site."
+
+#: build/dashboard.js:8
+msgid "forever"
+msgstr "para sempre"
+
+#: build/dashboard.js:8
+msgid "You already have it"
+msgstr "Você já tem"
+
+#: build/dashboard.js:8
+msgid "Plans for more websites"
+msgstr "Planos para mais sites"
+
+#: build/dashboard.js:8
+msgid "Feature breakdown"
+msgstr "Detalhamento dos recursos"
+
+#: build/dashboard.js:8
+msgid "Filter features"
+msgstr "Filtrar recursos"
+
+#: build/dashboard.js:8
+msgid "Filter features…"
+msgstr "Filtrar recursos…"
+
+#: build/dashboard.js:8
+msgid "Feature"
+msgstr "Recurso"
+
+#: build/dashboard.js:8
+msgid "No features match."
+msgstr "Nenhum recurso corresponde."
+
+#: build/dashboard.js:8
+msgid "Plugin"
+msgstr "Plugin"
+
+#: build/dashboard.js:8
+msgid "no license"
+msgstr "sem licença"
+
+#: build/dashboard.js:8
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Theme"
+msgstr "Tema"
+
+#: build/dashboard.js:8
+msgid "Browser"
+msgstr "Navegador"
+
+#: build/dashboard.js:8
+msgid "How do I add a flipbook?"
+msgstr "Como adiciono um flipbook?"
+
+#: build/dashboard.js:8
+msgid "Edit a page, open the block inserter, search for Flipbook and add the block. Pick a PDF from your Media Library or upload one, and the book appears right away."
+msgstr "Edite uma página, abra o inseridor de blocos, pesquise por Flipbook e adicione o bloco. Escolha um PDF da sua Biblioteca de mídia ou envie um, e o livro aparece na hora."
+
+#: build/dashboard.js:8
+msgid "Does it work with the Classic Editor, Elementor or other page builders?"
+msgstr "Funciona com o Editor Clássico, o Elementor ou outros construtores de páginas?"
+
+#: build/dashboard.js:8
+msgid "Yes. Go to Flipbook → All Flipbooks, add a flipbook, set it up and publish it. The list shows its shortcode, such as [softicon_flipbook id=\"123\"]; paste it where the flipbook should be."
+msgstr "Sim. Vá em Flipbook → Todos os flipbooks, adicione um flipbook, configure-o e publique. A lista mostra o shortcode dele, como [softicon_flipbook id=\"123\"]; cole-o onde o flipbook deve ficar."
+
+#: build/dashboard.js:8
+msgid "My PDF from another website does not load"
+msgstr "Meu PDF de outro site não carrega"
+
+#: build/dashboard.js:8
+msgid "Browsers only read a PDF from another website when that site allows it (CORS). Upload the PDF to your Media Library and it always works."
+msgstr "Os navegadores só leem um PDF de outro site quando esse site permite (CORS). Envie o PDF para a sua Biblioteca de mídia e ele sempre funciona."
+
+#: build/dashboard.js:8
+msgid "Can the flipbook open in a popup?"
+msgstr "O flipbook pode abrir em um pop-up?"
+
+#: build/dashboard.js:8
+msgid "Yes. Select the flipbook, open the Style tab and turn on Open in a lightbox under Display. A cover, a button or a text link shows on the page, and a click opens the book."
+msgstr "Sim. Selecione o flipbook, abra a aba Estilo e ative Abrir em um pop-up em Exibição. Uma capa, um botão ou um link de texto aparece na página, e um clique abre o livro."
+
+#: build/dashboard.js:8
+msgid "How do I link to a page of the book?"
+msgstr "Como faço um link para uma página do livro?"
+
+#: build/dashboard.js:8
+msgid "Add #page= and the number to the page address, for example example.com/catalog/#page=12. Links like <a href=\"#page=8\"> on the same page turn the book there."
+msgstr "Adicione #page= e o número ao endereço da página, por exemplo example.com/catalog/#page=12. Links como <a href=\"#page=8\"> na mesma página levam o livro até ela."
+
+#: build/dashboard.js:8
+msgid "How do I hide the download button?"
+msgstr "Como escondo o botão de download?"
+
+#: build/dashboard.js:8
+msgid "Select the flipbook and turn off Download button in the Toolbar panel of the General tab."
+msgstr "Selecione o flipbook e desative Botão de download no painel Barra de ferramentas da aba Geral."
+
+#: build/dashboard.js:8
+msgid "Does it work with caching and minify plugins?"
+msgstr "Funciona com plugins de cache e minificação?"
+
+#: build/dashboard.js:8
+msgid "Yes. The block tells its script where the plugin's files are, so combining or moving scripts does not break the flipbook. After an update, clear your cache once."
+msgstr "Sim. O bloco informa ao script dele onde estão os arquivos do plugin, então combinar ou mover scripts não quebra o flipbook. Depois de uma atualização, limpe o cache uma vez."
+
+#: build/dashboard.js:8
+msgid "Does it slow down my pages?"
+msgstr "Ele deixa minhas páginas lentas?"
+
+#: build/dashboard.js:8
+msgid "The page gets a 35 KB script (12 KB compressed). The PDF engine loads only when a flipbook comes near the screen, or when a lightbox is opened."
+msgstr "A página recebe um script de 35 KB (12 KB compactado). O mecanismo de PDF só carrega quando um flipbook se aproxima da tela ou quando um pop-up é aberto."
+
+#: build/dashboard.js:8
+msgid "Open a support ticket"
+msgstr "Abrir um ticket de suporte"
+
+#: build/dashboard.js:8
+msgid "Use the email you bought Pro with, and the developers answer you."
+msgstr "Use o e-mail com que você comprou o Pro, e os desenvolvedores respondem a você."
+
+#: build/dashboard.js:8
+msgid "Tell us what happened; the people who build the plugin answer."
+msgstr "Conte o que aconteceu; quem responde são as pessoas que criam o plugin."
+
+#: build/dashboard.js:8
+msgid "Write to us"
+msgstr "Escreva para nós"
+
+#: build/dashboard.js:8
+msgid "Documentation"
+msgstr "Documentação"
+
+#: build/dashboard.js:8
+msgid "Guides for every setting, step by step."
+msgstr "Guias para cada configuração, passo a passo."
+
+#: build/dashboard.js:8
+msgid "Read the docs"
+msgstr "Ler a documentação"
+
+#: build/dashboard.js:8
+msgid "Short videos, most under a minute."
+msgstr "Vídeos curtos, a maioria com menos de um minuto."
+
+#: build/dashboard.js:8
+msgid "Watch here"
+msgstr "Assistir aqui"
+
+#: build/dashboard.js:8
+msgid "Community forum"
+msgstr "Fórum da comunidade"
+
+#: build/dashboard.js:8
+msgid "Ask in public on WordPress.org, and search past answers."
+msgstr "Pergunte em público no WordPress.org e pesquise respostas anteriores."
+
+#: build/dashboard.js:8
+msgid "Visit the forum"
+msgstr "Visitar o fórum"
+
+#: build/dashboard.js:8
+msgid "Fastest"
+msgstr "Mais rápido"
+
+#: build/dashboard.js:8
+msgid "Support"
+msgstr "Suporte"
+
+#: build/dashboard.js:8
+msgid "How can we help?"
+msgstr "Como podemos ajudar?"
+
+#: build/dashboard.js:8
+msgid "Free or Pro, a real person reads every message: the developers who build SoftIcon Flipbook."
+msgstr "Gratuito ou Pro, uma pessoa real lê cada mensagem: os desenvolvedores que criam o SoftIcon Flipbook."
+
+#: build/dashboard.js:8
+msgid "Search the answers"
+msgstr "Pesquisar nas respostas"
+
+#: build/dashboard.js:8
+msgid "Quick answers"
+msgstr "Respostas rápidas"
+
+#. translators: %d: the number of answers that match the search
+#: build/dashboard.js:9
+#, js-format
+msgid "%d found"
+msgstr "%d encontradas"
+
+#: build/dashboard.js:9
+msgid "The questions people ask most"
+msgstr "As perguntas mais frequentes"
+
+#: build/dashboard.js:9
+msgid "Watch how"
+msgstr "Veja como"
+
+#: build/dashboard.js:9
+msgid "No quick answer for that."
+msgstr "Nenhuma resposta rápida para isso."
+
+#: build/dashboard.js:9
+msgid "Ask us instead"
+msgstr "Pergunte para nós"
+
+#: build/dashboard.js:9
+msgid "All questions and answers"
+msgstr "Todas as perguntas e respostas"
+
+#: build/dashboard.js:9
+msgid "Your site details"
+msgstr "Os dados do seu site"
+
+#: build/dashboard.js:9
+msgid "Paste these into your ticket with the address of the page and what you see. They are only copied, never sent."
+msgstr "Cole-os no seu ticket com o endereço da página e o que você vê. Eles são só copiados, nunca enviados."
+
+#: build/dashboard.js:9
+#: build/index.js:7
+#: build/view.js:2
+msgid "Email"
+msgstr "E-mail"
+
+#: build/dashboard.js:9
+msgid "Licenses and downloads"
+msgstr "Licenças e downloads"
+
+#: build/dashboard.js:9
+msgid "Your account"
+msgstr "Sua conta"
+
+#: build/dashboard.js:9
+msgid "Sales and billing"
+msgstr "Vendas e cobrança"
+
+#: build/dashboard.js:9
+msgid "14-day money-back on Pro"
+msgstr "Reembolso em 14 dias no Pro"
+
+#: build/dashboard.js:9
+msgid "Pro plans"
+msgstr "Planos Pro"
+
+#: build/dashboard.js:9
+msgid "A review helps other people find it and keeps it free."
+msgstr "Uma avaliação ajuda outras pessoas a encontrá-lo e o mantém gratuito."
+
+#: build/dashboard.js:9
+msgid "Source on GitHub"
+msgstr "Código-fonte no GitHub"
+
+#: build/dashboard.js:9
+msgid "Spring catalog"
+msgstr "Catálogo de primavera"
+
+#: build/dashboard.js:9
+msgid "Room guide"
+msgstr "Guia da sala"
+
+#: build/dashboard.js:9
+msgid "Price list"
+msgstr "Lista de preços"
+
+#: build/dashboard.js:9
+msgid "Period"
+msgstr "Período"
+
+#: build/dashboard.js:9
+msgid "7 days"
+msgstr "7 dias"
+
+#: build/dashboard.js:9
+msgid "30 days"
+msgstr "30 dias"
+
+#: build/dashboard.js:9
+msgid "90 days"
+msgstr "90 dias"
+
+#: build/dashboard.js:9
+msgid "Views"
+msgstr "Visualizações"
+
+#: build/dashboard.js:9
+msgid "Pages read"
+msgstr "Páginas lidas"
+
+#: build/dashboard.js:9
+msgid "Pages per view"
+msgstr "Páginas por visualização"
+
+#: build/dashboard.js:9
+msgid "Downloads"
+msgstr "Downloads"
+
+#: build/dashboard.js:9
+msgid "Views per day"
+msgstr "Visualizações por dia"
+
+#: build/dashboard.js:9
+msgid "Book"
+msgstr "Livro"
+
+#: build/dashboard.js:9
+msgid "Today"
+msgstr "Hoje"
+
+#: build/dashboard.js:9
+msgid "Yesterday"
+msgstr "Ontem"
+
+#: build/dashboard.js:9
+msgid "2 days ago"
+msgstr "2 dias atrás"
+
+#: build/dashboard.js:9
+msgid "3 days ago"
+msgstr "3 dias atrás"
+
+#: build/dashboard.js:9
+msgid "Search leads"
+msgstr "Pesquisar leads"
+
+#: build/dashboard.js:9
+msgid "Download CSV"
+msgstr "Baixar CSV"
+
+#: build/dashboard.js:9
+msgid "Name"
+msgstr "Nome"
+
+#: build/dashboard.js:9
+msgid "Asked at page"
+msgstr "Pedido na página"
+
+#: build/dashboard.js:9
+msgid "When"
+msgstr "Quando"
+
+#: build/dashboard.js:9
+msgid "No sample lead matches."
+msgstr "Nenhum lead de exemplo corresponde."
+
+#: build/dashboard.js:9
+msgid "Toolbar on every book"
+msgstr "Barra de ferramentas em todos os livros"
+
+#: build/dashboard.js:9
+msgid "Download"
+msgstr "Download"
+
+#: build/dashboard.js:9
+#: build/index.js:13
+#: build/view.js:8
+msgid "Print"
+msgstr "Imprimir"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Thumbnails"
+msgstr "Miniaturas"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Search"
+msgstr "Pesquisar"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Share"
+msgstr "Compartilhar"
+
+#: build/dashboard.js:9
+msgid "Sound"
+msgstr "Som"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Design"
+msgstr "Design"
+
+#: build/dashboard.js:9
+#: build/index.js:6
+msgid "Background"
+msgstr "Fundo"
+
+#: build/dashboard.js:9
+msgid "Theme color"
+msgstr "Cor do tema"
+
+#: build/dashboard.js:9
+msgid "Count opens and pages read"
+msgstr "Contar aberturas e páginas lidas"
+
+#: build/dashboard.js:9
+msgid "Reading analytics for every book. Nothing personal is stored and no cookies are set."
+msgstr "Estatísticas de leitura para todos os livros. Nada pessoal é guardado e nenhum cookie é usado."
+
+#: build/dashboard.js:9
+msgid "Do not count logged-in editors"
+msgstr "Não contar editores conectados"
+
+#: build/dashboard.js:9
+msgid "Your own visits while you work on the site are left out."
+msgstr "Suas próprias visitas enquanto você trabalha no site ficam de fora."
+
+#: build/dashboard.js:9
+msgid "Email me each new lead"
+msgstr "Enviar um e-mail para mim a cada novo lead"
+
+#: build/dashboard.js:9
+msgid "Sent to the site admin email."
+msgstr "Enviado para o e-mail do administrador do site."
+
+#: build/dashboard.js:9
+msgid "Show other plugins' flipbooks"
+msgstr "Mostrar flipbooks de outros plugins"
+
+#: build/dashboard.js:9
+msgid "Switching from DearFlip, 3D FlipBook, Real3D, Flipa, TNC or PDF Embedder: once it is deactivated, its books in your posts show as SoftIcon flipbooks."
+msgstr "Vindo do DearFlip, 3D FlipBook, Real3D, Flipa, TNC ou PDF Embedder: depois que ele for desativado, os livros dele nos seus posts aparecem como flipbooks do SoftIcon."
+
+#: build/dashboard.js:9
+msgid "Send events to Google Analytics"
+msgstr "Enviar eventos ao Google Analytics"
+
+#: build/dashboard.js:9
+msgid "When the site already has Google Analytics or Tag Manager: opens, pages read, finished books and downloads."
+msgstr "Quando o site já tem Google Analytics ou Tag Manager: aberturas, páginas lidas, livros concluídos e downloads."
+
+#: build/dashboard.js:9
+msgid "Save settings"
+msgstr "Salvar configurações"
+
+#: build/dashboard.js:9
+msgid "Try it"
+msgstr "Experimente"
+
+#. translators: %s: the Pro feature, such as Reading analytics
+#: build/dashboard.js:10
+#, js-format
+msgid "A working demo of %s with sample data. Click around; nothing is saved."
+msgstr "Uma demonstração funcional de %s com dados de exemplo. Clique à vontade; nada é salvo."
+
+#: build/dashboard.js:10
+msgid "Insights"
+msgstr "Insights"
+
+#: build/dashboard.js:10
+msgid "See how many people open each book and how far they read."
+msgstr "Veja quantas pessoas abrem cada livro e até onde leem."
+
+#: build/dashboard.js:10
+msgid "Views, pages read and downloads for every book"
+msgstr "Visualizações, páginas lidas e downloads de cada livro"
+
+#: build/dashboard.js:10
+msgid "A chart per day, for 7, 30 or 90 days"
+msgstr "Um gráfico por dia, para 7, 30 ou 90 dias"
+
+#: build/dashboard.js:10
+msgid "No cookies and nothing personal stored"
+msgstr "Sem cookies e nada pessoal guardado"
+
+#: build/dashboard.js:10
+msgid "Download the numbers as a CSV file"
+msgstr "Baixe os números como arquivo CSV"
+
+#: build/dashboard.js:10
+msgid "Audience"
+msgstr "Público"
+
+#: build/dashboard.js:10
+msgid "Readers leave their email to keep reading after a few pages."
+msgstr "Os leitores deixam o e-mail para continuar lendo depois de algumas páginas."
+
+#: build/dashboard.js:10
+msgid "Choose after how many pages the form shows"
+msgstr "Escolha depois de quantas páginas o formulário aparece"
+
+#: build/dashboard.js:10
+msgid "Every lead saved on your own site"
+msgstr "Cada lead salvo no seu próprio site"
+
+#: build/dashboard.js:10
+msgid "An email to you for each new lead"
+msgstr "Um e-mail para você a cada novo lead"
+
+#: build/dashboard.js:10
+msgid "Download your leads as a CSV file"
+msgstr "Baixe seus leads como arquivo CSV"
+
+#: build/dashboard.js:10
+msgid "Appearance"
+msgstr "Aparência"
+
+#: build/dashboard.js:10
+msgid "Site defaults"
+msgstr "Padrões do site"
+
+#: build/dashboard.js:10
+msgid "Set the toolbar, size, colors and more once, and every flipbook uses them. A book can still change any setting for itself."
+msgstr "Defina a barra de ferramentas, o tamanho, as cores e mais uma única vez, e todos os flipbooks os usam. Um livro ainda pode alterar qualquer configuração para si."
+
+#: build/dashboard.js:10
+msgid "Hide the download button on every book at once"
+msgstr "Esconda o botão de download em todos os livros de uma vez"
+
+#: build/dashboard.js:10
+msgid "Your brand colors and height on each new book"
+msgstr "As cores da sua marca e a altura em cada livro novo"
+
+#: build/dashboard.js:10
+msgid "Right to left for every book on an Arabic, Hebrew or Urdu site"
+msgstr "Da direita para a esquerda em todos os livros de um site em árabe, hebraico ou urdu"
+
+#: build/dashboard.js:10
+msgid "A live preview before you save"
+msgstr "Uma pré-visualização ao vivo antes de salvar"
+
+#: build/dashboard.js:10
+msgid "Presets: save a book's look and give it to other books in one click"
+msgstr "Predefinições: salve o visual de um livro e aplique-o a outros livros com um clique"
+
+#: build/dashboard.js:10
+msgid "Move the defaults and presets to another site in one file"
+msgstr "Leve os padrões e as predefinições para outro site em um único arquivo"
+
+#: build/dashboard.js:10
+msgid "Site"
+msgstr "Site"
+
+#: build/dashboard.js:10
+msgid "The site-wide switches for reading analytics, lead emails, Google Analytics, PDF links and books from other flipbook plugins."
+msgstr "As chaves do site inteiro para estatísticas de leitura, e-mails de leads, Google Analytics, links de PDF e livros de outros plugins de flipbook."
+
+#: build/dashboard.js:10
+msgid "Turn reading analytics on or off"
+msgstr "Ative ou desative as estatísticas de leitura"
+
+#: build/dashboard.js:10
+msgid "Leave out your own visits while you work"
+msgstr "Deixe de fora suas próprias visitas enquanto trabalha"
+
+#: build/dashboard.js:10
+msgid "Get an email for each new lead"
+msgstr "Receba um e-mail a cada novo lead"
+
+#: build/dashboard.js:10
+msgid "Send opens and pages read to Google Analytics"
+msgstr "Envie aberturas e páginas lidas ao Google Analytics"
+
+#: build/dashboard.js:10
+msgid "Show the books of a flipbook plugin you left as SoftIcon flipbooks"
+msgstr "Mostre os livros de um plugin de flipbook que você deixou como flipbooks do SoftIcon"
+
+#: build/dashboard.js:10
+msgid "Open every link to a PDF of your site as a flipbook"
+msgstr "Abra como flipbook todo link para um PDF do seu site"
+
+#: build/dashboard.js:10
+msgid "See Pro plans"
+msgstr "Ver planos Pro"
+
+#: build/dashboard.js:10
+msgid "Watch it in action"
+msgstr "Veja em ação"
+
+#: build/index.js:1
+msgid "Reset"
+msgstr "Redefinir"
+
+#: build/index.js:2
+#, js-format
+msgid "%s color"
+msgstr "Cor de %s"
+
+#: build/index.js:2
+msgid "(opens in a new tab)"
+msgstr "(abre em uma nova aba)"
+
+#: build/index.js:2
+msgid "Pro feature"
+msgstr "Recurso Pro"
+
+#: build/index.js:2
+msgid "Unlock with Pro"
+msgstr "Desbloquear com o Pro"
+
+#: build/index.js:2
+msgid "Uploading…"
+msgstr "Enviando…"
+
+#: build/index.js:2
+msgid "Upload"
+msgstr "Enviar"
+
+#: build/index.js:2
+msgid "PDF link"
+msgstr "Link do PDF"
+
+#: build/index.js:2
+msgid "Apply"
+msgstr "Aplicar"
+
+#: build/index.js:2
+msgid "In the Media Library"
+msgstr "Na Biblioteca de mídia"
+
+#. translators: %s: the website the PDF link points to
+#: build/index.js:3
+#, js-format
+msgid "Link to %s"
+msgstr "Link para %s"
+
+#: build/index.js:3
+msgid "a website"
+msgstr "um site"
+
+#: build/index.js:3
+#: build/index.js:4
+msgid "Media Library"
+msgstr "Biblioteca de mídia"
+
+#: build/index.js:3
+msgid "Showing a PDF from Google Drive, or from a website that does not allow it, is available in Pro."
+msgstr "Exibir um PDF do Google Drive, ou de um site que não permite isso, está disponível no Pro."
+
+#: build/index.js:3
+msgid "Insert from URL"
+msgstr "Inserir a partir de URL"
+
+#: build/index.js:3
+msgid "A PDF on Google Drive? Watch how, in a minute"
+msgstr "Um PDF no Google Drive? Veja como, em um minuto"
+
+#. translators: %d: how many pages the book has
+#: build/index.js:4
+#, js-format
+msgid "%d page"
+msgid_plural "%d pages"
+msgstr[0] "%d página"
+msgstr[1] "%d páginas"
+
+#: build/index.js:4
+#: build/index.js:18
+msgid "Edit pages"
+msgstr "Editar páginas"
+
+#: build/index.js:4
+msgid "Chapter title"
+msgstr "Título do capítulo"
+
+#. translators: %d: the entry's number in the list
+#: build/index.js:5
+#, js-format
+msgid "Title of entry %d"
+msgstr "Título da entrada %d"
+
+#: build/index.js:5
+#: build/index.js:15
+#: build/view.js:10
+msgid "Page"
+msgstr "Página"
+
+#. translators: %d: the entry's number in the list
+#: build/index.js:6
+#, js-format
+msgid "Page of entry %d"
+msgstr "Página da entrada %d"
+
+#: build/index.js:6
+msgid "Move up"
+msgstr "Mover para cima"
+
+#: build/index.js:6
+msgid "Move down"
+msgstr "Mover para baixo"
+
+#: build/index.js:6
+msgid "Remove"
+msgstr "Remover"
+
+#: build/index.js:6
+msgid "Add entry"
+msgstr "Adicionar entrada"
+
+#: build/index.js:6
+msgid "Open at page"
+msgstr "Abrir na página"
+
+#: build/index.js:6
+msgid "Paste it in the Classic Editor, Elementor or any page builder to show this flipbook there."
+msgstr "Cole no Editor Clássico, no Elementor ou em qualquer construtor de páginas para mostrar este flipbook lá."
+
+#: build/index.js:6
+msgid "It shows the flipbook once it is published."
+msgstr "Ele mostra o flipbook depois que for publicado."
+
+#: build/index.js:6
+msgid "Where to paste it: the Classic Editor, Elementor and more"
+msgstr "Onde colar: o Editor Clássico, o Elementor e mais"
+
+#: build/index.js:6
+msgid "Change a setting in one place"
+msgstr "Altere uma configuração em um só lugar"
+
+#: build/index.js:6
+msgid "Add a setting to the shortcode to change it only where you paste it; this flipbook keeps its own everywhere else. For example:"
+msgstr "Adicione uma configuração ao shortcode para alterá-la só onde você o cola; este flipbook mantém a própria em todos os outros lugares. Por exemplo:"
+
+#: build/index.js:6
+msgid "More:"
+msgstr "Mais:"
+
+#: build/index.js:6
+msgid "Yes or no settings take yes, no, true, false, 1 or 0. A name or value the flipbook does not know is left out, with a note that only its editors see."
+msgstr "Configurações de sim ou não aceitam yes, no, true, false, 1 ou 0. Um nome ou valor que o flipbook não conhece é ignorado, com uma nota que só os editores dele veem."
+
+#: build/index.js:6
+msgid "Every setting explained, in 2 minutes"
+msgstr "Todas as configurações explicadas, em 2 minutos"
+
+#: build/index.js:6
+msgid "The plugin in your language: 12 languages, in a minute"
+msgstr "O plugin no seu idioma: 12 idiomas, em um minuto"
+
+#: build/index.js:6
+msgid "Email:"
+msgstr "E-mail:"
+
+#: build/index.js:6
+msgid "Source"
+msgstr "Origem"
+
+#: build/index.js:6
+msgid "Pages from"
+msgstr "Páginas de"
+
+#: build/index.js:6
+msgid "PDF"
+msgstr "PDF"
+
+#: build/index.js:6
+msgid "PDFs from your Media Library always work. A link to a PDF on another website works only if that site allows it."
+msgstr "PDFs da sua Biblioteca de mídia sempre funcionam. Um link para um PDF em outro site só funciona se esse site permitir."
+
+#: build/index.js:6
+msgid "Taking each post's PDF from a custom field (Meta Box, ACF), text readers can select and copy, and a text version search engines can read, are available in Pro."
+msgstr "Pegar o PDF de cada post de um campo personalizado (Meta Box, ACF), texto que os leitores podem selecionar e copiar, e uma versão em texto que os mecanismos de busca podem ler estão disponíveis no Pro."
+
+#: build/index.js:6
+msgid "Watch: each post's own PDF from Meta Box or ACF"
+msgstr "Assista: o PDF próprio de cada post a partir do Meta Box ou ACF"
+
+#: build/index.js:6
+msgid "Links in the PDF"
+msgstr "Links no PDF"
+
+#: build/index.js:6
+msgid "Web, email and page links inside the PDF can be clicked. Web links open in a new tab, page links turn the book."
+msgstr "Links da web, de e-mail e de página dentro do PDF podem ser clicados. Links da web abrem em uma nova aba, links de página viram o livro até ela."
+
+#: build/index.js:6
+msgid "Pages"
+msgstr "Páginas"
+
+#: build/index.js:6
+msgid "Each image is one page. Drag them in the media window to change the order."
+msgstr "Cada imagem é uma página. Arraste-as na janela de mídia para mudar a ordem."
+
+#: build/index.js:6
+msgid "How pages move"
+msgstr "Como as páginas se movem"
+
+#: build/index.js:6
+msgid "Turn: like a book. Scroll: one page under the other, in a box as tall as the book, easier on long documents and small screens. Scroll on phones: scroll on phones, turn on bigger screens."
+msgstr "Virar página: como um livro. Rolagem: uma página embaixo da outra, em uma caixa da altura do livro, mais fácil em documentos longos e telas pequenas. Rolagem em celulares: rolagem em celulares, virada de página em telas maiores."
+
+#: build/index.js:6
+msgid "Layout"
+msgstr "Layout"
+
+#: build/index.js:6
+msgid "Auto shows two pages side by side on wide screens and one page on phones. Or keep one layout everywhere."
+msgstr "Automático mostra duas páginas lado a lado em telas largas e uma página em celulares. Ou mantenha um layout em todos os lugares."
+
+#: build/index.js:6
+msgid "Cover page"
+msgstr "Página de capa"
+
+#: build/index.js:6
+msgid "The first and last pages turn on their own, like a printed book."
+msgstr "A primeira e a última página viram sozinhas, como em um livro impresso."
+
+#: build/index.js:6
+msgid "Page turn hint"
+msgstr "Dica de virada de página"
+
+#: build/index.js:6
+msgid "When the book first comes into view, the corner of the next page lifts once, so readers see they can turn it. Not for readers who ask their device for less motion."
+msgstr "Quando o livro aparece pela primeira vez, o canto da página seguinte se levanta uma vez, para que os leitores vejam que podem virá-la. Não aparece para leitores que pedem menos movimento ao dispositivo."
+
+#: build/index.js:6
+msgid "The book opens at this page. A link ending in #page=5 opens it at page 5."
+msgstr "O livro abre nesta página. Um link terminado em #page=5 o abre na página 5."
+
+#: build/index.js:6
+msgid "Pages before page 1"
+msgstr "Páginas antes da página 1"
+
+#: build/index.js:6
+msgid "When the printed page numbers start later, such as after a cover and a contents page: the toolbar, the page box and the thumbnails then show the printed numbers, and the pages before get i, ii, iii. Links like #page=5 still count every page."
+msgstr "Quando os números de página impressos começam depois, como após uma capa e um sumário: a barra de ferramentas, a caixa de página e as miniaturas mostram os números impressos, e as páginas anteriores recebem i, ii, iii. Links como #page=5 continuam contando todas as páginas."
+
+#: build/index.js:6
+msgid "Page number in the address"
+msgstr "Número da página no endereço"
+
+#: build/index.js:6
+msgid "The address in the browser ends in #page=5 as the reader turns, so a copied address opens the same page."
+msgstr "O endereço no navegador termina em #page=5 conforme o leitor vira as páginas, então um endereço copiado abre a mesma página."
+
+#: build/index.js:6
+msgid "Start with"
+msgstr "Começar com"
+
+#: build/index.js:6
+msgid "Readers first pick a page from the thumbnails or the table of contents (the PDF's bookmarks)."
+msgstr "Os leitores primeiro escolhem uma página nas miniaturas ou no sumário (os marcadores do PDF)."
+
+#: build/index.js:6
+msgid "The book"
+msgstr "O livro"
+
+#: build/index.js:6
+msgid "The thumbnails"
+msgstr "As miniaturas"
+
+#: build/index.js:6
+msgid "The table of contents"
+msgstr "O sumário"
+
+#: build/index.js:6
+msgid "Right to left"
+msgstr "Da direita para a esquerda"
+
+#: build/index.js:6
+msgid "For books read from right to left, such as Arabic, Hebrew or Urdu: the next page is on the left, and the arrows and arrow keys follow."
+msgstr "Para livros lidos da direita para a esquerda, como em árabe, hebraico ou urdu: a próxima página fica à esquerda, e as setas e as teclas de seta acompanham."
+
+#: build/index.js:6
+msgid "Turns the pages by itself while the book is on screen, on the published page. It holds while the mouse is over the book, stops when a reader takes over, and the toolbar gets a pause button."
+msgstr "Vira as páginas sozinho enquanto o livro está na tela, na página publicada. Pausa enquanto o mouse está sobre o livro, para quando um leitor assume o controle, e a barra de ferramentas ganha um botão de pausa."
+
+#: build/index.js:6
+msgid "Seconds per page"
+msgstr "Segundos por página"
+
+#: build/index.js:6
+msgid "Start again at the end"
+msgstr "Recomeçar no final"
+
+#: build/index.js:6
+msgid "After the last page the book goes back to the first one and keeps playing."
+msgstr "Depois da última página, o livro volta para a primeira e continua reproduzindo."
+
+#: build/index.js:6
+msgid "Watch autoplay in 45 seconds"
+msgstr "Assista à reprodução automática em 45 segundos"
+
+#: build/index.js:6
+msgid "Watch right to left and fullscreen on phones"
+msgstr "Assista: da direita para a esquerda e tela cheia em celulares"
+
+#: build/index.js:6
+msgid "Watch: Turn or Scroll, and the page turn hint"
+msgstr "Assista: Virar página ou Rolagem, e a dica de virada de página"
+
+#: build/index.js:6
+msgid "Toolbar"
+msgstr "Barra de ferramentas"
+
+#: build/index.js:6
+msgid "First and last page"
+msgstr "Primeira e última página"
+
+#: build/index.js:6
+msgid "Two more buttons beside the arrows that go straight to the first or the last page."
+msgstr "Mais dois botões ao lado das setas que vão direto para a primeira ou a última página."
+
+#: build/index.js:6
+msgid "Page slider"
+msgstr "Controle deslizante de páginas"
+
+#: build/index.js:6
+msgid "A slider above the buttons: drag it to any page of a long book."
+msgstr "Um controle deslizante acima dos botões: arraste-o para qualquer página de um livro longo."
+
+#: build/index.js:6
+msgid "Download button"
+msgstr "Botão de download"
+
+#: build/index.js:6
+msgid "Lets visitors save the PDF."
+msgstr "Permite que os visitantes salvem o PDF."
+
+#: build/index.js:6
+msgid "Print button"
+msgstr "Botão de imprimir"
+
+#: build/index.js:6
+msgid "Readers print the whole book. The pages are prepared in the browser first, so a long book takes a moment."
+msgstr "Os leitores imprimem o livro inteiro. As páginas são preparadas primeiro no navegador, então um livro longo leva um momento."
+
+#: build/index.js:6
+msgid "Fullscreen button"
+msgstr "Botão de tela cheia"
+
+#: build/index.js:6
+msgid "Fits the book to the screen and redraws the pages sharper."
+msgstr "Ajusta o livro à tela e redesenha as páginas mais nítidas."
+
+#: build/index.js:6
+msgid "Fullscreen on phones"
+msgstr "Tela cheia em celulares"
+
+#: build/index.js:6
+msgid "On a phone the book shows \"Tap to read\"; one tap opens it full screen, where the pages are easier to read."
+msgstr "Em um celular, o livro mostra “Toque para ler”; um toque o abre em tela cheia, onde as páginas são mais fáceis de ler."
+
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Table of contents"
+msgstr "Sumário"
+
+#: build/index.js:6
+msgid "A button with the book's chapters, a click opens one: your own list below, else the PDF's bookmarks. Without either there is no button."
+msgstr "Um botão com os capítulos do livro; um clique abre um deles: a sua própria lista abaixo, senão os marcadores do PDF. Sem nenhum dos dois, não há botão."
+
+#: build/index.js:6
+msgid "Your own chapters, in place of the PDF's bookmarks. Leave it empty to use them."
+msgstr "Seus próprios capítulos, no lugar dos marcadores do PDF. Deixe em branco para usá-los."
+
+#: build/index.js:6
+msgid "Your own chapters, with the page each one starts on."
+msgstr "Seus próprios capítulos, com a página em que cada um começa."
+
+#: build/index.js:6
+msgid "One or two pages"
+msgstr "Uma ou duas páginas"
+
+#: build/index.js:6
+msgid "A button that lets readers switch between one page and two pages side by side. Not on phones, which always show one page."
+msgstr "Um botão que permite aos leitores alternar entre uma página e duas páginas lado a lado. Não em celulares, que sempre mostram uma página."
+
+#: build/index.js:6
+msgid "Colors for readers"
+msgstr "Cores para leitores"
+
+#: build/index.js:6
+msgid "A button that lets readers switch between the book colors, dark (or light) and high contrast. The choice is kept for every book on the site."
+msgstr "Um botão que permite aos leitores alternar entre as cores do livro, escuro (ou claro) e alto contraste. A escolha é mantida para todos os livros do site."
+
+#: build/index.js:6
+msgid "A button that shows all pages, a click opens one."
+msgstr "Um botão que mostra todas as páginas; um clique abre uma delas."
+
+#: build/index.js:6
+msgid "Bookmarks, each reader coming back to the page they left, and the pages read aloud are available in Pro."
+msgstr "Marcadores, cada leitor voltando à página onde parou e as páginas lidas em voz alta estão disponíveis no Pro."
+
+#: build/index.js:6
+msgid "Watch: bookmarks and selectable text"
+msgstr "Assista: marcadores e texto selecionável"
+
+#: build/index.js:6
+msgid "Zoom"
+msgstr "Zoom"
+
+#: build/index.js:6
+msgid "Zoom buttons, pinch on phones and Ctrl + scroll on computers."
+msgstr "Botões de zoom, pinça em celulares e Ctrl + rolagem em computadores."
+
+#: build/index.js:6
+msgid "A search box that lists the pages with the words, a click opens the page. PDFs only."
+msgstr "Uma caixa de pesquisa que lista as páginas com as palavras; um clique abre a página. Somente PDFs."
+
+#: build/index.js:6
+msgid "A link to the page that is open: on Facebook, X, LinkedIn, Pinterest, by email or copied. Phones use their own share sheet."
+msgstr "Um link para a página aberta: no Facebook, X, LinkedIn, Pinterest, por e-mail ou copiado. Os celulares usam a própria tela de compartilhamento."
+
+#: build/index.js:6
+#: build/index.js:13
+#: build/view.js:8
+msgid "Page turn sound"
+msgstr "Som de virada de página"
+
+#: build/index.js:6
+msgid "Visitors can mute it from the toolbar."
+msgstr "Os visitantes podem silenciá-lo pela barra de ferramentas."
+
+#: build/index.js:6
+msgid "Watch: first and last page, the page slider and your own contents"
+msgstr "Assista: primeira e última página, o controle deslizante de páginas e o seu próprio sumário"
+
+#: build/index.js:6
+msgid "Page buttons"
+msgstr "Botões de página"
+
+#: build/index.js:6
+msgid "A button on a chosen page, such as a link or a WooCommerce product with its price, is available in Pro."
+msgstr "Um botão em uma página escolhida, como um link ou um produto do WooCommerce com o preço, está disponível no Pro."
+
+#: build/index.js:6
+msgid "Watch page buttons in 45 seconds"
+msgstr "Assista aos botões de página em 45 segundos"
+
+#: build/index.js:6
+msgid "Hotspots"
+msgstr "Áreas interativas"
+
+#: build/index.js:6
+msgid "Clickable areas on your pages, with a link, a video that plays over the book, a sound, or a WooCommerce product and its price, are available in Pro."
+msgstr "Áreas clicáveis nas suas páginas, com um link, um vídeo que toca sobre o livro, um som ou um produto do WooCommerce e o preço, estão disponíveis no Pro."
+
+#: build/index.js:6
+msgid "Watch hotspots in 45 seconds"
+msgstr "Assista às áreas interativas em 45 segundos"
+
+#: build/index.js:6
+msgid "Preview and paywall"
+msgstr "Prévia e paywall"
+
+#: build/index.js:6
+msgid "A preview of the first pages for everyone, and the whole book only for logged-in readers or customers who bought a WooCommerce product, is available in Pro."
+msgstr "Uma prévia das primeiras páginas para todos, e o livro inteiro só para leitores conectados ou clientes que compraram um produto do WooCommerce, está disponível no Pro."
+
+#: build/index.js:6
+msgid "Asking readers for their email after a few pages is available in Pro. The leads are saved on your site."
+msgstr "Pedir o e-mail dos leitores depois de algumas páginas está disponível no Pro. Os leads são salvos no seu site."
+
+#: build/index.js:6
+msgid "Watch lead capture in 45 seconds"
+msgstr "Assista à captura de leads em 45 segundos"
+
+#: build/index.js:6
+msgid "Shelf"
+msgstr "Estante"
+
+#: build/index.js:6
+msgid "Showing many books on one shelf, each opening in a popup, or every book of a category, is available in Pro. The Room style puts the books in a lit bookcase: a click pulls a book out, turns it and opens it."
+msgstr "Mostrar muitos livros em uma estante, cada um abrindo em um pop-up, ou todos os livros de uma categoria, está disponível no Pro. O estilo Sala coloca os livros em uma estante iluminada: um clique puxa um livro, vira e abre."
+
+#: build/index.js:6
+msgid "Watch the shelf in 45 seconds"
+msgstr "Assista à estante em 45 segundos"
+
+#: build/index.js:6
+msgid "Watch the Room style in 45 seconds"
+msgstr "Veja o estilo Sala em 45 segundos"
+
+#: build/index.js:6
+msgid "Protection"
+msgstr "Proteção"
+
+#: build/index.js:6
+msgid "Protecting the PDF (a password, no download button, no right-click, the PDF address kept out of the page) is available in Pro."
+msgstr "Proteger o PDF (uma senha, sem botão de download, sem clique direito, o endereço do PDF fora da página) está disponível no Pro."
+
+#: build/index.js:6
+msgid "Watch protection in 40 seconds"
+msgstr "Assista à proteção em 40 segundos"
+
+#: build/index.js:6
+msgid "Watermark"
+msgstr "Marca d'água"
+
+#: build/index.js:6
+msgid "Your words or logo drawn into every page, with the reader's name or email if you like, is available in Pro."
+msgstr "Suas palavras ou seu logotipo desenhados em cada página, com o nome ou o e-mail do leitor se quiser, está disponível no Pro."
+
+#: build/index.js:6
+msgid "Display"
+msgstr "Exibição"
+
+#: build/index.js:6
+msgid "New"
+msgstr "Novo"
+
+#: build/index.js:6
+msgid "Open in a lightbox"
+msgstr "Abrir em um pop-up"
+
+#: build/index.js:6
+msgid "Off: the book shows on the page. On: only a cover, button or link shows on the page, and a click opens the book in a popup over the page; the book loads only then."
+msgstr "Desativado: o livro aparece na página. Ativado: só uma capa, um botão ou um link aparece na página, e um clique abre o livro em um pop-up sobre a página; o livro só carrega nesse momento."
+
+#: build/index.js:6
+msgid "Title above the book"
+msgstr "Título acima do livro"
+
+#: build/index.js:6
+msgid "Shown above the book, also in full screen. Leave it empty for no title."
+msgstr "Exibido acima do livro, também em tela cheia. Deixe em branco para não ter título."
+
+#: build/index.js:6
+msgid "Open with"
+msgstr "Abrir com"
+
+#: build/index.js:6
+msgid "Any link: nothing shows where the block is; any link to the name below opens the book, such as a menu item, a theme button or a link in your text."
+msgstr "Qualquer link: nada aparece onde o bloco está; qualquer link para o nome abaixo abre o livro, como um item de menu, um botão do tema ou um link no seu texto."
+
+#: build/index.js:6
+msgid "Link name"
+msgstr "Nome do link"
+
+#: build/index.js:6
+msgid "Letters, numbers and dashes. Use it as the link: #name on this page, or the page address followed by #name from anywhere else."
+msgstr "Letras, números e hifens. Use como link: #nome nesta página, ou o endereço da página seguido de #nome de qualquer outro lugar."
+
+#: build/index.js:6
+msgid "Link to:"
+msgstr "Link para:"
+
+#: build/index.js:6
+msgid "Caption"
+msgstr "Legenda"
+
+#: build/index.js:6
+msgid "Text"
+msgstr "Texto"
+
+#: build/index.js:6
+msgid "Shown under the cover. Leave it empty for no caption."
+msgstr "Exibida abaixo da capa. Deixe em branco para não ter legenda."
+
+#: build/index.js:6
+msgid "Leave it empty for \"Read the flipbook\"."
+msgstr "Deixe em branco para usar “Ler o flipbook”."
+
+#: build/index.js:6
+msgid "Cover image"
+msgstr "Imagem da capa"
+
+#: build/index.js:6
+msgid "Without an image the first page is the cover."
+msgstr "Sem imagem, a primeira página é a capa."
+
+#: build/index.js:6
+msgid "Replace image"
+msgstr "Substituir imagem"
+
+#: build/index.js:6
+msgid "Choose image"
+msgstr "Escolher imagem"
+
+#: build/index.js:6
+msgid "Cover width (px)"
+msgstr "Largura da capa (px)"
+
+#: build/index.js:6
+msgid "Narrow columns and phones make the cover smaller."
+msgstr "Colunas estreitas e celulares deixam a capa menor."
+
+#: build/index.js:6
+msgid "Alignment"
+msgstr "Alinhamento"
+
+#: build/index.js:6
+msgid "Popup size"
+msgstr "Tamanho do pop-up"
+
+#: build/index.js:6
+msgid "How much of the window height the book takes in the popup."
+msgstr "Quanto da altura da janela o livro ocupa no pop-up."
+
+#: build/index.js:6
+msgid "Behind the book"
+msgstr "Atrás do livro"
+
+#: build/index.js:6
+msgid "What readers see around the book while it is open: a dark or light screen, or the page itself, blurred."
+msgstr "O que os leitores veem ao redor do livro enquanto ele está aberto: uma tela escura ou clara, ou a própria página, desfocada."
+
+#: build/index.js:6
+msgid "Open in full screen"
+msgstr "Abrir em tela cheia"
+
+#: build/index.js:6
+msgid "The book opens full screen at once; leaving full screen closes it. iPhones have no full screen for web pages, there the popup fills the window."
+msgstr "O livro abre em tela cheia imediatamente; sair da tela cheia o fecha. iPhones não têm tela cheia para páginas da web; neles o pop-up ocupa a janela toda."
+
+#: build/index.js:6
+msgid "Opening the book in a new tab, on a page of its own, is available in Pro."
+msgstr "Abrir o livro em uma nova aba, em uma página própria, está disponível no Pro."
+
+#: build/index.js:6
+msgid "Ask search engines not to follow"
+msgstr "Pedir aos mecanismos de busca para não seguir"
+
+#: build/index.js:6
+msgid "Adds rel=\"nofollow\" to the cover, button or link, which points to the PDF."
+msgstr "Adiciona rel=\"nofollow\" à capa, ao botão ou ao link, que aponta para o PDF."
+
+#: build/index.js:6
+msgid "See the lightbox in action"
+msgstr "Veja o pop-up em ação"
+
+#: build/index.js:6
+msgid "Watch: popup size and background"
+msgstr "Assista: tamanho e fundo do pop-up"
+
+#: build/index.js:6
+msgid "Hardcover puts the pages inside a cover, with the stack of page edges, a shadow at the spine and large arrows beside the book."
+msgstr "Capa dura coloca as páginas dentro de uma capa, com a pilha de bordas das páginas, uma sombra na lombada e setas grandes ao lado do livro."
+
+#: build/index.js:6
+msgid "Side arrows"
+msgstr "Setas laterais"
+
+#: build/index.js:6
+msgid "Large arrows beside the book. On phones they sit over the page edges."
+msgstr "Setas grandes ao lado do livro. Em celulares, elas ficam sobre as bordas das páginas."
+
+#: build/index.js:6
+msgid "See the Hardcover design in action"
+msgstr "Veja o design Capa dura em ação"
+
+#: build/index.js:6
+msgid "Size"
+msgstr "Tamanho"
+
+#: build/index.js:6
+msgid "Fit the width"
+msgstr "Ajustar à largura"
+
+#: build/index.js:6
+msgid "The book is as wide as the column and as tall as its pages need, with no height limit. Good for landscape brochures and small text."
+msgstr "O livro fica tão largo quanto a coluna e tão alto quanto as páginas precisarem, sem limite de altura. Bom para folhetos em paisagem e texto pequeno."
+
+#: build/index.js:6
+msgid "Maximum height (px)"
+msgstr "Altura máxima (px)"
+
+#: build/index.js:6
+msgid "The book keeps the page shape and shrinks to fit smaller screens."
+msgstr "O livro mantém o formato da página e diminui para caber em telas menores."
+
+#: build/index.js:6
+msgid "On tablets and phones"
+msgstr "Em tablets e celulares"
+
+#: build/index.js:6
+msgid "A different maximum height on tablets (under 1025 px wide) and phones (under 600 px). Leave a field empty to keep the height above. The editor's Tablet and Mobile previews show them."
+msgstr "Uma altura máxima diferente em tablets (menos de 1025 px de largura) e celulares (menos de 600 px). Deixe um campo em branco para manter a altura acima. As pré-visualizações Tablet e Dispositivo móvel do editor as mostram."
+
+#: build/index.js:6
+msgid "Tablet (px)"
+msgstr "Tablet (px)"
+
+#: build/index.js:6
+msgid "Phone (px)"
+msgstr "Celular (px)"
+
+#: build/index.js:6
+#: build/index.js:15
+#: build/view.js:10
+msgid "Colors"
+msgstr "Cores"
+
+#: build/index.js:6
+msgid "Dark puts the book on a dark background with light controls. Auto follows the reader's device. A color you set below still wins."
+msgstr "Escuro coloca o livro sobre um fundo escuro com controles claros. Automático segue o dispositivo do leitor. Uma cor definida abaixo continua tendo prioridade."
+
+#: build/index.js:6
+msgid "Toolbar background"
+msgstr "Fundo da barra de ferramentas"
+
+#: build/index.js:6
+msgid "Toolbar icons and text"
+msgstr "Ícones e texto da barra de ferramentas"
+
+#: build/index.js:6
+msgid "Setting the colors, size and toolbar once for every flipbook on the site, and presets that give one book's look to others, are available in Pro."
+msgstr "Definir as cores, o tamanho e a barra de ferramentas uma única vez para todos os flipbooks do site, e predefinições que passam o visual de um livro para outros, estão disponíveis no Pro."
+
+#: build/index.js:6
+msgid "Toolbar style"
+msgstr "Estilo da barra de ferramentas"
+
+#: build/index.js:6
+msgid "The toolbar above the book, floating over it so the book gets more room, or no toolbar at all, is available in Pro."
+msgstr "A barra de ferramentas acima do livro, flutuando sobre ele para o livro ganhar mais espaço, ou sem barra de ferramentas, está disponível no Pro."
+
+#: build/index.js:6
+msgid "Branding"
+msgstr "Marca"
+
+#: build/index.js:6
+msgid "Your logo in the toolbar, linked to your site, and your own picture behind the book are available in Pro."
+msgstr "Seu logotipo na barra de ferramentas, com link para o seu site, e a sua própria imagem atrás do livro estão disponíveis no Pro."
+
+#: build/index.js:6
+msgid "Watch branding in 40 seconds"
+msgstr "Assista à marca em 40 segundos"
+
+#: build/index.js:6
+#: build/view.js:1
+msgid "Untitled"
+msgstr "Sem título"
+
+#: build/index.js:6
+#: build/view.js:1
+msgid "Search in this book"
+msgstr "Pesquisar neste livro"
+
+#: build/index.js:6
+#: build/view.js:1
+msgid "Searching…"
+msgstr "Pesquisando…"
+
+#: build/index.js:7
+#: build/view.js:2
+#, js-format
+msgid "Found on %s page"
+msgid_plural "Found on %s pages"
+msgstr[0] "Encontrado em %s página"
+msgstr[1] "Encontrado em %s páginas"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "No pages found."
+msgstr "Nenhuma página encontrada."
+
+#: build/index.js:7
+#: build/index.js:13
+#: build/view.js:2
+#: build/view.js:8
+msgid "Play"
+msgstr "Reproduzir"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Pause"
+msgstr "Pausar"
+
+#: build/index.js:7
+#: build/index.js:15
+#: build/view.js:2
+#: build/view.js:10
+msgid "Share this page"
+msgstr "Compartilhar esta página"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Copy link"
+msgstr "Copiar link"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Link copied"
+msgstr "Link copiado"
+
+#: build/index.js:7
+#: build/view.js:2
+msgid "Copy this link"
+msgstr "Copie este link"
+
+#. translators: %d: page number
+#: build/index.js:9
+#: build/view.js:4
+#, js-format
+msgid "Page %d"
+msgstr "Página %d"
+
+#. translators: 1: visible page or pages, 2: total pages
+#: build/index.js:10
+#: build/index.js:17
+#: build/view.js:5
+#: build/view.js:12
+#, js-format
+msgid "%1$s / %2$s"
+msgstr "%1$s / %2$s"
+
+#. translators: 1: page number, 2: total pages
+#: build/index.js:11
+#: build/index.js:16
+#: build/view.js:6
+#: build/view.js:11
+#, js-format
+msgid "Page %1$s of %2$s"
+msgstr "Página %1$s de %2$s"
+
+#. translators: %d: page number
+#: build/index.js:13
+#: build/view.js:8
+#, js-format
+msgid "Go to page %d"
+msgstr "Ir para a página %d"
+
+#: build/index.js:13
+#: build/index.js:18
+#: build/view.js:8
+#: build/view.js:13
+msgid "Previous page"
+msgstr "Página anterior"
+
+#: build/index.js:13
+#: build/index.js:18
+#: build/view.js:8
+#: build/view.js:13
+msgid "Next page"
+msgstr "Próxima página"
+
+#: build/index.js:13
+#: build/view.js:8
+msgid "Go to page"
+msgstr "Ir para a página"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "First page"
+msgstr "Primeira página"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "Last page"
+msgstr "Última página"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "Zoom out"
+msgstr "Diminuir zoom"
+
+#: build/index.js:13
+#: build/index.js:17
+#: build/view.js:8
+#: build/view.js:12
+msgid "Zoom in"
+msgstr "Aumentar zoom"
+
+#. translators: 1: page being prepared, 2: number of pages
+#: build/index.js:15
+#: build/view.js:10
+#, js-format
+msgid "Preparing pages %1$d / %2$d"
+msgstr "Preparando páginas %1$d / %2$d"
+
+#: build/index.js:15
+#: build/view.js:10
+msgid "The book could not be printed."
+msgstr "Não foi possível imprimir o livro."
+
+#: build/index.js:15
+#: build/view.js:10
+msgid "Download PDF"
+msgstr "Baixar PDF"
+
+#: build/index.js:15
+#: build/view.js:10
+msgid "Fullscreen"
+msgstr "Tela cheia"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Keyboard shortcuts"
+msgstr "Atalhos de teclado"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Turn the page left"
+msgstr "Virar a página para a esquerda"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Turn the page right"
+msgstr "Virar a página para a direita"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Turn the page"
+msgstr "Virar a página"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Zoom in or out"
+msgstr "Aumentar ou diminuir o zoom"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Close this list"
+msgstr "Fechar esta lista"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Close a panel, the zoom or full screen"
+msgstr "Fechar um painel, o zoom ou a tela cheia"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Show or hide this list"
+msgstr "Mostrar ou esconder esta lista"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Skip the flipbook"
+msgstr "Pular o flipbook"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Sharing works on the published page."
+msgstr "O compartilhamento funciona na página publicada."
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "Book colors"
+msgstr "Cores do livro"
+
+#: build/index.js:17
+#: build/view.js:12
+msgid "High contrast"
+msgstr "Alto contraste"
+
+#. translators: %s: the look the book has now: Book colors, Light, Dark or High contrast
+#: build/index.js:18
+#: build/view.js:13
+#, js-format
+msgid "Colors: %s"
+msgstr "Cores: %s"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Page number"
+msgstr "Número da página"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Tap to read"
+msgstr "Toque para ler"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Press ? for keyboard shortcuts"
+msgstr "Pressione ? para ver os atalhos de teclado"
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "This is a link to a Google Drive folder, not to a PDF. Use the link of the PDF itself (in the folder, open the PDF, then Share and Copy link), or upload the PDF to your Media Library."
+msgstr "Este é um link para uma pasta do Google Drive, não para um PDF. Use o link do próprio PDF (na pasta, abra o PDF e depois Compartilhar e Copiar link) ou envie o PDF para a sua Biblioteca de mídia."
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "Google Drive does not let other websites show its files. Download the PDF from Drive and upload it to your Media Library."
+msgstr "O Google Drive não deixa outros sites exibirem os arquivos dele. Baixe o PDF do Drive e envie-o para a sua Biblioteca de mídia."
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "This PDF is on another website that does not allow it to be shown here. Upload the PDF to your Media Library instead."
+msgstr "Este PDF está em outro site que não permite exibi-lo aqui. Envie o PDF para a sua Biblioteca de mídia."
+
+#: build/index.js:18
+#: build/view.js:13
+msgid "This flipbook could not be loaded."
+msgstr "Não foi possível carregar este flipbook."
+
+#: build/index.js:18
+msgid "Flipbook popup"
+msgstr "Pop-up do flipbook"
+
+#: build/index.js:18
+msgid "Nothing shows here on the page. Any link to this opens the book:"
+msgstr "Nada aparece aqui na página. Qualquer link para isto abre o livro:"
+
+#: build/index.js:18
+msgid "Pick the page images, in reading order."
+msgstr "Escolha as imagens das páginas, na ordem de leitura."
+
+#: build/index.js:18
+msgid "Pick your PDF: upload it, choose it from the Media Library or paste its link."
+msgstr "Escolha seu PDF: envie, escolha da Biblioteca de mídia ou cole o link dele."
+
+#: build/index.js:18
+msgid "Give the flipbook a title, change its look in the sidebar if you like, then click Publish."
+msgstr "Dê um título ao flipbook, mude o visual na barra lateral se quiser e clique em Publicar."
+
+#: build/index.js:18
+msgid "Copy its shortcode from the sidebar's Block tab and paste it in your page: the Classic Editor, an Elementor Shortcode widget or any page builder."
+msgstr "Copie o shortcode na aba Bloco da barra lateral e cole-o na sua página: o Editor Clássico, um widget Shortcode do Elementor ou qualquer construtor de páginas."
+
+#: build/index.js:18
+msgid "Change its look in the sidebar on the right: Classic or Hardcover, on the page or in a popup."
+msgstr "Mude o visual na barra lateral à direita: Clássico ou Capa dura, na página ou em um pop-up."
+
+#: build/index.js:18
+msgid "Click Publish: the flipbook shows on the page."
+msgstr "Clique em Publicar: o flipbook aparece na página."
+
+#: build/index.js:18
+msgid "Your flipbook is ready. Give it a title and click Publish, then copy its shortcode from the sidebar's Block tab."
+msgstr "Seu flipbook está pronto. Dê um título e clique em Publicar; depois copie o shortcode na aba Bloco da barra lateral."
+
+#: build/index.js:18
+msgid "Your flipbook is ready. Change its look in the sidebar on the right, then click Publish."
+msgstr "Seu flipbook está pronto. Mude o visual na barra lateral à direita e clique em Publicar."
+
+#: build/index.js:18
+msgid "New here? Watch the 36-second tutorial"
+msgstr "É novo por aqui? Assista ao tutorial de 36 segundos"
+
+#: build/index.js:18
+msgid "Use images instead"
+msgstr "Usar imagens"
+
+#: build/index.js:18
+msgid "Use a PDF instead"
+msgstr "Usar um PDF"
+
+#: build/index.js:18
+msgid "Replace PDF"
+msgstr "Substituir PDF"
+
+#: build/index.js:18
+msgid "Upload or pick the page images, in reading order."
+msgstr "Envie ou escolha as imagens das páginas, na ordem de leitura."
+
+#: build/index.js:18
+msgid "Upload a PDF, pick one from the Media Library or paste a link."
+msgstr "Envie um PDF, escolha um da Biblioteca de mídia ou cole um link."
+
+#: build/index.js:18
+msgid "Flipbook Popup"
+msgstr "Flipbook em pop-up"
+
+#: build/index.js:18
+msgid "A cover on the page; a click opens the flipbook in a popup."
+msgstr "Uma capa na página; um clique abre o flipbook em um pop-up."
+
+#: build/index.js:18
+msgid "Flipbook Button"
+msgstr "Botão do Flipbook"
+
+#: build/index.js:18
+msgid "A button on the page that opens the flipbook in a popup."
+msgstr "Um botão na página que abre o flipbook em um pop-up."
+
+#: build/index.js:18
+msgid "Flipbook Link"
+msgstr "Link do Flipbook"
+
+#: build/index.js:18
+msgid "A text link on the page that opens the flipbook in a popup."
+msgstr "Um link de texto na página que abre o flipbook em um pop-up."
+
+#: build/block.json
+msgctxt "block title"
+msgid "Flipbook"
+msgstr "Flipbook"
+
+#: build/block.json
+msgctxt "block description"
+msgid "Turn a PDF or a set of images into a page-turning flipbook."
+msgstr "Transforme um PDF ou um conjunto de imagens em um flipbook com virada de página."
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "flipbook"
+msgstr "flipbook"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "pdf"
+msgstr "pdf"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "magazine"
+msgstr "revista"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "catalog"
+msgstr "catálogo"
+
+#: build/block.json
+msgctxt "block keyword"
+msgid "brochure"
+msgstr "folheto"
