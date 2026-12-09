@@ -1,14 +1,15 @@
-# Arabic translation of SoftIcon Flipbook.
 msgid ""
 msgstr ""
 "Project-Id-Version: SoftIcon Flipbook\n"
-"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Report-Msgid-Bugs-To: \n"
 "Last-Translator: SoftIcon\n"
 "Language-Team: SoftIcon\n"
-"Language: ar\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
+"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Language: ar\n"
 "Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));\n"
 "X-Domain: softicon-flipbook\n"
 
@@ -3060,3 +3061,31 @@ msgstr "كتالوج"
 msgctxt "block keyword"
 msgid "brochure"
 msgstr "كتيّب"
+
+#: build/index.js:6
+msgid "Share and embed"
+msgstr "المشاركة والتضمين"
+
+#: build/index.js:6
+msgid "The book's cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro."
+msgstr "غلاف الكتاب صورةً بارزة وفي معاينات روابط فيسبوك وواتساب، والغلاف مع رابطه لرسائلك، والكتاب على مواقع أخرى برمز تضمين، متاحة في Pro."
+
+#: build/dashboard.js:3
+msgid "Missing something? Ask for it"
+msgstr "ينقصك شيء؟ اطلبه"
+
+#: build/dashboard.js:3
+msgid "Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release."
+msgstr "أخبرنا بالميزة التي تحتاجها، أو صوّت لأفكار مستخدمي Flipbook الآخرين. ننفّذ الأفكار الأكثر تصويتًا أولًا، ويمكنك متابعة كل فكرة من المراجعة حتى الإصدار."
+
+#: build/dashboard.js:3
+msgid "Request a feature"
+msgstr "اطلب ميزة"
+
+#: build/dashboard.js:3
+msgid "See the roadmap"
+msgstr "عرض خارطة الطريق"
+
+#: build/dashboard.js:3
+msgid "Have an idea?"
+msgstr "لديك فكرة؟"

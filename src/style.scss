@@ -556,6 +556,22 @@
 		}
 	}
 
+	// the words searched for, marked on the page
+	.alfb_marks {
+		position: absolute;
+		inset: 0;
+		z-index: 1;
+		pointer-events: none;
+
+		span {
+			position: absolute;
+			border-radius: 2px;
+			background: rgba(250, 204, 21, 0.45);
+			box-shadow: 0 0 0 1px rgba(217, 119, 6, 0.6);
+			mix-blend-mode: multiply;
+		}
+	}
+
 	// the PDF's bookmarks, over the book
 	.alfb_contents {
 		position: absolute;

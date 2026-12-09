@@ -96,7 +96,8 @@ class JsonDataFactory {
 	}
 }
 
-// starts loading a PDF; the task's promise gives the document (also used for the lightbox cover)
+// starts loading a PDF; the task's promise gives the document (also used for the lightbox cover). A PDF sent wrong in
+// pieces is read once more as one file.
 export const openDocument = async (url, doc) => {
 	// Google Drive refuses files to other websites in the browser (its download server answers a cross-site
 	// request with 403), so a Drive link fails at once with its own message, see fail()
@@ -107,26 +108,51 @@ export const openDocument = async (url, doc) => {
 	const pdfjs = await import(/* webpackChunkName: "pdfjs" */ 'pdfjs-dist/legacy/build/pdf.mjs');
 	// -p2: the worker carries our patches (webpack.config.js: JPEG 2000 size, colour profiles), so cached older copies are not used
 	pdfjs.GlobalWorkerOptions.workerSrc = base + 'pdf.worker.min.js?ver=' + pdfjs.version + '-p2';
+	const load = whole => getDocument(pdfjs, base, url, doc, whole);
 
-	return pdfjs.getDocument({
-		url,
-		cMapUrl: base + 'cmaps/',
-		cMapPacked: true,
-		standardFontDataUrl: base + 'standard_fonts/',
-		BinaryDataFactory: JsonDataFactory,
-		// JavaScript image decoders instead of WebAssembly
-		useWasm: false,
-		wasmUrl: base + 'decoders/',
-		// load the PDF fonts into the document that holds the canvases (the editor canvas is an iframe)
-		ownerDocument: doc,
-		// big files stream in, only the pages being shown are fetched
-		disableAutoFetch: true,
-		// fonts are drawn without eval() / new Function(), so a PDF can never run code here
-		isEvalSupported: false,
-		// pdf.js warnings (missing system fonts, JS fallbacks) are not useful to site visitors
-		verbosity: pdfjs.VerbosityLevel.ERRORS
+	// the PDF in pieces first; a server or cache that sends a piece wrong ("Bad end offset", a cut file) gets one more
+	// try for the whole file in one piece
+	let task = load(false);
+	const both = {
+		destroy: () => {
+			both.destroyed = true;
+			return task.destroy();
+		}
+	};
+	both.promise = task.promise.catch(error => {
+		if (both.destroyed || !badPieces(error)) {
+			throw error;
+		}
+		task.destroy();
+		task = load(true);
+		return task.promise;
 	});
+	return both;
 };
+
+// a PDF that failed because of how it was sent in pieces, not one that is missing, locked or refused
+const badPieces = error => !['MissingPDFException', 'PasswordException'].includes(error?.name) && !/\b(403|404)\b/.test(String(error?.message)) && /offset|range|\(416\)|invalid pdf|xref|end of file|\beof\b|stream|length/i.test(String(error?.message));
+
+const getDocument = (pdfjs, base, url, doc, whole) => pdfjs.getDocument({
+	url,
+	// the whole file in one request, no ranges or streaming
+	...(whole && { disableRange: true, disableStream: true }),
+	cMapUrl: base + 'cmaps/',
+	cMapPacked: true,
+	standardFontDataUrl: base + 'standard_fonts/',
+	BinaryDataFactory: JsonDataFactory,
+	// JavaScript image decoders instead of WebAssembly
+	useWasm: false,
+	wasmUrl: base + 'decoders/',
+	// load the PDF fonts into the document that holds the canvases (the editor canvas is an iframe)
+	ownerDocument: doc,
+	// big files stream in, only the pages being shown are fetched
+	disableAutoFetch: true,
+	// fonts are drawn without eval() / new Function(), so a PDF can never run code here
+	isEvalSupported: false,
+	// pdf.js warnings (missing system fonts, JS fallbacks) are not useful to site visitors
+	verbosity: pdfjs.VerbosityLevel.ERRORS
+});
 
 // page-flip listens for the mouse moving and letting go on the window its script runs in. The editor's book is in the
 // canvas iframe, whose moves never reach that window, so a drag could not turn the page: they go to the book's window.
@@ -645,6 +671,10 @@ export default class Flipbook {
 			this.pages[index].replaceChildren(canvas);
 			if (this.config.showLinks && !this.editor) {
 				this.addLinks(index);
+			}
+			// the words searched for, marked again on a page drawn anew
+			if (this.search?.marked) {
+				this.search.mark(index);
 			}
 			// add-ons put their own layers on the page again after each draw (alfb:drawn, detail.index and detail.page)
 			this.emit('drawn', { index, page: this.pages[index] });

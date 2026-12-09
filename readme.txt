@@ -4,7 +4,7 @@ Tags: flipbook, pdf flipbook, flip book, pdf viewer, pdf embed
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.1
-Stable tag: 1.11.0
+Stable tag: 1.12.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -12,121 +12,95 @@ Turn any PDF or set of images into a page-turning flipbook with a block editor b
 
 == Description ==
 
-**SoftIcon Flipbook** turns your brochures, magazines, catalogs, menus and ebooks into a realistic page-turning book, right inside the block editor. Add the **Flipbook** block, pick a PDF and you see the finished book in the editor. For the Classic Editor and page builders, every flipbook also has a shortcode.
+**SoftIcon Flipbook** turns brochures, magazines, catalogs, menus and ebooks into a page-turning book in the block editor. Add the **Flipbook** block, pick a PDF and see the finished book while you edit. Every flipbook also has a shortcode for the Classic Editor and page builders.
 
 [Documentation](https://softiconai.com/docs/flipbook/) | [Demo](https://softiconai.com/products/flipbook/) | [Pricing](https://softiconai.com/products/flipbook/pricing/) | [Support](https://wordpress.org/support/plugin/softicon-flipbook/)
 
 https://www.youtube.com/watch?v=5geq69DXoN8
 
-Video tutorials: [what's new in 30 seconds](https://www.youtube.com/watch?v=9o7efHaG-YM&list=PLJEAefIarF4g), [every new option, step by step](https://www.youtube.com/watch?v=A_lgGx9x3Ew&list=PLJEAefIarF4g), [the 30-second promo](https://www.youtube.com/watch?v=Oj9sHOZbb3A&list=PLJEAefIarF4g), [every setting explained](https://www.youtube.com/watch?v=H9IxgIocY68&list=PLJEAefIarF4g), [add a flipbook](https://www.youtube.com/watch?v=KGP_xpi8NGo&list=PLJEAefIarF4g), [the Hardcover design](https://www.youtube.com/watch?v=qqQeZQkX5ms&list=PLJEAefIarF4g) and [reading features](https://www.youtube.com/watch?v=1J7wCaUvugc&list=PLJEAefIarF4g) and [the lightbox](https://www.youtube.com/watch?v=XBJuUV9HpkA&list=PLJEAefIarF4g) and [the shortcode for the Classic Editor and Elementor](https://www.youtube.com/watch?v=slQlR4GTghg&list=PLJEAefIarF4g) and [autoplay](https://www.youtube.com/watch?v=bkuMUupI92Y&list=PLJEAefIarF4g) and [right to left and fullscreen on phones](https://www.youtube.com/watch?v=MzZs4jJInFA&list=PLJEAefIarF4g) and [the plugin in 12 languages](https://www.youtube.com/watch?v=GFwM7UV59NA&list=PLJEAefIarF4g), or watch the [whole playlist](https://www.youtube.com/playlist?list=PLJEAefIarF4g).
+Video tutorials: [what's new](https://www.youtube.com/watch?v=9o7efHaG-YM&list=PLJEAefIarF4g), [every setting explained](https://www.youtube.com/watch?v=H9IxgIocY68&list=PLJEAefIarF4g), [add a flipbook](https://www.youtube.com/watch?v=KGP_xpi8NGo&list=PLJEAefIarF4g), [the shortcode](https://www.youtube.com/watch?v=slQlR4GTghg&list=PLJEAefIarF4g) or the [whole playlist](https://www.youtube.com/playlist?list=PLJEAefIarF4g).
 
 = Why choose SoftIcon Flipbook? =
 
-* **No page limit** – a PDF with 5 pages or 500, or as many page images as you like, in the free version too.
-* **Block first** – upload or pick a PDF in the block and preview the real flipbook while you edit.
-* **Readable on phones** – the book switches to one page at a time on small screens, two-page spreads on wide ones. Or force one layout.
-* **Light on your pages** – the flipbook engine loads only when the book scrolls into view, and pages are drawn as the reader gets near them. In a lightbox the book loads only when a visitor opens it.
-* **Many books on one page** – show each one as a cover, button or link that opens the book in a popup.
-* **PDF or images** – build a book from a PDF, or from images in reading order.
-* **Clear errors** – if a PDF cannot be shown (for example a link to another website that blocks it), the block says why and keeps a link to the file.
+* **No page limit** – 5 pages or 500, in the free version too.
+* **Block first** – preview the real flipbook while you edit.
+* **Readable on phones** – one page on small screens, two-page spreads on wide ones.
+* **Light on your pages** – the book loads only when it scrolls into view or the popup opens.
+* **Many books on one page** – show each as a cover, button or link that opens a popup.
+* **Clear errors** – if a PDF cannot be shown, the block says why and keeps a link to the file.
 
 = Features =
 
-* Lightbox: a cover, button or text link on the page opens the book in a popup over the page, full screen, large or medium, on a dark, light or blurred page
-* Open the popup from any link: a menu item, your theme's button or a link in your text that points to #name, or an address ending in #name; the popup can also open the book straight in full screen
-* Two designs: Classic, or Hardcover book with a cover around the pages, the stack of page edges, a shadow at the spine and large arrows beside the book
-* PDF flipbook from the Media Library or a link
-* Image flipbook from any set of images
-* Auto, always-two-pages or always-one-page layout
-* Hard cover: first and last pages turn on their own
-* Open at any page, jump to a page from the page counter, or link straight to a page with #page=5
-* The page number in the address (#page=5) changes as readers turn the pages, so a copied link opens the same page
-* Page numbers like the printed book: set the pages before page 1, and those pages show as i, ii, iii
-* First and last page buttons, and a page slider to drag to any page
-* Turn the pages like a book, or scroll them in one column (also on phones only)
-* Page turn hint: the corner of the next page lifts once, so new readers see the pages turn
-* Thumbnails of all pages: a click opens that page
-* Links inside the PDF work: web and email links, and page links that turn the book
-* Table of contents from the PDF's bookmarks, or your own list of chapters, also for books made of images
-* Search: type a word, see the pages that have it with a short excerpt, and open one with a click
-* Share menu: Facebook, X, LinkedIn, Pinterest, email and Copy link for the page that is open; phones use their own share sheet (optional)
-* Print: readers print the whole book, one book page on each sheet of paper (optional)
-* Zoom with the toolbar buttons, a pinch on phones or Ctrl + scroll on computers; drag to move around a zoomed page
-* One or two pages: a toolbar button lets readers switch between a single page and the two-page spread
-* Colors for readers: a toolbar button for the book's own colors, dark, light or high contrast, remembered for every book on the site
-* Toolbar with page counter, previous/next, play / pause, thumbnails, zoom, print, download, share, fullscreen and a page-turn sound visitors can mute
-* Keyboard and accessibility: the arrow keys turn the pages, ? lists every shortcut, a skip link for keyboard users, no page animation for readers who ask for less motion, and a toolbar that works with screen readers
-* Fullscreen that fits the book to the screen, with an iPhone fallback
-* Fullscreen on phones: the book shows "Tap to read" and one tap opens it full screen
-* Autoplay: the book turns its own pages every few seconds, holds under the mouse, stops when a reader takes over, and can start again at the end
-* Right to left, for Arabic, Hebrew, Urdu or Persian books: the book opens from the right and the arrows and arrow keys follow
-* Start with the thumbnails or the table of contents, so readers pick a page first
-* A title above the book
-* Maximum height, with its own height for tablets and phones
-* Fit the width: the book takes the full width of its column, as tall as the pages need
-* Light, Dark or Auto theme (dark when the reader's device is), and colors for background, toolbar and icons
-* Wide and full width alignment
-* Flipbooks with a shortcode, such as `[softicon_flipbook id="123"]`, for the Classic Editor, Elementor and other page builders
-* Your language: the Flipbook dashboard, the block's settings and the reader's toolbar, menus and messages come in 12 languages (Spanish, German, French, Portuguese (Brazil), Italian, Japanese, Dutch, Russian, Turkish, Polish, Bengali and Arabic) and follow your site's language ([watch it in a minute](https://www.youtube.com/watch?v=GFwM7UV59NA&list=PLJEAefIarF4g))
+* PDF flipbook from the Media Library or a link, or a book made of images
+* Lightbox: a cover, button or link opens the book in a popup; any #name link or menu item can open it too
+* Two designs: Classic or Hardcover
+* Auto, two-page or one-page layout, and hard covers
+* Open at any page, link to a page with #page=5, and printed page numbers (i, ii, iii)
+* Page slider, first/last page buttons and thumbnails
+* Turn the pages like a book or scroll them in one column
+* Links inside the PDF work
+* Table of contents from the PDF's bookmarks or your own chapters
+* Search with the words marked on the page
+* Share, print, download and zoom (pinch on phones)
+* One or two pages and Colors for readers buttons in the toolbar
+* Keyboard shortcuts, screen reader support and reduced motion
+* Fullscreen, also with one tap on phones
+* Autoplay
+* Right to left books for Arabic, Hebrew, Urdu and Persian
+* Title, maximum height per device, fit the width, wide and full alignment
+* Light, Dark or Auto theme, with your own colors
+* Shortcode, such as `[softicon_flipbook id="123"]`, for the Classic Editor, Elementor and other page builders
+* 12 languages: Spanish, German, French, Portuguese (Brazil), Italian, Japanese, Dutch, Russian, Turkish, Polish, Bengali and Arabic
 
 = SoftIcon Flipbook Pro =
 
-Everything above stays free, with no limits on books or pages. SoftIcon Flipbook Pro is a separate plugin for sites that want more from their books:
+Everything above stays free, with no limits on books or pages. Pro is a separate plugin that adds:
 
-* **Shelf of books** – show many books on a wooden shelf; a click on a cover opens that book in a popup. The Room style puts them in a lit bookcase: a click pulls a book out, turns it and opens it. [Watch the shelf](https://www.youtube.com/watch?v=9UY2KNYzkGk&list=PLJEAefIarF4g) and [the Room style](https://www.youtube.com/watch?v=esGMJ8md4HA&list=PLJEAefIarF4g).
-* **Lead capture** – ask readers for their name and email after the pages you choose. Leads are saved on your site, with CSV download and an email for each new lead. [Watch lead capture](https://www.youtube.com/watch?v=GxbrW_pyAdA&list=PLJEAefIarF4g).
-* **Reading analytics** – opens and downloads per book, the most read pages and a daily chart, with a CSV export and no cookies. [Watch reading analytics](https://www.youtube.com/watch?v=ET4JXhOO-2s&list=PLJEAefIarF4g).
-* **PDF protection** – no download button, no right-click saving, and the PDF address kept out of the page.
-* **Password for a book** – readers type a password to open it; the password is checked on your site and never put in the page. [Watch protection and the password](https://www.youtube.com/watch?v=5UNgRO22s_Q&list=PLJEAefIarF4g).
-* **Page buttons** – a button under the book while a chosen page is open, linking anywhere or to a WooCommerce product with its name and price. [Watch page buttons](https://www.youtube.com/watch?v=fS5RMGkPQXk&list=PLJEAefIarF4g).
-* **Hotspots** – draw clickable areas on any page: a link, or a WooCommerce product that opens a card with its picture, name and price. [Watch hotspots](https://www.youtube.com/watch?v=D7WiNswbHi8&list=PLJEAefIarF4g).
-* **Branding** – your logo in the book's toolbar, with a link, and your own picture behind the book. [Watch branding](https://www.youtube.com/watch?v=iOr2NJ0yaAA&list=PLJEAefIarF4g).
-* **Watermark** – your words or logo drawn into every page, also when printed, with the reader's name or email if you like.
-* **PDF from a custom field** – each post shows the PDF in its own Meta Box or ACF field, so one flipbook in a template, a Query Loop or a shortcode shows every post's book.
-* **Bookmarks** – readers mark pages with one click and find them again in a small list with page pictures, saved in their own browser.
-* **Selectable text** – readers select and copy the words of the PDF.
-* **Site defaults** – set the toolbar, size, colors, branding, watermark and more once for every flipbook, with a live preview; a book can still change any setting for itself.
-* **Preview and paywall** – readers who are not logged in, or have not bought a WooCommerce product, read a short preview, then a card to log in or buy. The whole PDF never reaches them.
-* **Text version for search engines** – the PDF's words under the book, so search engines and screen readers can read it.
-* **PDF for phones** – a lighter copy of the PDF that phones open, so big books load fast on mobile data.
-* **Reader page and QR code** – every book gets a page of its own, and the share menu shows its QR code.
-* **Toolbar style** – the toolbar at the bottom, at the top, or floating over the book.
-* **Resume reading** – a reader who comes back opens the book where they stopped.
-* **Read aloud** – the browser's own voice reads the open pages out loud.
-* **Videos in hotspots** – a YouTube, Vimeo or video file link plays over the page.
-* **Google Analytics events** – opens, pages read, finished books and downloads go to your own Google Analytics.
-* **Switch from another plugin** – once DearFlip, 3D FlipBook, Real3D, Flipa, TNC, PDF Embedder or PDF.js Viewer is turned off, its shortcodes in your posts show as SoftIcon flipbooks.
-* **Presets, export and import** – save a book's settings as a preset for other books, and move the site defaults and presets to another site in one file.
-* **Open in a new tab** – the cover, button or link opens the book on a page of its own in a new tab, also for a book in a post or page.
-* **No toolbar** – a Toolbar style with no buttons at all: readers turn the pages with the large arrows beside the book.
-* **Categories and category shelves** – sort your books into Flipbook → Categories, and a shelf shows every book of a category, newest first or A–Z; a new book joins the shelf by itself.
-* **Elementor widget** – a Flipbook widget in Elementor: pick a book, show it on the page or in a popup, and set its height, first page and theme.
-* **Sound in hotspots** – an MP3 or other audio link plays in a small player over the page, and stops when the page turns.
-* **PDF links as flipbooks** – one switch in Manage → Settings opens every link to a PDF on your site as a flipbook in a popup.
-* **Google Drive PDFs in your Media Library** – paste a Drive share link and the PDF is copied to your Media Library once, so the book loads from your own site.
-* **PDFs from Google Drive and other websites** – a Google Drive link, a Media Library kept on Google Drive by another plugin, or a PDF on a website that does not allow other sites to show it is read through your own site, which keeps a copy for a week. [Watch Google Drive PDFs](https://www.youtube.com/watch?v=VgHloxZaF0w&list=PLJEAefIarF4g).
-* **The book in each reader's language** – add a PDF for each language: readers get the one in their browser's language, a toolbar button switches, and their choice is kept for every book. No translated PDF? A Translate button shows the open pages' words in the reader's language beside the book (Chrome translates them on the reader's own device; other browsers get a Google Translate link). [Watch the book in each reader's language](https://www.youtube.com/watch?v=pznoAE3-JzQ&list=PLJEAefIarF4g).
+* **Shelf and Room** – books on a shelf or in a lit bookcase, with category shelves
+* **Lead capture** – ask for name and email after chosen pages, with CSV download
+* **Reading analytics** – opens, downloads and most read pages, with no cookies, and Google Analytics events
+* **Protection** – hide the download, a password for a book, and a watermark on every page
+* **Preview and paywall** – a short preview, then log in or buy with WooCommerce
+* **Page buttons and hotspots** – links, WooCommerce products, videos and sound on the page
+* **Branding** – your logo in the toolbar and your picture behind the book
+* **PDF from a custom field** – one template shows every post's book (Meta Box or ACF)
+* **Bookmarks, selectable text, resume reading and read aloud**
+* **Site defaults, presets, export and import**
+* **Search engine text, a lighter PDF for phones, reader page and QR code**
+* **Toolbar styles**, including no toolbar
+* **Open in a new tab** and **PDF links as flipbooks**
+* **Elementor widget**
+* **Google Drive PDFs** and PDFs from websites that block other sites
+* **Switch from another plugin** – DearFlip, 3D FlipBook, Real3D and other shortcodes show as SoftIcon flipbooks
+* **Share and embed** – the cover as featured image and link preview, the cover for emails, and an embed code for other websites
+* **The book in each reader's language** – a PDF per language and a Translate button
 
-See [every Pro feature in one minute](https://www.youtube.com/watch?v=LtCj7-J2qXI&list=PLJEAefIarF4g).
+See [every Pro feature in one minute](https://www.youtube.com/watch?v=LtCj7-J2qXI&list=PLJEAefIarF4g). Pro replaces the free plugin when you activate it, and every book keeps working.
 
-Pro replaces the free plugin when you activate it, and every book you made keeps working. Prices and a full comparison are in Flipbook → Pricing in your dashboard.
+**Try Pro without risk:** a free trial from Flipbook → Pricing, no card needed, and a 14-day money-back guarantee. Questions? Email support@softiconai.com.
 
-**Try Pro without risk:** start with a free trial from Flipbook → Pricing, no card needed, and every Pro plan comes with a 14-day money-back guarantee. Any problem or question, before or after you buy, email us at support@softiconai.com. We build SoftIcon Flipbook for the people who use it, and your satisfaction comes first.
+= Our favorite plugins =
+
+* **[SoftIcon Poll](https://wordpress.org/plugins/softicon-poll/)** – ask readers which catalog or topic they want next.
+* **[SoftIcon Document Viewer](https://wordpress.org/plugins/softicon-document-viewer/)** – show Word, Excel, PowerPoint and CSV files on your page.
+* **[SoftIcon Live Chat](https://wordpress.org/plugins/softicon-live-chat/)** – answer customers while they read your catalog.
+* **[SoftIcon Related Posts](https://wordpress.org/plugins/softicon-related-posts/)** – related posts under each article.
+* **[SoftIcon 3D Model Viewer](https://wordpress.org/plugins/softicon-model-viewer/)** – products in 3D and AR.
 
 = Third-party libraries =
 
-* PDF.js 6.4.299 (npm package pdfjs-dist) by Mozilla – [github.com/mozilla/pdf.js](https://github.com/mozilla/pdf.js) – Apache License 2.0. Bundled as build/pdfjs.js and build/pdfjs/pdf.worker.min.js (minified upstream build); license in build/pdfjs/LICENSE.txt.
-  Also from the pdfjs-dist package: the JavaScript builds of the OpenJPEG (BSD-2) and JBIG2 (BSD-3) image decoders in build/pdfjs/decoders, the Foxit (BSD-3) and Liberation (GPLv2 with font exception) standard fonts in build/pdfjs/standard_fonts, and the Adobe CMaps (BSD-3) in build/pdfjs/cmaps, each with its license file. The fonts and CMaps are binary data files; the build stores each one unchanged as a base64 string in a .json file, which the plugin decodes back to the original bytes for pdf.js.
+* PDF.js 6.4.299 (npm package pdfjs-dist) by Mozilla – [github.com/mozilla/pdf.js](https://github.com/mozilla/pdf.js) – Apache License 2.0. Bundled as build/pdfjs.js and build/pdfjs/pdf.worker.min.js; license in build/pdfjs/LICENSE.txt.
+  Also from pdfjs-dist: the OpenJPEG (BSD-2) and JBIG2 (BSD-3) decoders in build/pdfjs/decoders, the Foxit (BSD-3) and Liberation (GPLv2 with font exception) fonts in build/pdfjs/standard_fonts, and the Adobe CMaps (BSD-3) in build/pdfjs/cmaps, each with its license file. The fonts and CMaps are stored unchanged as base64 strings in .json files.
 * StPageFlip 2.0.7 (npm package page-flip) by Nodlik – [github.com/Nodlik/StPageFlip](https://github.com/Nodlik/StPageFlip) – MIT License. License in build/page-flip-LICENSE.txt.
-* Freemius Checkout 1.5.1 (npm package @freemius/checkout) by Freemius – [github.com/Freemius/freemius-checkout-js](https://github.com/Freemius/freemius-checkout-js) – MIT License. Bundled in build/dashboard.js, it opens the Pro checkout window on the Flipbook dashboard when you click Get Pro. License in build/freemius-checkout-LICENSE.txt.
+* Freemius Checkout 1.5.1 (npm package @freemius/checkout) by Freemius – [github.com/Freemius/freemius-checkout-js](https://github.com/Freemius/freemius-checkout-js) – MIT License. Bundled in build/dashboard.js for the Get Pro checkout; license in build/freemius-checkout-LICENSE.txt.
 
-The demo PDFs in assets/demo use the Inter font by Rasmus Andersson – [rsms.me/inter](https://rsms.me/inter/) – SIL Open Font License 1.1, embedded as subsets. Their HTML source is in the plugin's GitHub repository (tools/demo-pdf).
+The demo PDFs in assets/demo use the Inter font by Rasmus Andersson – [rsms.me/inter](https://rsms.me/inter/) – SIL Open Font License 1.1. Their HTML source is in the GitHub repository (tools/demo-pdf).
 
-The unminified source of this plugin is in the src folder, with package.json and webpack.config.js. Build it with `npm install` and `npm run build`; the build copies the pdf.js files from node_modules/pdfjs-dist.
+The unminified source is in the src folder, with package.json and webpack.config.js. Build it with `npm install` and `npm run build`; the build copies the pdf.js files from node_modules/pdfjs-dist.
 
 = Development =
 
-The plugin is developed on GitHub: [github.com/softiconai/softicon-flipbook](https://github.com/softiconai/softicon-flipbook). Bug reports and pull requests are welcome there; for help, use the support forum here on WordPress.org.
+Developed on GitHub: [github.com/softiconai/softicon-flipbook](https://github.com/softiconai/softicon-flipbook). Bug reports and pull requests are welcome; for help, use the support forum.
 
 == Installation ==
 
@@ -221,6 +195,12 @@ Earlier versions included the full Freemius SDK. Since we only need the opt-in, 
 
 If you opted in or skipped with an earlier version, your choice is kept and you are not asked again.
 
+= Where can I share ideas and meet other Flipbook users? =
+
+Join our **[SoftIcon community on Facebook](https://www.facebook.com/profile.php?id=61596264275302)**. You hear about new features first, see how others use their flipbooks, and get tips from our team and from other users. It is the friendliest place to say hello.
+
+Missing a feature? Ask for it on our **[roadmap and ideas board](https://softiconai.com/products/flipbook/roadmap-and-ideas/)**, or from the "Have an idea?" card on the Flipbook dashboard. Upvote the ideas you need: the most wanted ones are built first, and you can follow each one from review to release.
+
 = Which outside services does the plugin use? =
 
 * **Freemius** (wp.freemius.com, api.freemius.com) for the optional opt-in described above, only if you allow it. [Terms](https://freemius.com/terms/), [privacy policy](https://freemius.com/privacy/).
@@ -249,6 +229,12 @@ Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipboo
 9. The Flipbook dashboard with live demos, video tutorials and help.
 
 == Changelog ==
+
+= 1.12.0 =
+* New: a "Have an idea?" card on the Flipbook dashboard. Request a feature, or upvote the ideas of other Flipbook users on our roadmap.
+* New: Search marks the words on the page. After you open a result the words stay marked, until you close the search.
+* Fixed: a PDF that a server or cache sends wrong in parts ("Bad end offset") now opens: the book reads it once more as one file.
+* New: a Share and embed panel shows what Pro adds: the book's cover as the featured image and in link previews, the cover with its link for emails, and the book on other websites.
 
 = 1.11.0 =
 * New: the plugin in 12 languages: Spanish, German, French, Portuguese (Brazil), Italian, Japanese, Dutch, Russian, Turkish, Polish, Bengali and Arabic. The Flipbook dashboard, the block's settings and the reader's toolbar, menus and messages follow your site's language (Settings → General → Site Language). A WordPress.org language pack, when there is one, still comes first.
@@ -408,6 +394,9 @@ Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipboo
 * First release.
 
 == Upgrade Notice ==
+
+= 1.12.0 =
+The words you search for are marked on the page, and PDFs that a server sends wrong in parts now open.
 
 = 1.11.0 =
 SoftIcon Flipbook now speaks 12 languages and follows your site's language, plus short videos in the block. Your flipbooks don't change.

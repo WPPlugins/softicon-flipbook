@@ -1,14 +1,15 @@
-# German translation of SoftIcon Flipbook.
 msgid ""
 msgstr ""
 "Project-Id-Version: SoftIcon Flipbook\n"
-"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Report-Msgid-Bugs-To: \n"
 "Last-Translator: SoftIcon\n"
 "Language-Team: SoftIcon\n"
-"Language: de_DE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
+"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Language: de_DE\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Domain: softicon-flipbook\n"
 
@@ -3036,3 +3037,31 @@ msgstr "katalog"
 msgctxt "block keyword"
 msgid "brochure"
 msgstr "broschüre"
+
+#: build/index.js:6
+msgid "Share and embed"
+msgstr "Teilen und einbetten"
+
+#: build/index.js:6
+msgid "The book's cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro."
+msgstr "Das Cover des Buchs als Beitragsbild und in Link-Vorschauen auf Facebook und WhatsApp, das Cover mit Link für deine E-Mails und das Buch auf anderen Websites per Einbettungscode gibt es in Pro."
+
+#: build/dashboard.js:3
+msgid "Missing something? Ask for it"
+msgstr "Fehlt dir etwas? Wünsch es dir"
+
+#: build/dashboard.js:3
+msgid "Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release."
+msgstr "Sag uns, welche Funktion du brauchst, oder stimme für die Ideen anderer Flipbook-Nutzer. Die Ideen mit den meisten Stimmen bauen wir zuerst, und du verfolgst jede von der Prüfung bis zur Veröffentlichung."
+
+#: build/dashboard.js:3
+msgid "Request a feature"
+msgstr "Funktion wünschen"
+
+#: build/dashboard.js:3
+msgid "See the roadmap"
+msgstr "Zur Roadmap"
+
+#: build/dashboard.js:3
+msgid "Have an idea?"
+msgstr "Hast du eine Idee?"

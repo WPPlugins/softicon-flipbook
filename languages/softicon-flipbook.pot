@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: SoftIcon Flipbook – PDF Flipbook & Magazine Viewer 1.11.0\n"
+"Project-Id-Version: SoftIcon Flipbook – PDF Flipbook & Magazine Viewer 1.12.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/softicon-flipbook\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-30T13:22:10+00:00\n"
+"POT-Creation-Date: 2026-12-08T12:57:19+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: softicon-flipbook\n"
@@ -1088,6 +1088,22 @@ msgid "Details"
 msgstr ""
 
 #: build/dashboard.js:3
+msgid "Missing something? Ask for it"
+msgstr ""
+
+#: build/dashboard.js:3
+msgid "Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release."
+msgstr ""
+
+#: build/dashboard.js:3
+msgid "Request a feature"
+msgstr ""
+
+#: build/dashboard.js:3
+msgid "See the roadmap"
+msgstr ""
+
+#: build/dashboard.js:3
 msgid "Turn any PDF into a book people enjoy reading"
 msgstr ""
 
@@ -1097,6 +1113,10 @@ msgstr ""
 
 #: build/dashboard.js:3
 msgid "Watch the video tutorials"
+msgstr ""
+
+#: build/dashboard.js:3
+msgid "Have an idea?"
 msgstr ""
 
 #: build/dashboard.js:3
@@ -2423,6 +2443,14 @@ msgstr ""
 
 #: build/index.js:6
 msgid "Your words or logo drawn into every page, with the reader's name or email if you like, is available in Pro."
+msgstr ""
+
+#: build/index.js:6
+msgid "Share and embed"
+msgstr ""
+
+#: build/index.js:6
+msgid "The book's cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro."
 msgstr ""
 
 #: build/index.js:6

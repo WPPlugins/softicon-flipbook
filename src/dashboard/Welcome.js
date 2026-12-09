@@ -79,6 +79,20 @@ const More = ({ more }) => {
 	</>;
 };
 
+// Have an idea? The roadmap and ideas board on softiconai.com: readers of this plugin suggest and upvote what comes next
+const IDEAS = 'https://softiconai.com/products/flipbook/roadmap-and-ideas/';
+const Ideas = () => <div className='alfb-card alfb-more alfb-ideas'>
+	<span className='alfb-ideas-icon dashicons dashicons-lightbulb' aria-hidden='true' />
+	<div className='alfb-more-text'>
+		<h3>{__('Missing something? Ask for it', 'softicon-flipbook')}</h3>
+		<p>{__('Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release.', 'softicon-flipbook')}</p>
+	</div>
+	<div className='alfb-more-go'>
+		<a className='alfb-btn alfb-btn-teal' href={IDEAS + '#submit'} target='_blank' rel='noopener noreferrer'>{__('Request a feature', 'softicon-flipbook')}</a>
+		<a href={IDEAS} target='_blank' rel='noopener noreferrer'>{__('See the roadmap', 'softicon-flipbook')} ↗</a>
+	</div>
+</div>;
+
 const Welcome = ({ config, play }) => <>
 	<section className='alfb-hero'>
 		<div>
@@ -100,6 +114,9 @@ const Welcome = ({ config, play }) => <>
 			<span className='dashicons dashicons-video-alt3' aria-hidden='true' />{video.title}
 		</VideoLink>)}
 	</div>
+
+	<h2 className='alfb-title'>{__('Have an idea?', 'softicon-flipbook')}</h2>
+	<Ideas />
 
 	<More more={config.more} />
 </>;

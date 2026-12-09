@@ -405,6 +405,18 @@
 	border-radius: 12px;
 }
 
+.alfb-ideas-icon {
+	flex: none;
+	width: 64px;
+	height: 64px;
+	border-radius: 12px;
+	background: #e6f4f1;
+	color: var(--alfb-teal);
+	font-size: 34px;
+	line-height: 64px;
+	text-align: center;
+}
+
 .alfb-more-text {
 	flex: 1;
 	min-width: 0;

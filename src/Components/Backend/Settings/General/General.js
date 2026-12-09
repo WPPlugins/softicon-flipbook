@@ -218,6 +218,9 @@ const General = ({ attributes, setAttributes, onSelectPdf, onSelectPdfUrl, onSel
 			<Panel id='watermark' title={__('Watermark', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
 				<ProNotice href={editorInfo.pricing} text={__('Your words or logo drawn into every page, with the reader\'s name or email if you like, is available in Pro.', 'softicon-flipbook')} />
 			</Panel>
+			<Panel id='share' title={__('Share and embed', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
+				<ProNotice href={editorInfo.pricing} text={__('The book\'s cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro.', 'softicon-flipbook')} />
+			</Panel>
 		</>}
 	</>;
 };

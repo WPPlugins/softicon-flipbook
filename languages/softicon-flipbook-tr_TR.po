@@ -1,14 +1,15 @@
-# Turkish translation of SoftIcon Flipbook.
 msgid ""
 msgstr ""
 "Project-Id-Version: SoftIcon Flipbook\n"
-"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Report-Msgid-Bugs-To: \n"
 "Last-Translator: SoftIcon\n"
 "Language-Team: SoftIcon\n"
-"Language: tr_TR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
+"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Domain: softicon-flipbook\n"
 
@@ -3036,3 +3037,31 @@ msgstr "katalog"
 msgctxt "block keyword"
 msgid "brochure"
 msgstr "broşür"
+
+#: build/index.js:6
+msgid "Share and embed"
+msgstr "Paylaş ve yerleştir"
+
+#: build/index.js:6
+msgid "The book's cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro."
+msgstr "Kitabın kapağını öne çıkan görsel ve Facebook ile WhatsApp bağlantı önizlemesi yapmak, e-postalarınız için bağlantılı kapak ve yerleştirme koduyla kitabı diğer sitelerde göstermek Pro'da mevcuttur."
+
+#: build/dashboard.js:3
+msgid "Missing something? Ask for it"
+msgstr "Bir şey mi eksik? İsteyin"
+
+#: build/dashboard.js:3
+msgid "Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release."
+msgstr "İhtiyacınız olan özelliği bize anlatın ya da diğer Flipbook kullanıcılarının fikirlerine oy verin. En çok oy alanlar önce yapılır; her birini incelemeden yayına kadar takip edebilirsiniz."
+
+#: build/dashboard.js:3
+msgid "Request a feature"
+msgstr "Özellik iste"
+
+#: build/dashboard.js:3
+msgid "See the roadmap"
+msgstr "Yol haritasını gör"
+
+#: build/dashboard.js:3
+msgid "Have an idea?"
+msgstr "Bir fikriniz mi var?"

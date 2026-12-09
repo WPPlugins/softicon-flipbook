@@ -1,14 +1,15 @@
-# Bengali (Bangladesh) translation of SoftIcon Flipbook.
 msgid ""
 msgstr ""
 "Project-Id-Version: SoftIcon Flipbook\n"
-"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Report-Msgid-Bugs-To: \n"
 "Last-Translator: SoftIcon\n"
 "Language-Team: SoftIcon\n"
-"Language: bn_BD\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
+"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Language: bn_BD\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Domain: softicon-flipbook\n"
 
@@ -3036,3 +3037,31 @@ msgstr "ক্যাটালগ"
 msgctxt "block keyword"
 msgid "brochure"
 msgstr "ব্রোশিওর"
+
+#: build/index.js:6
+msgid "Share and embed"
+msgstr "শেয়ার ও এমবেড"
+
+#: build/index.js:6
+msgid "The book's cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro."
+msgstr "বইয়ের কভারকে featured image আর Facebook ও WhatsApp-এর লিংক প্রিভিউতে দেখানো, ইমেইলের জন্য লিংকসহ কভার, আর এমবেড কোড দিয়ে অন্য ওয়েবসাইটে বই দেখানো Pro-তে পাওয়া যায়।"
+
+#: build/dashboard.js:3
+msgid "Missing something? Ask for it"
+msgstr "কিছু কম মনে হচ্ছে? চেয়ে নিন"
+
+#: build/dashboard.js:3
+msgid "Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release."
+msgstr "আপনার কোন ফিচার দরকার আমাদের জানান, অথবা অন্য Flipbook ব্যবহারকারীদের আইডিয়ায় ভোট দিন। যেগুলোতে সবচেয়ে বেশি ভোট, সেগুলো আগে তৈরি হয়, আর রিভিউ থেকে রিলিজ পর্যন্ত প্রতিটির অগ্রগতি দেখতে পারবেন।"
+
+#: build/dashboard.js:3
+msgid "Request a feature"
+msgstr "ফিচার চেয়ে নিন"
+
+#: build/dashboard.js:3
+msgid "See the roadmap"
+msgstr "রোডম্যাপ দেখুন"
+
+#: build/dashboard.js:3
+msgid "Have an idea?"
+msgstr "কোনো আইডিয়া আছে?"
