@@ -539,6 +539,12 @@
 		inset: 0;
 		z-index: 1;
 		pointer-events: none;
+
+		// Show where the links are: lightly marked all the time, stronger on hover
+		&.alfb_links_shown .alfb_link:not(:hover, :focus-visible) {
+			background: rgba(251, 191, 36, 0.12);
+			box-shadow: inset 0 0 0 1px rgba(217, 119, 6, 0.35);
+		}
 	}
 
 	.alfb_link {

@@ -148,6 +148,10 @@
       "type": "boolean",
       "default": true
     },
+    "markLinks": {
+      "type": "boolean",
+      "default": false
+    },
     "showSearch": {
       "type": "boolean",
       "default": true

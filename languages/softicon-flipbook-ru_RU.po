@@ -1,15 +1,16 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: SoftIcon Flipbook\n"
 "Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
+"PO-Revision-Date: 2026-11-29 14:31+0000\n"
 "Last-Translator: SoftIcon\n"
 "Language-Team: SoftIcon\n"
+"Language: ru_RU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
-"PO-Revision-Date: 2026-11-29 14:31+0000\n"
-"Language: ru_RU\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
 "X-Domain: softicon-flipbook\n"
 
@@ -33,20 +34,11 @@ msgstr "softiconai"
 msgid "https://profiles.wordpress.org/softiconai/"
 msgstr "https://profiles.wordpress.org/softiconai/"
 
-#: build/render.php:24
-#: build/dashboard.js:3
-#: build/index.js:6
-#: build/index.js:18
+#: build/render.php:24 build/dashboard.js:3 build/index.js:6 build/index.js:18
 msgid "Read the flipbook"
 msgstr "Читать флипбук"
 
-#: build/render.php:70
-#: includes/dashboard.php:184
-#: includes/shortcode.php:40
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/index.js:18
-#: build/view.js:13
+#: build/render.php:70 includes/dashboard.php:184 includes/shortcode.php:40 build/dashboard.js:1 build/dashboard.js:3 build/index.js:18 build/view.js:13
 msgid "Flipbook"
 msgstr "Flipbook"
 
@@ -54,10 +46,7 @@ msgstr "Flipbook"
 msgid "Open the PDF"
 msgstr "Открыть PDF"
 
-#: includes/black-friday.php:35
-#: includes/dashboard.php:183
-#: includes/dashboard.php:192
-#: includes/dashboard.php:452
+#: includes/black-friday.php:35 includes/dashboard.php:183 includes/dashboard.php:192 includes/dashboard.php:452
 msgid "SoftIcon Flipbook"
 msgstr "SoftIcon Flipbook"
 
@@ -65,14 +54,11 @@ msgstr "SoftIcon Flipbook"
 msgid "Shelf of books"
 msgstr "Полка с книгами"
 
-#: includes/black-friday.php:39
-#: build/dashboard.js:10
-#: build/index.js:6
+#: includes/black-friday.php:39 build/dashboard.js:10 build/index.js:6
 msgid "Lead capture"
 msgstr "Сбор лидов"
 
-#: includes/black-friday.php:39
-#: build/dashboard.js:10
+#: includes/black-friday.php:39 build/dashboard.js:10
 msgid "Reading analytics"
 msgstr "Аналитика чтения"
 
@@ -118,10 +104,7 @@ msgstr "Скрыть"
 msgid "Overview in one minute"
 msgstr "Обзор за одну минуту"
 
-#: includes/dashboard.php:60
-#: includes/shortcode.php:41
-#: includes/shortcode.php:42
-#: build/dashboard.js:3
+#: includes/dashboard.php:60 includes/shortcode.php:41 includes/shortcode.php:42 build/dashboard.js:3
 msgid "Add a flipbook"
 msgstr "Добавить флипбук"
 
@@ -137,8 +120,7 @@ msgstr "Дизайн твёрдого переплёта"
 msgid "Reading features"
 msgstr "Функции для чтения"
 
-#: includes/dashboard.php:64
-#: build/index.js:6
+#: includes/dashboard.php:64 build/index.js:6
 msgid "What's new: every new option, step by step"
 msgstr "Что нового: каждая новая опция шаг за шагом"
 
@@ -154,8 +136,7 @@ msgstr "Все настройки с пояснениями"
 msgid "Shortcode: the Classic Editor and Elementor"
 msgstr "Шорткод: Классический редактор и Elementor"
 
-#: includes/dashboard.php:68
-#: build/index.js:6
+#: includes/dashboard.php:68 build/index.js:6
 msgid "Autoplay"
 msgstr "Автопролистывание"
 
@@ -219,21 +200,15 @@ msgstr "Pro: свой PDF у каждой записи (Meta Box, ACF)"
 msgid "Pro: bookmarks and selectable text"
 msgstr "Pro: закладки и выделяемый текст"
 
-#: includes/dashboard.php:192
-#: includes/dashboard.php:196
+#: includes/dashboard.php:192 includes/dashboard.php:196
 msgid "Dashboard"
 msgstr "Консоль"
 
-#: includes/dashboard.php:198
-#: includes/dashboard.php:259
+#: includes/dashboard.php:198 includes/dashboard.php:259
 msgid "Free vs Pro"
 msgstr "Free и Pro"
 
-#: includes/dashboard.php:205
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/dashboard.js:8
-#: build/index.js:2
+#: includes/dashboard.php:205 build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/index.js:2
 msgid "Video tutorials"
 msgstr "Видеоуроки"
 
@@ -249,8 +224,7 @@ msgstr "Аналитика"
 msgid "Opens and pages read"
 msgstr "Открытия и прочитанные страницы"
 
-#: includes/dashboard.php:239
-#: build/dashboard.js:9
+#: includes/dashboard.php:239 build/dashboard.js:9
 msgid "Leads"
 msgstr "Лиды"
 
@@ -266,8 +240,7 @@ msgstr "По умолчанию"
 msgid "One look for every book"
 msgstr "Единый вид для всех книг"
 
-#: includes/dashboard.php:241
-#: build/dashboard.js:10
+#: includes/dashboard.php:241 build/dashboard.js:10
 msgid "Settings"
 msgstr "Настройки"
 
@@ -283,13 +256,11 @@ msgstr "Добро пожаловать"
 msgid "Demos"
 msgstr "Демо"
 
-#: includes/dashboard.php:258
-#: build/dashboard.js:8
+#: includes/dashboard.php:258 build/dashboard.js:8
 msgid "Pricing"
 msgstr "Цены"
 
-#: includes/dashboard.php:261
-#: build/index.js:6
+#: includes/dashboard.php:261 build/index.js:6
 msgid "Help"
 msgstr "Справка"
 
@@ -335,10 +306,7 @@ msgstr "Искать флипбуки"
 msgid "Flipbook shortcode: left out %s (a setting the shortcode cannot change, or a value it cannot take). Only people who can edit this flipbook see this note."
 msgstr "Шорткод флипбука: пропущено %s (настройка, которую шорткод не может изменить, или недопустимое значение). Эту заметку видят только те, кто может редактировать этот флипбук."
 
-#: includes/shortcode.php:134
-#: includes/shortcode.php:139
-#: build/dashboard.js:3
-#: build/index.js:6
+#: includes/shortcode.php:134 includes/shortcode.php:139 build/dashboard.js:3 build/index.js:6
 msgid "Shortcode"
 msgstr "Шорткод"
 
@@ -346,15 +314,11 @@ msgstr "Шорткод"
 msgid "Click to copy"
 msgstr "Нажмите, чтобы скопировать"
 
-#: includes/shortcode.php:149
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:6
+#: includes/shortcode.php:149 build/dashboard.js:1 build/dashboard.js:9 build/index.js:6
 msgid "Copied"
 msgstr "Скопировано"
 
-#: vendor/fs-lite/fs-lite.php:74
-#: vendor/fs-lite/fs-lite.php:91
+#: vendor/fs-lite/fs-lite.php:74 vendor/fs-lite/fs-lite.php:91
 msgid "Opt in"
 msgstr "Подписаться"
 
@@ -366,8 +330,7 @@ msgstr "У вас нет прав на это действие."
 msgid "This link has expired. Please opt in again from the Flipbook dashboard."
 msgstr "Срок действия этой ссылки истёк. Подпишитесь ещё раз из консоли Flipbook."
 
-#: vendor/fs-lite/fs-lite.php:494
-#: vendor/fs-lite/fs-lite.php:568
+#: vendor/fs-lite/fs-lite.php:494 vendor/fs-lite/fs-lite.php:568
 msgid "Could not reach Freemius. Please try again."
 msgstr "Не удалось связаться с Freemius. Попробуйте ещё раз."
 
@@ -463,8 +426,7 @@ msgstr "При удалении плагина отправляются толь
 msgid "Skip & Deactivate"
 msgstr "Пропустить и деактивировать"
 
-#: vendor/fs-lite/fs-lite.php:576
-#: build/index.js:2
+#: vendor/fs-lite/fs-lite.php:576 build/index.js:2
 msgid "Cancel"
 msgstr "Отмена"
 
@@ -526,8 +488,7 @@ msgstr "Разрешить и продолжить"
 msgid "Connecting…"
 msgstr "Подключение…"
 
-#: vendor/fs-lite/fs-lite.php:610
-#: vendor/fs-lite/fs-lite.php:648
+#: vendor/fs-lite/fs-lite.php:610 vendor/fs-lite/fs-lite.php:648
 msgid "Could not reach Freemius right now. Please try again later."
 msgstr "Сейчас не удаётся связаться с Freemius. Попробуйте позже."
 
@@ -613,10 +574,7 @@ msgstr "Перейти на Pro"
 msgid "Video tutorial"
 msgstr "Видеоурок"
 
-#: build/dashboard.js:1
-#: build/index.js:17
-#: build/view.js:12
-#: build/view.js:13
+#: build/dashboard.js:1 build/index.js:17 build/view.js:12 build/view.js:13
 msgid "Close"
 msgstr "Закрыть"
 
@@ -624,8 +582,7 @@ msgstr "Закрыть"
 msgid "Dismiss this notice."
 msgstr "Скрыть это уведомление."
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
+#: build/dashboard.js:1 build/dashboard.js:9
 msgid "Enjoying SoftIcon Flipbook?"
 msgstr "Нравится SoftIcon Flipbook?"
 
@@ -633,8 +590,7 @@ msgstr "Нравится SoftIcon Flipbook?"
 msgid "A quick review on WordPress.org helps other people find it, and it means a lot to our small team."
 msgstr "Короткий отзыв на WordPress.org помогает другим найти плагин и очень много значит для нашей небольшой команды."
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
+#: build/dashboard.js:1 build/dashboard.js:9
 msgid "Leave a review"
 msgstr "Оставить отзыв"
 
@@ -650,177 +606,123 @@ msgstr "Я уже оставил отзыв"
 msgid "This is a Pro feature."
 msgstr "Это функция Pro."
 
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/dashboard.js:8
-#: build/dashboard.js:10
-#: build/index.js:6
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/dashboard.js:10 build/index.js:6
 msgid "Pro"
 msgstr "Pro"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "General"
 msgstr "Общие"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Style"
 msgstr "Стиль"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:6
+#: build/dashboard.js:1 build/index.js:2 build/index.js:6
 msgid "Auto"
 msgstr "Авто"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:15
-#: build/index.js:17
-#: build/view.js:10
-#: build/view.js:12
+#: build/dashboard.js:1 build/index.js:2 build/index.js:15 build/index.js:17 build/view.js:10 build/view.js:12
 msgid "Two pages"
 msgstr "Две страницы"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:17
-#: build/view.js:12
+#: build/dashboard.js:1 build/index.js:2 build/index.js:17 build/view.js:12
 msgid "One page"
 msgstr "Одна страница"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "PDF file"
 msgstr "PDF-файл"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Images"
 msgstr "Изображения"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2
 msgid "Classic"
 msgstr "Классический"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/dashboard.js:9
-#: build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:9 build/index.js:2
 msgid "Hardcover"
 msgstr "Твёрдый переплёт"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:6
+#: build/dashboard.js:1 build/index.js:2 build/index.js:6
 msgid "Cover"
 msgstr "Обложка"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Button"
 msgstr "Кнопка"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Text link"
 msgstr "Текстовая ссылка"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Any link"
 msgstr "Любая ссылка"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Turn"
 msgstr "Перелистывание"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Scroll"
 msgstr "Прокрутка"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Scroll on phones"
 msgstr "Прокрутка на телефонах"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Full screen"
 msgstr "Полный экран"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Large"
 msgstr "Большой"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Medium"
 msgstr "Средний"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
-#: build/index.js:6
-#: build/index.js:17
-#: build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
 msgid "Dark"
 msgstr "Тёмная"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
-#: build/index.js:6
-#: build/index.js:17
-#: build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
 msgid "Light"
 msgstr "Светлая"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Blurred"
 msgstr "Размытие"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Left"
 msgstr "Слева"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Center"
 msgstr "По центру"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Right"
 msgstr "Справа"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Get support"
 msgstr "Получить поддержку"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Rate Flipbook"
 msgstr "Оценить Flipbook"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2
 msgid "More plugins"
 msgstr "Другие плагины"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:6
 msgid "Copy"
 msgstr "Копировать"
 
@@ -1296,8 +1198,7 @@ msgstr "Все бесплатные функции"
 msgid "Secure checkout by Freemius. Pro replaces the free plugin and keeps every book you made."
 msgstr "Безопасная оплата через Freemius. Pro заменяет бесплатный плагин и сохраняет все созданные вами книги."
 
-#: build/dashboard.js:8
-#: build/dashboard.js:10
+#: build/dashboard.js:8 build/dashboard.js:10
 msgid "Compare Free and Pro"
 msgstr "Сравнить Free и Pro"
 
@@ -1378,9 +1279,7 @@ msgstr "Плагин"
 msgid "no license"
 msgstr "без лицензии"
 
-#: build/dashboard.js:8
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:8 build/dashboard.js:9 build/index.js:6
 msgid "Theme"
 msgstr "Тема"
 
@@ -1558,9 +1457,7 @@ msgstr "Данные вашего сайта"
 msgid "Paste these into your ticket with the address of the page and what you see. They are only copied, never sent."
 msgstr "Вставьте их в запрос вместе с адресом страницы и описанием того, что вы видите. Они только копируются и никуда не отправляются."
 
-#: build/dashboard.js:9
-#: build/index.js:7
-#: build/view.js:2
+#: build/dashboard.js:9 build/index.js:7 build/view.js:2
 msgid "Email"
 msgstr "Email"
 
@@ -1692,28 +1589,19 @@ msgstr "Панель инструментов на каждой книге"
 msgid "Download"
 msgstr "Скачать"
 
-#: build/dashboard.js:9
-#: build/index.js:13
-#: build/view.js:8
+#: build/dashboard.js:9 build/index.js:13 build/view.js:8
 msgid "Print"
 msgstr "Печать"
 
-#: build/dashboard.js:9
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/dashboard.js:9 build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Thumbnails"
 msgstr "Миниатюры"
 
-#: build/dashboard.js:9
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/dashboard.js:9 build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Search"
 msgstr "Поиск"
 
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:9 build/index.js:6
 msgid "Share"
 msgstr "Поделиться"
 
@@ -1721,13 +1609,11 @@ msgstr "Поделиться"
 msgid "Sound"
 msgstr "Звук"
 
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:9 build/index.js:6
 msgid "Design"
 msgstr "Дизайн"
 
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:9 build/index.js:6
 msgid "Background"
 msgstr "Фон"
 
@@ -1964,8 +1850,7 @@ msgstr "Ссылка на %s"
 msgid "a website"
 msgstr "сайт"
 
-#: build/index.js:3
-#: build/index.js:4
+#: build/index.js:3 build/index.js:4
 msgid "Media Library"
 msgstr "Медиафайлы"
 
@@ -1990,8 +1875,7 @@ msgstr[0] "%d страница"
 msgstr[1] "%d страницы"
 msgstr[2] "%d страниц"
 
-#: build/index.js:4
-#: build/index.js:18
+#: build/index.js:4 build/index.js:18
 msgid "Edit pages"
 msgstr "Изменить страницы"
 
@@ -2005,9 +1889,7 @@ msgstr "Название главы"
 msgid "Title of entry %d"
 msgstr "Заголовок пункта %d"
 
-#: build/index.js:5
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:5 build/index.js:15 build/view.js:10
 msgid "Page"
 msgstr "Страница"
 
@@ -2277,9 +2159,7 @@ msgstr "Полный экран на телефонах"
 msgid "On a phone the book shows \"Tap to read\"; one tap opens it full screen, where the pages are easier to read."
 msgstr "На телефоне книга показывает «Нажмите, чтобы читать»; одно касание открывает её на весь экран, где страницы легче читать."
 
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Table of contents"
 msgstr "Оглавление"
 
@@ -2339,9 +2219,7 @@ msgstr "Поле поиска, которое показывает страни�
 msgid "A link to the page that is open: on Facebook, X, LinkedIn, Pinterest, by email or copied. Phones use their own share sheet."
 msgstr "Ссылка на открытую страницу: в Facebook, X, LinkedIn, Pinterest, по email или скопированная. Телефоны используют своё меню «Поделиться»."
 
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Page turn sound"
 msgstr "Звук перелистывания"
 
@@ -2613,9 +2491,7 @@ msgstr "Планшет (px)"
 msgid "Phone (px)"
 msgstr "Телефон (px)"
 
-#: build/index.js:6
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:6 build/index.js:15 build/view.js:10
 msgid "Colors"
 msgstr "Цвета"
 
@@ -2655,23 +2531,19 @@ msgstr "Ваш логотип на панели инструментов со с
 msgid "Watch branding in 40 seconds"
 msgstr "Смотреть: брендинг за 40 секунд"
 
-#: build/index.js:6
-#: build/view.js:1
+#: build/index.js:6 build/view.js:1
 msgid "Untitled"
 msgstr "Без названия"
 
-#: build/index.js:6
-#: build/view.js:1
+#: build/index.js:6 build/view.js:1
 msgid "Search in this book"
 msgstr "Поиск в этой книге"
 
-#: build/index.js:6
-#: build/view.js:1
+#: build/index.js:6 build/view.js:1
 msgid "Searching…"
 msgstr "Поиск…"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 #, js-format
 msgid "Found on %s page"
 msgid_plural "Found on %s pages"
@@ -2679,245 +2551,183 @@ msgstr[0] "Найдено на %s странице"
 msgstr[1] "Найдено на %s страницах"
 msgstr[2] "Найдено на %s страницах"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "No pages found."
 msgstr "Страницы не найдены."
 
-#: build/index.js:7
-#: build/index.js:13
-#: build/view.js:2
-#: build/view.js:8
+#: build/index.js:7 build/index.js:13 build/view.js:2 build/view.js:8
 msgid "Play"
 msgstr "Воспроизвести"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Pause"
 msgstr "Пауза"
 
-#: build/index.js:7
-#: build/index.js:15
-#: build/view.js:2
-#: build/view.js:10
+#: build/index.js:7 build/index.js:15 build/view.js:2 build/view.js:10
 msgid "Share this page"
 msgstr "Поделиться этой страницей"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Copy link"
 msgstr "Копировать ссылку"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Link copied"
 msgstr "Ссылка скопирована"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Copy this link"
 msgstr "Скопируйте эту ссылку"
 
 #. translators: %d: page number
-#: build/index.js:9
-#: build/view.js:4
+#: build/index.js:9 build/view.js:4
 #, js-format
 msgid "Page %d"
 msgstr "Страница %d"
 
 #. translators: 1: visible page or pages, 2: total pages
-#: build/index.js:10
-#: build/index.js:17
-#: build/view.js:5
-#: build/view.js:12
+#: build/index.js:10 build/index.js:17 build/view.js:5 build/view.js:12
 #, js-format
 msgid "%1$s / %2$s"
 msgstr "%1$s / %2$s"
 
 #. translators: 1: page number, 2: total pages
-#: build/index.js:11
-#: build/index.js:16
-#: build/view.js:6
-#: build/view.js:11
+#: build/index.js:11 build/index.js:16 build/view.js:6 build/view.js:11
 #, js-format
 msgid "Page %1$s of %2$s"
 msgstr "Страница %1$s из %2$s"
 
 #. translators: %d: page number
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:13 build/view.js:8
 #, js-format
 msgid "Go to page %d"
 msgstr "Перейти на страницу %d"
 
-#: build/index.js:13
-#: build/index.js:18
-#: build/view.js:8
-#: build/view.js:13
+#: build/index.js:13 build/index.js:18 build/view.js:8 build/view.js:13
 msgid "Previous page"
 msgstr "Предыдущая страница"
 
-#: build/index.js:13
-#: build/index.js:18
-#: build/view.js:8
-#: build/view.js:13
+#: build/index.js:13 build/index.js:18 build/view.js:8 build/view.js:13
 msgid "Next page"
 msgstr "Следующая страница"
 
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:13 build/view.js:8
 msgid "Go to page"
 msgstr "Перейти на страницу"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "First page"
 msgstr "Первая страница"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "Last page"
 msgstr "Последняя страница"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "Zoom out"
 msgstr "Уменьшить"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "Zoom in"
 msgstr "Увеличить"
 
 #. translators: 1: page being prepared, 2: number of pages
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 #, js-format
 msgid "Preparing pages %1$d / %2$d"
 msgstr "Подготовка страниц %1$d / %2$d"
 
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 msgid "The book could not be printed."
 msgstr "Не удалось распечатать книгу."
 
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 msgid "Download PDF"
 msgstr "Скачать PDF"
 
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 msgid "Fullscreen"
 msgstr "Полный экран"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Keyboard shortcuts"
 msgstr "Горячие клавиши"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Turn the page left"
 msgstr "Перелистнуть страницу влево"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Turn the page right"
 msgstr "Перелистнуть страницу вправо"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Turn the page"
 msgstr "Перелистнуть страницу"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Zoom in or out"
 msgstr "Увеличить или уменьшить"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Close this list"
 msgstr "Закрыть этот список"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Close a panel, the zoom or full screen"
 msgstr "Закрыть панель, масштаб или полноэкранный режим"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Show or hide this list"
 msgstr "Показать или скрыть этот список"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Skip the flipbook"
 msgstr "Пропустить флипбук"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Sharing works on the published page."
 msgstr "Функция «Поделиться» работает на опубликованной странице."
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Book colors"
 msgstr "Цвета книги"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "High contrast"
 msgstr "Высокая контрастность"
 
 #. translators: %s: the look the book has now: Book colors, Light, Dark or High contrast
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 #, js-format
 msgid "Colors: %s"
 msgstr "Цвета: %s"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Page number"
 msgstr "Номер страницы"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Tap to read"
 msgstr "Нажмите, чтобы читать"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Press ? for keyboard shortcuts"
 msgstr "Нажмите ? для просмотра горячих клавиш"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "This is a link to a Google Drive folder, not to a PDF. Use the link of the PDF itself (in the folder, open the PDF, then Share and Copy link), or upload the PDF to your Media Library."
 msgstr "Это ссылка на папку Google Drive, а не на PDF. Используйте ссылку на сам PDF (в папке откройте PDF, затем «Поделиться» и «Копировать ссылку») или загрузите PDF в Медиафайлы."
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Google Drive does not let other websites show its files. Download the PDF from Drive and upload it to your Media Library."
 msgstr "Google Drive не позволяет другим сайтам показывать свои файлы. Скачайте PDF с Drive и загрузите его в Медиафайлы."
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "This PDF is on another website that does not allow it to be shown here. Upload the PDF to your Media Library instead."
 msgstr "Этот PDF находится на другом сайте, который не разрешает показывать его здесь. Загрузите PDF в Медиафайлы."
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "This flipbook could not be loaded."
 msgstr "Не удалось загрузить этот флипбук."
 
@@ -3071,3 +2881,23 @@ msgstr "Смотреть план развития"
 #: build/dashboard.js:3
 msgid "Have an idea?"
 msgstr "Есть идея?"
+
+#: includes/shortcode.php:152
+msgid "Add books from PDFs (Pro)"
+msgstr "Добавить книги из PDF (Pro)"
+
+#: build/index.js:6
+msgid "Show where the links are"
+msgstr "Показывать, где ссылки"
+
+#: build/index.js:6
+msgid "The links are always lightly marked, so readers see what they can click, also on phones. Without this they show when the mouse is over them."
+msgstr "Ссылки всегда слегка подсвечены, чтобы читатели видели, куда можно нажать, и на телефонах тоже. Без этого они появляются при наведении мыши."
+
+#: build/index.js:6
+msgid "Schedule"
+msgstr "Расписание"
+
+#: build/index.js:6
+msgid "Showing the book only from a start date until an end date, with a message before and after and no link to the PDF outside those dates, is available in Pro."
+msgstr "Показ книги только с даты начала до даты окончания, с сообщением до и после и без ссылки на PDF вне этих дат, доступен в Pro."

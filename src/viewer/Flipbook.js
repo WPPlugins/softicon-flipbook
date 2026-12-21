@@ -751,7 +751,8 @@ export default class Flipbook {
 			return;
 		}
 		const layer = this.doc.createElement('div');
-		layer.className = 'alfb_links';
+		// Show where the links are: lightly marked all the time, not only on hover
+		layer.className = 'alfb_links' + (this.config.markLinks ? ' alfb_links_shown' : '');
 		for (const link of links) {
 			const a = this.doc.createElement('a');
 			a.className = 'alfb_link';

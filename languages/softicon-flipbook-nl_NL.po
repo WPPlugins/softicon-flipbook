@@ -1,15 +1,16 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: SoftIcon Flipbook\n"
 "Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
+"PO-Revision-Date: 2026-11-29 14:31+0000\n"
 "Last-Translator: SoftIcon\n"
 "Language-Team: SoftIcon\n"
+"Language: nl_NL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
-"PO-Revision-Date: 2026-11-29 14:31+0000\n"
-"Language: nl_NL\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Domain: softicon-flipbook\n"
 
@@ -33,20 +34,11 @@ msgstr "softiconai"
 msgid "https://profiles.wordpress.org/softiconai/"
 msgstr "https://profiles.wordpress.org/softiconai/"
 
-#: build/render.php:24
-#: build/dashboard.js:3
-#: build/index.js:6
-#: build/index.js:18
+#: build/render.php:24 build/dashboard.js:3 build/index.js:6 build/index.js:18
 msgid "Read the flipbook"
 msgstr "Flipbook lezen"
 
-#: build/render.php:70
-#: includes/dashboard.php:184
-#: includes/shortcode.php:40
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/index.js:18
-#: build/view.js:13
+#: build/render.php:70 includes/dashboard.php:184 includes/shortcode.php:40 build/dashboard.js:1 build/dashboard.js:3 build/index.js:18 build/view.js:13
 msgid "Flipbook"
 msgstr "Flipbook"
 
@@ -54,10 +46,7 @@ msgstr "Flipbook"
 msgid "Open the PDF"
 msgstr "PDF openen"
 
-#: includes/black-friday.php:35
-#: includes/dashboard.php:183
-#: includes/dashboard.php:192
-#: includes/dashboard.php:452
+#: includes/black-friday.php:35 includes/dashboard.php:183 includes/dashboard.php:192 includes/dashboard.php:452
 msgid "SoftIcon Flipbook"
 msgstr "SoftIcon Flipbook"
 
@@ -65,14 +54,11 @@ msgstr "SoftIcon Flipbook"
 msgid "Shelf of books"
 msgstr "Boekenplank"
 
-#: includes/black-friday.php:39
-#: build/dashboard.js:10
-#: build/index.js:6
+#: includes/black-friday.php:39 build/dashboard.js:10 build/index.js:6
 msgid "Lead capture"
 msgstr "Leads verzamelen"
 
-#: includes/black-friday.php:39
-#: build/dashboard.js:10
+#: includes/black-friday.php:39 build/dashboard.js:10
 msgid "Reading analytics"
 msgstr "Leesstatistieken"
 
@@ -118,10 +104,7 @@ msgstr "Negeren"
 msgid "Overview in one minute"
 msgstr "Overzicht in één minuut"
 
-#: includes/dashboard.php:60
-#: includes/shortcode.php:41
-#: includes/shortcode.php:42
-#: build/dashboard.js:3
+#: includes/dashboard.php:60 includes/shortcode.php:41 includes/shortcode.php:42 build/dashboard.js:3
 msgid "Add a flipbook"
 msgstr "Een flipbook toevoegen"
 
@@ -137,8 +120,7 @@ msgstr "Hardcover-ontwerp"
 msgid "Reading features"
 msgstr "Leesfuncties"
 
-#: includes/dashboard.php:64
-#: build/index.js:6
+#: includes/dashboard.php:64 build/index.js:6
 msgid "What's new: every new option, step by step"
 msgstr "Wat is er nieuw: elke nieuwe optie, stap voor stap"
 
@@ -154,8 +136,7 @@ msgstr "Elke instelling uitgelegd"
 msgid "Shortcode: the Classic Editor and Elementor"
 msgstr "Shortcode: de klassieke editor en Elementor"
 
-#: includes/dashboard.php:68
-#: build/index.js:6
+#: includes/dashboard.php:68 build/index.js:6
 msgid "Autoplay"
 msgstr "Automatisch afspelen"
 
@@ -219,21 +200,15 @@ msgstr "Pro: de eigen PDF van elk bericht (Meta Box, ACF)"
 msgid "Pro: bookmarks and selectable text"
 msgstr "Pro: bladwijzers en selecteerbare tekst"
 
-#: includes/dashboard.php:192
-#: includes/dashboard.php:196
+#: includes/dashboard.php:192 includes/dashboard.php:196
 msgid "Dashboard"
 msgstr "Dashboard"
 
-#: includes/dashboard.php:198
-#: includes/dashboard.php:259
+#: includes/dashboard.php:198 includes/dashboard.php:259
 msgid "Free vs Pro"
 msgstr "Gratis vs. Pro"
 
-#: includes/dashboard.php:205
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/dashboard.js:8
-#: build/index.js:2
+#: includes/dashboard.php:205 build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/index.js:2
 msgid "Video tutorials"
 msgstr "Videohandleidingen"
 
@@ -249,8 +224,7 @@ msgstr "Statistieken"
 msgid "Opens and pages read"
 msgstr "Keren geopend en pagina's gelezen"
 
-#: includes/dashboard.php:239
-#: build/dashboard.js:9
+#: includes/dashboard.php:239 build/dashboard.js:9
 msgid "Leads"
 msgstr "Leads"
 
@@ -266,8 +240,7 @@ msgstr "Standaarden"
 msgid "One look for every book"
 msgstr "Eén uiterlijk voor elk boek"
 
-#: includes/dashboard.php:241
-#: build/dashboard.js:10
+#: includes/dashboard.php:241 build/dashboard.js:10
 msgid "Settings"
 msgstr "Instellingen"
 
@@ -283,13 +256,11 @@ msgstr "Welkom"
 msgid "Demos"
 msgstr "Demo's"
 
-#: includes/dashboard.php:258
-#: build/dashboard.js:8
+#: includes/dashboard.php:258 build/dashboard.js:8
 msgid "Pricing"
 msgstr "Prijzen"
 
-#: includes/dashboard.php:261
-#: build/index.js:6
+#: includes/dashboard.php:261 build/index.js:6
 msgid "Help"
 msgstr "Help"
 
@@ -335,10 +306,7 @@ msgstr "Flipbooks zoeken"
 msgid "Flipbook shortcode: left out %s (a setting the shortcode cannot change, or a value it cannot take). Only people who can edit this flipbook see this note."
 msgstr "Flipbook-shortcode: %s weggelaten (een instelling die de shortcode niet kan wijzigen, of een waarde die hij niet kan aannemen). Alleen mensen die dit flipbook kunnen bewerken, zien deze melding."
 
-#: includes/shortcode.php:134
-#: includes/shortcode.php:139
-#: build/dashboard.js:3
-#: build/index.js:6
+#: includes/shortcode.php:134 includes/shortcode.php:139 build/dashboard.js:3 build/index.js:6
 msgid "Shortcode"
 msgstr "Shortcode"
 
@@ -346,15 +314,11 @@ msgstr "Shortcode"
 msgid "Click to copy"
 msgstr "Klik om te kopiëren"
 
-#: includes/shortcode.php:149
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:6
+#: includes/shortcode.php:149 build/dashboard.js:1 build/dashboard.js:9 build/index.js:6
 msgid "Copied"
 msgstr "Gekopieerd"
 
-#: vendor/fs-lite/fs-lite.php:74
-#: vendor/fs-lite/fs-lite.php:91
+#: vendor/fs-lite/fs-lite.php:74 vendor/fs-lite/fs-lite.php:91
 msgid "Opt in"
 msgstr "Aanmelden"
 
@@ -366,8 +330,7 @@ msgstr "Je hebt geen toestemming om dit te doen."
 msgid "This link has expired. Please opt in again from the Flipbook dashboard."
 msgstr "Deze link is verlopen. Meld je opnieuw aan vanuit het Flipbook-dashboard."
 
-#: vendor/fs-lite/fs-lite.php:494
-#: vendor/fs-lite/fs-lite.php:568
+#: vendor/fs-lite/fs-lite.php:494 vendor/fs-lite/fs-lite.php:568
 msgid "Could not reach Freemius. Please try again."
 msgstr "Freemius kon niet worden bereikt. Probeer het opnieuw."
 
@@ -463,8 +426,7 @@ msgstr "Alleen je antwoord en een anonieme site-ID worden verzonden wanneer de p
 msgid "Skip & Deactivate"
 msgstr "Overslaan & deactiveren"
 
-#: vendor/fs-lite/fs-lite.php:576
-#: build/index.js:2
+#: vendor/fs-lite/fs-lite.php:576 build/index.js:2
 msgid "Cancel"
 msgstr "Annuleren"
 
@@ -526,8 +488,7 @@ msgstr "Toestaan & doorgaan"
 msgid "Connecting…"
 msgstr "Verbinden…"
 
-#: vendor/fs-lite/fs-lite.php:610
-#: vendor/fs-lite/fs-lite.php:648
+#: vendor/fs-lite/fs-lite.php:610 vendor/fs-lite/fs-lite.php:648
 msgid "Could not reach Freemius right now. Please try again later."
 msgstr "Freemius kan nu niet worden bereikt. Probeer het later opnieuw."
 
@@ -613,10 +574,7 @@ msgstr "Upgraden naar Pro"
 msgid "Video tutorial"
 msgstr "Videohandleiding"
 
-#: build/dashboard.js:1
-#: build/index.js:17
-#: build/view.js:12
-#: build/view.js:13
+#: build/dashboard.js:1 build/index.js:17 build/view.js:12 build/view.js:13
 msgid "Close"
 msgstr "Sluiten"
 
@@ -624,8 +582,7 @@ msgstr "Sluiten"
 msgid "Dismiss this notice."
 msgstr "Deze melding verbergen."
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
+#: build/dashboard.js:1 build/dashboard.js:9
 msgid "Enjoying SoftIcon Flipbook?"
 msgstr "Geniet je van SoftIcon Flipbook?"
 
@@ -633,8 +590,7 @@ msgstr "Geniet je van SoftIcon Flipbook?"
 msgid "A quick review on WordPress.org helps other people find it, and it means a lot to our small team."
 msgstr "Een korte beoordeling op WordPress.org helpt anderen de plugin te vinden, en het betekent veel voor ons kleine team."
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
+#: build/dashboard.js:1 build/dashboard.js:9
 msgid "Leave a review"
 msgstr "Beoordeling schrijven"
 
@@ -650,177 +606,123 @@ msgstr "Heb ik al gedaan"
 msgid "This is a Pro feature."
 msgstr "Dit is een Pro-functie."
 
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/dashboard.js:8
-#: build/dashboard.js:10
-#: build/index.js:6
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/dashboard.js:10 build/index.js:6
 msgid "Pro"
 msgstr "Pro"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "General"
 msgstr "Algemeen"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Style"
 msgstr "Stijl"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:6
+#: build/dashboard.js:1 build/index.js:2 build/index.js:6
 msgid "Auto"
 msgstr "Automatisch"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:15
-#: build/index.js:17
-#: build/view.js:10
-#: build/view.js:12
+#: build/dashboard.js:1 build/index.js:2 build/index.js:15 build/index.js:17 build/view.js:10 build/view.js:12
 msgid "Two pages"
 msgstr "Twee pagina's"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:17
-#: build/view.js:12
+#: build/dashboard.js:1 build/index.js:2 build/index.js:17 build/view.js:12
 msgid "One page"
 msgstr "Eén pagina"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "PDF file"
 msgstr "PDF-bestand"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Images"
 msgstr "Afbeeldingen"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2
 msgid "Classic"
 msgstr "Klassiek"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/dashboard.js:9
-#: build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:9 build/index.js:2
 msgid "Hardcover"
 msgstr "Hardcover"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:6
+#: build/dashboard.js:1 build/index.js:2 build/index.js:6
 msgid "Cover"
 msgstr "Omslag"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Button"
 msgstr "Knop"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Text link"
 msgstr "Tekstlink"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Any link"
 msgstr "Elke link"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Turn"
 msgstr "Bladeren"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Scroll"
 msgstr "Scrollen"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Scroll on phones"
 msgstr "Scrollen op telefoons"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Full screen"
 msgstr "Volledig scherm"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Large"
 msgstr "Groot"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Medium"
 msgstr "Middel"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
-#: build/index.js:6
-#: build/index.js:17
-#: build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
 msgid "Dark"
 msgstr "Donker"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
-#: build/index.js:6
-#: build/index.js:17
-#: build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
 msgid "Light"
 msgstr "Licht"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Blurred"
 msgstr "Vervaagd"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Left"
 msgstr "Links"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Center"
 msgstr "Midden"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Right"
 msgstr "Rechts"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Get support"
 msgstr "Ondersteuning krijgen"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Rate Flipbook"
 msgstr "Flipbook beoordelen"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2
 msgid "More plugins"
 msgstr "Meer plugins"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:6
 msgid "Copy"
 msgstr "Kopiëren"
 
@@ -1292,8 +1194,7 @@ msgstr "Elke gratis functie"
 msgid "Secure checkout by Freemius. Pro replaces the free plugin and keeps every book you made."
 msgstr "Veilig afrekenen via Freemius. Pro vervangt de gratis plugin en behoudt elk boek dat je hebt gemaakt."
 
-#: build/dashboard.js:8
-#: build/dashboard.js:10
+#: build/dashboard.js:8 build/dashboard.js:10
 msgid "Compare Free and Pro"
 msgstr "Gratis en Pro vergelijken"
 
@@ -1374,9 +1275,7 @@ msgstr "Plugin"
 msgid "no license"
 msgstr "geen licentie"
 
-#: build/dashboard.js:8
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:8 build/dashboard.js:9 build/index.js:6
 msgid "Theme"
 msgstr "Thema"
 
@@ -1554,9 +1453,7 @@ msgstr "Gegevens van je site"
 msgid "Paste these into your ticket with the address of the page and what you see. They are only copied, never sent."
 msgstr "Plak deze in je ticket, met het adres van de pagina en wat je ziet. Ze worden alleen gekopieerd, nooit verzonden."
 
-#: build/dashboard.js:9
-#: build/index.js:7
-#: build/view.js:2
+#: build/dashboard.js:9 build/index.js:7 build/view.js:2
 msgid "Email"
 msgstr "E-mail"
 
@@ -1688,28 +1585,19 @@ msgstr "Werkbalk op elk boek"
 msgid "Download"
 msgstr "Downloaden"
 
-#: build/dashboard.js:9
-#: build/index.js:13
-#: build/view.js:8
+#: build/dashboard.js:9 build/index.js:13 build/view.js:8
 msgid "Print"
 msgstr "Afdrukken"
 
-#: build/dashboard.js:9
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/dashboard.js:9 build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Thumbnails"
 msgstr "Miniaturen"
 
-#: build/dashboard.js:9
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/dashboard.js:9 build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Search"
 msgstr "Zoeken"
 
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:9 build/index.js:6
 msgid "Share"
 msgstr "Delen"
 
@@ -1717,13 +1605,11 @@ msgstr "Delen"
 msgid "Sound"
 msgstr "Geluid"
 
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:9 build/index.js:6
 msgid "Design"
 msgstr "Ontwerp"
 
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:9 build/index.js:6
 msgid "Background"
 msgstr "Achtergrond"
 
@@ -1960,8 +1846,7 @@ msgstr "Link naar %s"
 msgid "a website"
 msgstr "een website"
 
-#: build/index.js:3
-#: build/index.js:4
+#: build/index.js:3 build/index.js:4
 msgid "Media Library"
 msgstr "Mediabibliotheek"
 
@@ -1985,8 +1870,7 @@ msgid_plural "%d pages"
 msgstr[0] "%d pagina"
 msgstr[1] "%d pagina's"
 
-#: build/index.js:4
-#: build/index.js:18
+#: build/index.js:4 build/index.js:18
 msgid "Edit pages"
 msgstr "Pagina's bewerken"
 
@@ -2000,9 +1884,7 @@ msgstr "Hoofdstuktitel"
 msgid "Title of entry %d"
 msgstr "Titel van item %d"
 
-#: build/index.js:5
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:5 build/index.js:15 build/view.js:10
 msgid "Page"
 msgstr "Pagina"
 
@@ -2272,9 +2154,7 @@ msgstr "Volledig scherm op telefoons"
 msgid "On a phone the book shows \"Tap to read\"; one tap opens it full screen, where the pages are easier to read."
 msgstr "Op een telefoon toont het boek “Tik om te lezen”; één tik opent het op volledig scherm, waar de pagina's makkelijker te lezen zijn."
 
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Table of contents"
 msgstr "Inhoudsopgave"
 
@@ -2334,9 +2214,7 @@ msgstr "Een zoekvak dat de pagina's met de woorden toont, een klik opent de pagi
 msgid "A link to the page that is open: on Facebook, X, LinkedIn, Pinterest, by email or copied. Phones use their own share sheet."
 msgstr "Een link naar de geopende pagina: op Facebook, X, LinkedIn, Pinterest, per e-mail of gekopieerd. Telefoons gebruiken hun eigen deelmenu."
 
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Page turn sound"
 msgstr "Geluid bij het omslaan"
 
@@ -2608,9 +2486,7 @@ msgstr "Tablet (px)"
 msgid "Phone (px)"
 msgstr "Telefoon (px)"
 
-#: build/index.js:6
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:6 build/index.js:15 build/view.js:10
 msgid "Colors"
 msgstr "Kleuren"
 
@@ -2650,268 +2526,202 @@ msgstr "Je logo in de werkbalk, gelinkt naar je site, en je eigen afbeelding ach
 msgid "Watch branding in 40 seconds"
 msgstr "Bekijk branding in 40 seconden"
 
-#: build/index.js:6
-#: build/view.js:1
+#: build/index.js:6 build/view.js:1
 msgid "Untitled"
 msgstr "Naamloos"
 
-#: build/index.js:6
-#: build/view.js:1
+#: build/index.js:6 build/view.js:1
 msgid "Search in this book"
 msgstr "Zoeken in dit boek"
 
-#: build/index.js:6
-#: build/view.js:1
+#: build/index.js:6 build/view.js:1
 msgid "Searching…"
 msgstr "Zoeken…"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 #, js-format
 msgid "Found on %s page"
 msgid_plural "Found on %s pages"
 msgstr[0] "Gevonden op %s pagina"
 msgstr[1] "Gevonden op %s pagina's"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "No pages found."
 msgstr "Geen pagina's gevonden."
 
-#: build/index.js:7
-#: build/index.js:13
-#: build/view.js:2
-#: build/view.js:8
+#: build/index.js:7 build/index.js:13 build/view.js:2 build/view.js:8
 msgid "Play"
 msgstr "Afspelen"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Pause"
 msgstr "Pauzeren"
 
-#: build/index.js:7
-#: build/index.js:15
-#: build/view.js:2
-#: build/view.js:10
+#: build/index.js:7 build/index.js:15 build/view.js:2 build/view.js:10
 msgid "Share this page"
 msgstr "Deze pagina delen"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Copy link"
 msgstr "Link kopiëren"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Link copied"
 msgstr "Link gekopieerd"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Copy this link"
 msgstr "Kopieer deze link"
 
 #. translators: %d: page number
-#: build/index.js:9
-#: build/view.js:4
+#: build/index.js:9 build/view.js:4
 #, js-format
 msgid "Page %d"
 msgstr "Pagina %d"
 
 #. translators: 1: visible page or pages, 2: total pages
-#: build/index.js:10
-#: build/index.js:17
-#: build/view.js:5
-#: build/view.js:12
+#: build/index.js:10 build/index.js:17 build/view.js:5 build/view.js:12
 #, js-format
 msgid "%1$s / %2$s"
 msgstr "%1$s / %2$s"
 
 #. translators: 1: page number, 2: total pages
-#: build/index.js:11
-#: build/index.js:16
-#: build/view.js:6
-#: build/view.js:11
+#: build/index.js:11 build/index.js:16 build/view.js:6 build/view.js:11
 #, js-format
 msgid "Page %1$s of %2$s"
 msgstr "Pagina %1$s van %2$s"
 
 #. translators: %d: page number
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:13 build/view.js:8
 #, js-format
 msgid "Go to page %d"
 msgstr "Ga naar pagina %d"
 
-#: build/index.js:13
-#: build/index.js:18
-#: build/view.js:8
-#: build/view.js:13
+#: build/index.js:13 build/index.js:18 build/view.js:8 build/view.js:13
 msgid "Previous page"
 msgstr "Vorige pagina"
 
-#: build/index.js:13
-#: build/index.js:18
-#: build/view.js:8
-#: build/view.js:13
+#: build/index.js:13 build/index.js:18 build/view.js:8 build/view.js:13
 msgid "Next page"
 msgstr "Volgende pagina"
 
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:13 build/view.js:8
 msgid "Go to page"
 msgstr "Ga naar pagina"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "First page"
 msgstr "Eerste pagina"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "Last page"
 msgstr "Laatste pagina"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "Zoom out"
 msgstr "Uitzoomen"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "Zoom in"
 msgstr "Inzoomen"
 
 #. translators: 1: page being prepared, 2: number of pages
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 #, js-format
 msgid "Preparing pages %1$d / %2$d"
 msgstr "Pagina's voorbereiden %1$d / %2$d"
 
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 msgid "The book could not be printed."
 msgstr "Het boek kon niet worden afgedrukt."
 
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 msgid "Download PDF"
 msgstr "PDF downloaden"
 
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 msgid "Fullscreen"
 msgstr "Volledig scherm"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Keyboard shortcuts"
 msgstr "Sneltoetsen"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Turn the page left"
 msgstr "Naar links bladeren"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Turn the page right"
 msgstr "Naar rechts bladeren"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Turn the page"
 msgstr "Bladeren"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Zoom in or out"
 msgstr "In- of uitzoomen"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Close this list"
 msgstr "Deze lijst sluiten"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Close a panel, the zoom or full screen"
 msgstr "Een paneel, de zoom of het volledig scherm sluiten"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Show or hide this list"
 msgstr "Deze lijst tonen of verbergen"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Skip the flipbook"
 msgstr "Flipbook overslaan"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Sharing works on the published page."
 msgstr "Delen werkt op de gepubliceerde pagina."
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Book colors"
 msgstr "Boekkleuren"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "High contrast"
 msgstr "Hoog contrast"
 
 #. translators: %s: the look the book has now: Book colors, Light, Dark or High contrast
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 #, js-format
 msgid "Colors: %s"
 msgstr "Kleuren: %s"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Page number"
 msgstr "Paginanummer"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Tap to read"
 msgstr "Tik om te lezen"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Press ? for keyboard shortcuts"
 msgstr "Druk op ? voor sneltoetsen"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "This is a link to a Google Drive folder, not to a PDF. Use the link of the PDF itself (in the folder, open the PDF, then Share and Copy link), or upload the PDF to your Media Library."
 msgstr "Dit is een link naar een Google Drive-map, niet naar een PDF. Gebruik de link van de PDF zelf (open in de map de PDF, daarna Delen en Link kopiëren), of upload de PDF naar je Mediabibliotheek."
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Google Drive does not let other websites show its files. Download the PDF from Drive and upload it to your Media Library."
 msgstr "Google Drive laat andere websites zijn bestanden niet tonen. Download de PDF uit Drive en upload hem naar je Mediabibliotheek."
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "This PDF is on another website that does not allow it to be shown here. Upload the PDF to your Media Library instead."
 msgstr "Deze PDF staat op een andere website die niet toestaat dat hij hier wordt getoond. Upload de PDF in plaats daarvan naar je Mediabibliotheek."
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "This flipbook could not be loaded."
 msgstr "Dit flipbook kon niet worden geladen."
 
@@ -3065,3 +2875,23 @@ msgstr "Bekijk de roadmap"
 #: build/dashboard.js:3
 msgid "Have an idea?"
 msgstr "Heb je een idee?"
+
+#: includes/shortcode.php:152
+msgid "Add books from PDFs (Pro)"
+msgstr "Boeken toevoegen uit pdf’s (Pro)"
+
+#: build/index.js:6
+msgid "Show where the links are"
+msgstr "Tonen waar de links zijn"
+
+#: build/index.js:6
+msgid "The links are always lightly marked, so readers see what they can click, also on phones. Without this they show when the mouse is over them."
+msgstr "De links zijn altijd licht gemarkeerd, zodat lezers zien waar ze kunnen klikken, ook op telefoons. Zonder dit verschijnen ze pas als de muis erboven is."
+
+#: build/index.js:6
+msgid "Schedule"
+msgstr "Planning"
+
+#: build/index.js:6
+msgid "Showing the book only from a start date until an end date, with a message before and after and no link to the PDF outside those dates, is available in Pro."
+msgstr "Het boek alleen tonen van een startdatum tot een einddatum, met een bericht ervoor en erna en geen link naar de pdf buiten die data, is beschikbaar in Pro."

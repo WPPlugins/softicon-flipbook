@@ -41,6 +41,7 @@
 		"showContents": { "type": "boolean", "default": true },
 		"toc": { "type": "array", "default": [] },
 		"showLinks": { "type": "boolean", "default": true },
+		"markLinks": { "type": "boolean", "default": false },
 		"showSearch": { "type": "boolean", "default": true },
 		"showShare": { "type": "boolean", "default": false },
 		"showSpread": { "type": "boolean", "default": false },

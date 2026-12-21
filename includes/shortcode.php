@@ -147,5 +147,9 @@ class shortcode {
         }
         wp_add_inline_style( 'common', '.column-alfb_shortcode input{width:100%;max-width:260px;font-family:Menlo,Consolas,monospace;font-size:12px;cursor:copy}' );
         wp_add_inline_script( 'common', 'document.addEventListener("click",function(e){var i=e.target.closest&&e.target.closest(".alfb-shortcode");if(!i){return;}i.select();var done=function(){i.title=' . wp_json_encode( __('Copied', 'softicon-flipbook') ) . ';};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(i.value).then(done);}else if(document.execCommand("copy")){done();}});' );
+        // Pro makes a book of each of many PDFs here; without it the button shows Pricing
+        if ( ! dashboard::is_pro() ) {
+            wp_add_inline_script( 'common', 'document.addEventListener("DOMContentLoaded",function(){var a=document.querySelector(".wrap .page-title-action");if(!a){return;}var b=document.createElement("a");b.className="page-title-action";b.href=' . wp_json_encode( dashboard::url( 'pricing' ) ) . ';b.textContent=' . wp_json_encode( __('Add books from PDFs (Pro)', 'softicon-flipbook') ) . ';a.after(b);});' );
+        }
     }
 }

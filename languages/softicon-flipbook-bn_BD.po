@@ -1,15 +1,16 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: SoftIcon Flipbook\n"
 "Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
+"PO-Revision-Date: 2026-11-29 14:31+0000\n"
 "Last-Translator: SoftIcon\n"
 "Language-Team: SoftIcon\n"
+"Language: bn_BD\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
-"PO-Revision-Date: 2026-11-29 14:31+0000\n"
-"Language: bn_BD\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Domain: softicon-flipbook\n"
 
@@ -33,20 +34,11 @@ msgstr "softiconai"
 msgid "https://profiles.wordpress.org/softiconai/"
 msgstr "https://profiles.wordpress.org/softiconai/"
 
-#: build/render.php:24
-#: build/dashboard.js:3
-#: build/index.js:6
-#: build/index.js:18
+#: build/render.php:24 build/dashboard.js:3 build/index.js:6 build/index.js:18
 msgid "Read the flipbook"
 msgstr "ফ্লিপবুকটি পড়ুন"
 
-#: build/render.php:70
-#: includes/dashboard.php:184
-#: includes/shortcode.php:40
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/index.js:18
-#: build/view.js:13
+#: build/render.php:70 includes/dashboard.php:184 includes/shortcode.php:40 build/dashboard.js:1 build/dashboard.js:3 build/index.js:18 build/view.js:13
 msgid "Flipbook"
 msgstr "Flipbook"
 
@@ -54,10 +46,7 @@ msgstr "Flipbook"
 msgid "Open the PDF"
 msgstr "PDF খুলুন"
 
-#: includes/black-friday.php:35
-#: includes/dashboard.php:183
-#: includes/dashboard.php:192
-#: includes/dashboard.php:452
+#: includes/black-friday.php:35 includes/dashboard.php:183 includes/dashboard.php:192 includes/dashboard.php:452
 msgid "SoftIcon Flipbook"
 msgstr "SoftIcon Flipbook"
 
@@ -65,14 +54,11 @@ msgstr "SoftIcon Flipbook"
 msgid "Shelf of books"
 msgstr "বইয়ের তাক"
 
-#: includes/black-friday.php:39
-#: build/dashboard.js:10
-#: build/index.js:6
+#: includes/black-friday.php:39 build/dashboard.js:10 build/index.js:6
 msgid "Lead capture"
 msgstr "লিড সংগ্রহ"
 
-#: includes/black-friday.php:39
-#: build/dashboard.js:10
+#: includes/black-friday.php:39 build/dashboard.js:10
 msgid "Reading analytics"
 msgstr "পড়ার অ্যানালিটিক্স"
 
@@ -118,10 +104,7 @@ msgstr "উপেক্ষা করুন"
 msgid "Overview in one minute"
 msgstr "এক মিনিটে পরিচিতি"
 
-#: includes/dashboard.php:60
-#: includes/shortcode.php:41
-#: includes/shortcode.php:42
-#: build/dashboard.js:3
+#: includes/dashboard.php:60 includes/shortcode.php:41 includes/shortcode.php:42 build/dashboard.js:3
 msgid "Add a flipbook"
 msgstr "ফ্লিপবুক যোগ করুন"
 
@@ -137,8 +120,7 @@ msgstr "হার্ডকভার ডিজাইন"
 msgid "Reading features"
 msgstr "পড়ার সুবিধাসমূহ"
 
-#: includes/dashboard.php:64
-#: build/index.js:6
+#: includes/dashboard.php:64 build/index.js:6
 msgid "What's new: every new option, step by step"
 msgstr "নতুন যা এসেছে: প্রতিটি নতুন অপশন, ধাপে ধাপে"
 
@@ -154,8 +136,7 @@ msgstr "প্রতিটি সেটিং-এর ব্যাখ্যা"
 msgid "Shortcode: the Classic Editor and Elementor"
 msgstr "শর্টকোড: ক্লাসিক এডিটর ও Elementor"
 
-#: includes/dashboard.php:68
-#: build/index.js:6
+#: includes/dashboard.php:68 build/index.js:6
 msgid "Autoplay"
 msgstr "অটোপ্লে"
 
@@ -219,21 +200,15 @@ msgstr "Pro: প্রতিটি পোস্টের নিজস্ব PDF 
 msgid "Pro: bookmarks and selectable text"
 msgstr "Pro: বুকমার্ক ও নির্বাচনযোগ্য লেখা"
 
-#: includes/dashboard.php:192
-#: includes/dashboard.php:196
+#: includes/dashboard.php:192 includes/dashboard.php:196
 msgid "Dashboard"
 msgstr "ড্যাশবোর্ড"
 
-#: includes/dashboard.php:198
-#: includes/dashboard.php:259
+#: includes/dashboard.php:198 includes/dashboard.php:259
 msgid "Free vs Pro"
 msgstr "ফ্রি বনাম Pro"
 
-#: includes/dashboard.php:205
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/dashboard.js:8
-#: build/index.js:2
+#: includes/dashboard.php:205 build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/index.js:2
 msgid "Video tutorials"
 msgstr "ভিডিও টিউটোরিয়াল"
 
@@ -249,8 +224,7 @@ msgstr "অ্যানালিটিক্স"
 msgid "Opens and pages read"
 msgstr "খোলা ও পড়া পাতার সংখ্যা"
 
-#: includes/dashboard.php:239
-#: build/dashboard.js:9
+#: includes/dashboard.php:239 build/dashboard.js:9
 msgid "Leads"
 msgstr "লিড"
 
@@ -266,8 +240,7 @@ msgstr "ডিফল্ট"
 msgid "One look for every book"
 msgstr "সব বইয়ের জন্য একই চেহারা"
 
-#: includes/dashboard.php:241
-#: build/dashboard.js:10
+#: includes/dashboard.php:241 build/dashboard.js:10
 msgid "Settings"
 msgstr "সেটিংস"
 
@@ -283,13 +256,11 @@ msgstr "স্বাগতম"
 msgid "Demos"
 msgstr "ডেমো"
 
-#: includes/dashboard.php:258
-#: build/dashboard.js:8
+#: includes/dashboard.php:258 build/dashboard.js:8
 msgid "Pricing"
 msgstr "মূল্য"
 
-#: includes/dashboard.php:261
-#: build/index.js:6
+#: includes/dashboard.php:261 build/index.js:6
 msgid "Help"
 msgstr "সহায়তা"
 
@@ -335,10 +306,7 @@ msgstr "ফ্লিপবুক খুঁজুন"
 msgid "Flipbook shortcode: left out %s (a setting the shortcode cannot change, or a value it cannot take). Only people who can edit this flipbook see this note."
 msgstr "ফ্লিপবুক শর্টকোড: %s বাদ দেওয়া হয়েছে (এমন সেটিং যা শর্টকোড বদলাতে পারে না, বা এমন মান যা এটি নিতে পারে না)। শুধু যাঁরা এই ফ্লিপবুক সম্পাদনা করতে পারেন তাঁরাই এই নোটটি দেখেন।"
 
-#: includes/shortcode.php:134
-#: includes/shortcode.php:139
-#: build/dashboard.js:3
-#: build/index.js:6
+#: includes/shortcode.php:134 includes/shortcode.php:139 build/dashboard.js:3 build/index.js:6
 msgid "Shortcode"
 msgstr "শর্টকোড"
 
@@ -346,15 +314,11 @@ msgstr "শর্টকোড"
 msgid "Click to copy"
 msgstr "কপি করতে ক্লিক করুন"
 
-#: includes/shortcode.php:149
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:6
+#: includes/shortcode.php:149 build/dashboard.js:1 build/dashboard.js:9 build/index.js:6
 msgid "Copied"
 msgstr "কপি হয়েছে"
 
-#: vendor/fs-lite/fs-lite.php:74
-#: vendor/fs-lite/fs-lite.php:91
+#: vendor/fs-lite/fs-lite.php:74 vendor/fs-lite/fs-lite.php:91
 msgid "Opt in"
 msgstr "অপ্ট ইন"
 
@@ -366,8 +330,7 @@ msgstr "আপনার এটি করার অনুমতি নেই।"
 msgid "This link has expired. Please opt in again from the Flipbook dashboard."
 msgstr "এই লিংকের মেয়াদ শেষ হয়ে গেছে। অনুগ্রহ করে Flipbook ড্যাশবোর্ড থেকে আবার অপ্ট ইন করুন।"
 
-#: vendor/fs-lite/fs-lite.php:494
-#: vendor/fs-lite/fs-lite.php:568
+#: vendor/fs-lite/fs-lite.php:494 vendor/fs-lite/fs-lite.php:568
 msgid "Could not reach Freemius. Please try again."
 msgstr "Freemius-এ পৌঁছানো যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
 
@@ -463,8 +426,7 @@ msgstr "প্লাগইনটি মুছে ফেলা হলে শু�
 msgid "Skip & Deactivate"
 msgstr "এড়িয়ে যান ও নিষ্ক্রিয় করুন"
 
-#: vendor/fs-lite/fs-lite.php:576
-#: build/index.js:2
+#: vendor/fs-lite/fs-lite.php:576 build/index.js:2
 msgid "Cancel"
 msgstr "বাতিল"
 
@@ -526,8 +488,7 @@ msgstr "অনুমতি দিন ও এগিয়ে যান"
 msgid "Connecting…"
 msgstr "সংযোগ করা হচ্ছে…"
 
-#: vendor/fs-lite/fs-lite.php:610
-#: vendor/fs-lite/fs-lite.php:648
+#: vendor/fs-lite/fs-lite.php:610 vendor/fs-lite/fs-lite.php:648
 msgid "Could not reach Freemius right now. Please try again later."
 msgstr "এই মুহূর্তে Freemius-এ পৌঁছানো যাচ্ছে না। অনুগ্রহ করে পরে আবার চেষ্টা করুন।"
 
@@ -613,10 +574,7 @@ msgstr "Pro-তে আপগ্রেড করুন"
 msgid "Video tutorial"
 msgstr "ভিডিও টিউটোরিয়াল"
 
-#: build/dashboard.js:1
-#: build/index.js:17
-#: build/view.js:12
-#: build/view.js:13
+#: build/dashboard.js:1 build/index.js:17 build/view.js:12 build/view.js:13
 msgid "Close"
 msgstr "বন্ধ করুন"
 
@@ -624,8 +582,7 @@ msgstr "বন্ধ করুন"
 msgid "Dismiss this notice."
 msgstr "এই বিজ্ঞপ্তি খারিজ করুন।"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
+#: build/dashboard.js:1 build/dashboard.js:9
 msgid "Enjoying SoftIcon Flipbook?"
 msgstr "SoftIcon Flipbook ভালো লাগছে?"
 
@@ -633,8 +590,7 @@ msgstr "SoftIcon Flipbook ভালো লাগছে?"
 msgid "A quick review on WordPress.org helps other people find it, and it means a lot to our small team."
 msgstr "WordPress.org-এ একটি ছোট রিভিউ অন্যদের এটি খুঁজে পেতে সাহায্য করে, আর আমাদের ছোট দলের কাছে এর মূল্য অনেক।"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
+#: build/dashboard.js:1 build/dashboard.js:9
 msgid "Leave a review"
 msgstr "রিভিউ দিন"
 
@@ -650,177 +606,123 @@ msgstr "আমি আগেই দিয়েছি"
 msgid "This is a Pro feature."
 msgstr "এটি একটি Pro ফিচার।"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/dashboard.js:8
-#: build/dashboard.js:10
-#: build/index.js:6
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/dashboard.js:10 build/index.js:6
 msgid "Pro"
 msgstr "Pro"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "General"
 msgstr "সাধারণ"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Style"
 msgstr "স্টাইল"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:6
+#: build/dashboard.js:1 build/index.js:2 build/index.js:6
 msgid "Auto"
 msgstr "অটো"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:15
-#: build/index.js:17
-#: build/view.js:10
-#: build/view.js:12
+#: build/dashboard.js:1 build/index.js:2 build/index.js:15 build/index.js:17 build/view.js:10 build/view.js:12
 msgid "Two pages"
 msgstr "দুই পাতা"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:17
-#: build/view.js:12
+#: build/dashboard.js:1 build/index.js:2 build/index.js:17 build/view.js:12
 msgid "One page"
 msgstr "এক পাতা"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "PDF file"
 msgstr "PDF ফাইল"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Images"
 msgstr "ছবি"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2
 msgid "Classic"
 msgstr "ক্লাসিক"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:3
-#: build/dashboard.js:9
-#: build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:9 build/index.js:2
 msgid "Hardcover"
 msgstr "হার্ডকভার"
 
-#: build/dashboard.js:1
-#: build/index.js:2
-#: build/index.js:6
+#: build/dashboard.js:1 build/index.js:2 build/index.js:6
 msgid "Cover"
 msgstr "প্রচ্ছদ"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Button"
 msgstr "বাটন"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Text link"
 msgstr "টেক্সট লিংক"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Any link"
 msgstr "যেকোনো লিংক"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Turn"
 msgstr "উল্টানো"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Scroll"
 msgstr "স্ক্রল"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Scroll on phones"
 msgstr "ফোনে স্ক্রল"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Full screen"
 msgstr "ফুল স্ক্রিন"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Large"
 msgstr "বড়"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Medium"
 msgstr "মাঝারি"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
-#: build/index.js:6
-#: build/index.js:17
-#: build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
 msgid "Dark"
 msgstr "ডার্ক"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
-#: build/index.js:6
-#: build/index.js:17
-#: build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
 msgid "Light"
 msgstr "লাইট"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Blurred"
 msgstr "ঝাপসা"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Left"
 msgstr "বাম"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Center"
 msgstr "মাঝে"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Right"
 msgstr "ডান"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Get support"
 msgstr "সহায়তা নিন"
 
-#: build/dashboard.js:1
-#: build/index.js:2
+#: build/dashboard.js:1 build/index.js:2
 msgid "Rate Flipbook"
 msgstr "Flipbook-কে রেটিং দিন"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2
 msgid "More plugins"
 msgstr "আরও প্লাগইন"
 
-#: build/dashboard.js:1
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:6
 msgid "Copy"
 msgstr "কপি"
 
@@ -1292,8 +1194,7 @@ msgstr "সব ফ্রি ফিচার"
 msgid "Secure checkout by Freemius. Pro replaces the free plugin and keeps every book you made."
 msgstr "Freemius-এর মাধ্যমে নিরাপদ চেকআউট। Pro ফ্রি প্লাগইনের জায়গা নেয় এবং আপনার তৈরি প্রতিটি বই রেখে দেয়।"
 
-#: build/dashboard.js:8
-#: build/dashboard.js:10
+#: build/dashboard.js:8 build/dashboard.js:10
 msgid "Compare Free and Pro"
 msgstr "ফ্রি ও Pro তুলনা করুন"
 
@@ -1374,9 +1275,7 @@ msgstr "প্লাগইন"
 msgid "no license"
 msgstr "লাইসেন্স নেই"
 
-#: build/dashboard.js:8
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:8 build/dashboard.js:9 build/index.js:6
 msgid "Theme"
 msgstr "থিম"
 
@@ -1554,9 +1453,7 @@ msgstr "আপনার সাইটের বিবরণ"
 msgid "Paste these into your ticket with the address of the page and what you see. They are only copied, never sent."
 msgstr "পাতার ঠিকানা এবং আপনি কী দেখছেন তার সাথে এগুলো আপনার টিকিটে পেস্ট করুন। এগুলো শুধু কপি হয়, কখনো পাঠানো হয় না।"
 
-#: build/dashboard.js:9
-#: build/index.js:7
-#: build/view.js:2
+#: build/dashboard.js:9 build/index.js:7 build/view.js:2
 msgid "Email"
 msgstr "ইমেইল"
 
@@ -1688,28 +1585,19 @@ msgstr "প্রতিটি বইয়ের টুলবার"
 msgid "Download"
 msgstr "ডাউনলোড"
 
-#: build/dashboard.js:9
-#: build/index.js:13
-#: build/view.js:8
+#: build/dashboard.js:9 build/index.js:13 build/view.js:8
 msgid "Print"
 msgstr "প্রিন্ট"
 
-#: build/dashboard.js:9
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/dashboard.js:9 build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Thumbnails"
 msgstr "থাম্বনেইল"
 
-#: build/dashboard.js:9
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/dashboard.js:9 build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Search"
 msgstr "খুঁজুন"
 
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:9 build/index.js:6
 msgid "Share"
 msgstr "শেয়ার"
 
@@ -1717,13 +1605,11 @@ msgstr "শেয়ার"
 msgid "Sound"
 msgstr "শব্দ"
 
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:9 build/index.js:6
 msgid "Design"
 msgstr "ডিজাইন"
 
-#: build/dashboard.js:9
-#: build/index.js:6
+#: build/dashboard.js:9 build/index.js:6
 msgid "Background"
 msgstr "ব্যাকগ্রাউন্ড"
 
@@ -1960,8 +1846,7 @@ msgstr "%s-এর লিংক"
 msgid "a website"
 msgstr "একটি ওয়েবসাইট"
 
-#: build/index.js:3
-#: build/index.js:4
+#: build/index.js:3 build/index.js:4
 msgid "Media Library"
 msgstr "মিডিয়া লাইব্রেরি"
 
@@ -1985,8 +1870,7 @@ msgid_plural "%d pages"
 msgstr[0] "%d পাতা"
 msgstr[1] "%d পাতা"
 
-#: build/index.js:4
-#: build/index.js:18
+#: build/index.js:4 build/index.js:18
 msgid "Edit pages"
 msgstr "পাতা সম্পাদনা করুন"
 
@@ -2000,9 +1884,7 @@ msgstr "অধ্যায়ের শিরোনাম"
 msgid "Title of entry %d"
 msgstr "এন্ট্রি %d-এর শিরোনাম"
 
-#: build/index.js:5
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:5 build/index.js:15 build/view.js:10
 msgid "Page"
 msgstr "পাতা"
 
@@ -2272,9 +2154,7 @@ msgstr "ফোনে ফুল স্ক্রিন"
 msgid "On a phone the book shows \"Tap to read\"; one tap opens it full screen, where the pages are easier to read."
 msgstr "ফোনে বইটিতে “পড়তে ট্যাপ করুন” দেখায়; একটি ট্যাপে এটি ফুল স্ক্রিনে খোলে, যেখানে পাতাগুলো পড়া সহজ।"
 
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Table of contents"
 msgstr "সূচিপত্র"
 
@@ -2334,9 +2214,7 @@ msgstr "একটি সার্চ বক্স যা শব্দগুল�
 msgid "A link to the page that is open: on Facebook, X, LinkedIn, Pinterest, by email or copied. Phones use their own share sheet."
 msgstr "খোলা পাতার একটি লিংক: Facebook, X, LinkedIn, Pinterest-এ, ইমেইলে বা কপি করে। ফোন তার নিজের শেয়ার শিট ব্যবহার করে।"
 
-#: build/index.js:6
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:6 build/index.js:13 build/view.js:8
 msgid "Page turn sound"
 msgstr "পাতা উল্টানোর শব্দ"
 
@@ -2608,9 +2486,7 @@ msgstr "ট্যাবলেট (px)"
 msgid "Phone (px)"
 msgstr "ফোন (px)"
 
-#: build/index.js:6
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:6 build/index.js:15 build/view.js:10
 msgid "Colors"
 msgstr "রং"
 
@@ -2650,268 +2526,202 @@ msgstr "টুলবারে আপনার সাইটের লিংকস
 msgid "Watch branding in 40 seconds"
 msgstr "40 সেকেন্ডে ব্র্যান্ডিং দেখুন"
 
-#: build/index.js:6
-#: build/view.js:1
+#: build/index.js:6 build/view.js:1
 msgid "Untitled"
 msgstr "শিরোনামহীন"
 
-#: build/index.js:6
-#: build/view.js:1
+#: build/index.js:6 build/view.js:1
 msgid "Search in this book"
 msgstr "এই বইয়ে খুঁজুন"
 
-#: build/index.js:6
-#: build/view.js:1
+#: build/index.js:6 build/view.js:1
 msgid "Searching…"
 msgstr "খোঁজা হচ্ছে…"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 #, js-format
 msgid "Found on %s page"
 msgid_plural "Found on %s pages"
 msgstr[0] "%s পাতায় পাওয়া গেছে"
 msgstr[1] "%s পাতায় পাওয়া গেছে"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "No pages found."
 msgstr "কোনো পাতা পাওয়া যায়নি।"
 
-#: build/index.js:7
-#: build/index.js:13
-#: build/view.js:2
-#: build/view.js:8
+#: build/index.js:7 build/index.js:13 build/view.js:2 build/view.js:8
 msgid "Play"
 msgstr "চালান"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Pause"
 msgstr "বিরতি"
 
-#: build/index.js:7
-#: build/index.js:15
-#: build/view.js:2
-#: build/view.js:10
+#: build/index.js:7 build/index.js:15 build/view.js:2 build/view.js:10
 msgid "Share this page"
 msgstr "এই পাতাটি শেয়ার করুন"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Copy link"
 msgstr "লিংক কপি করুন"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Link copied"
 msgstr "লিংক কপি হয়েছে"
 
-#: build/index.js:7
-#: build/view.js:2
+#: build/index.js:7 build/view.js:2
 msgid "Copy this link"
 msgstr "এই লিংকটি কপি করুন"
 
 #. translators: %d: page number
-#: build/index.js:9
-#: build/view.js:4
+#: build/index.js:9 build/view.js:4
 #, js-format
 msgid "Page %d"
 msgstr "পাতা %d"
 
 #. translators: 1: visible page or pages, 2: total pages
-#: build/index.js:10
-#: build/index.js:17
-#: build/view.js:5
-#: build/view.js:12
+#: build/index.js:10 build/index.js:17 build/view.js:5 build/view.js:12
 #, js-format
 msgid "%1$s / %2$s"
 msgstr "%1$s / %2$s"
 
 #. translators: 1: page number, 2: total pages
-#: build/index.js:11
-#: build/index.js:16
-#: build/view.js:6
-#: build/view.js:11
+#: build/index.js:11 build/index.js:16 build/view.js:6 build/view.js:11
 #, js-format
 msgid "Page %1$s of %2$s"
 msgstr "পাতা %1$s, মোট %2$s"
 
 #. translators: %d: page number
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:13 build/view.js:8
 #, js-format
 msgid "Go to page %d"
 msgstr "পাতা %d-এ যান"
 
-#: build/index.js:13
-#: build/index.js:18
-#: build/view.js:8
-#: build/view.js:13
+#: build/index.js:13 build/index.js:18 build/view.js:8 build/view.js:13
 msgid "Previous page"
 msgstr "আগের পাতা"
 
-#: build/index.js:13
-#: build/index.js:18
-#: build/view.js:8
-#: build/view.js:13
+#: build/index.js:13 build/index.js:18 build/view.js:8 build/view.js:13
 msgid "Next page"
 msgstr "পরের পাতা"
 
-#: build/index.js:13
-#: build/view.js:8
+#: build/index.js:13 build/view.js:8
 msgid "Go to page"
 msgstr "পাতায় যান"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "First page"
 msgstr "প্রথম পাতা"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "Last page"
 msgstr "শেষ পাতা"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "Zoom out"
 msgstr "ছোট করুন"
 
-#: build/index.js:13
-#: build/index.js:17
-#: build/view.js:8
-#: build/view.js:12
+#: build/index.js:13 build/index.js:17 build/view.js:8 build/view.js:12
 msgid "Zoom in"
 msgstr "বড় করুন"
 
 #. translators: 1: page being prepared, 2: number of pages
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 #, js-format
 msgid "Preparing pages %1$d / %2$d"
 msgstr "পাতা প্রস্তুত হচ্ছে %1$d / %2$d"
 
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 msgid "The book could not be printed."
 msgstr "বইটি প্রিন্ট করা যায়নি।"
 
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 msgid "Download PDF"
 msgstr "PDF ডাউনলোড করুন"
 
-#: build/index.js:15
-#: build/view.js:10
+#: build/index.js:15 build/view.js:10
 msgid "Fullscreen"
 msgstr "ফুল স্ক্রিন"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Keyboard shortcuts"
 msgstr "কিবোর্ড শর্টকাট"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Turn the page left"
 msgstr "পাতা বাঁ দিকে উল্টান"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Turn the page right"
 msgstr "পাতা ডান দিকে উল্টান"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Turn the page"
 msgstr "পাতা উল্টান"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Zoom in or out"
 msgstr "জুম ইন বা আউট করুন"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Close this list"
 msgstr "এই তালিকা বন্ধ করুন"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Close a panel, the zoom or full screen"
 msgstr "একটি প্যানেল, জুম বা ফুল স্ক্রিন বন্ধ করুন"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Show or hide this list"
 msgstr "এই তালিকা দেখান বা লুকান"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Skip the flipbook"
 msgstr "ফ্লিপবুক এড়িয়ে যান"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Sharing works on the published page."
 msgstr "শেয়ার করা প্রকাশিত পাতায় কাজ করে।"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "Book colors"
 msgstr "বইয়ের রং"
 
-#: build/index.js:17
-#: build/view.js:12
+#: build/index.js:17 build/view.js:12
 msgid "High contrast"
 msgstr "হাই কনট্রাস্ট"
 
 #. translators: %s: the look the book has now: Book colors, Light, Dark or High contrast
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 #, js-format
 msgid "Colors: %s"
 msgstr "রং: %s"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Page number"
 msgstr "পাতা নম্বর"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Tap to read"
 msgstr "পড়তে ট্যাপ করুন"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Press ? for keyboard shortcuts"
 msgstr "কিবোর্ড শর্টকাটের জন্য ? চাপুন"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "This is a link to a Google Drive folder, not to a PDF. Use the link of the PDF itself (in the folder, open the PDF, then Share and Copy link), or upload the PDF to your Media Library."
 msgstr "এটি একটি Google Drive ফোল্ডারের লিংক, PDF-এর নয়। PDF-টির নিজের লিংক ব্যবহার করুন (ফোল্ডারে PDF-টি খুলুন, তারপর “শেয়ার করুন” ও “লিংক কপি করুন”), অথবা PDF-টি আপনার মিডিয়া লাইব্রেরিতে আপলোড করুন।"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "Google Drive does not let other websites show its files. Download the PDF from Drive and upload it to your Media Library."
 msgstr "Google Drive অন্য ওয়েবসাইটকে তার ফাইল দেখাতে দেয় না। Drive থেকে PDF-টি ডাউনলোড করে আপনার মিডিয়া লাইব্রেরিতে আপলোড করুন।"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "This PDF is on another website that does not allow it to be shown here. Upload the PDF to your Media Library instead."
 msgstr "এই PDF-টি এমন একটি ওয়েবসাইটে আছে যা এটিকে এখানে দেখাতে দেয় না। এর বদলে PDF-টি আপনার মিডিয়া লাইব্রেরিতে আপলোড করুন।"
 
-#: build/index.js:18
-#: build/view.js:13
+#: build/index.js:18 build/view.js:13
 msgid "This flipbook could not be loaded."
 msgstr "এই ফ্লিপবুকটি লোড করা যায়নি।"
 
@@ -3065,3 +2875,23 @@ msgstr "রোডম্যাপ দেখুন"
 #: build/dashboard.js:3
 msgid "Have an idea?"
 msgstr "কোনো আইডিয়া আছে?"
+
+#: includes/shortcode.php:152
+msgid "Add books from PDFs (Pro)"
+msgstr "PDF থেকে বই যোগ করুন (Pro)"
+
+#: build/index.js:6
+msgid "Show where the links are"
+msgstr "লিংক কোথায় আছে দেখান"
+
+#: build/index.js:6
+msgid "The links are always lightly marked, so readers see what they can click, also on phones. Without this they show when the mouse is over them."
+msgstr "লিংকগুলো সবসময় হালকা করে চিহ্নিত থাকে, তাই পাঠকেরা ফোনেও দেখতে পান কোথায় ক্লিক করা যায়। এটি বন্ধ থাকলে মাউস ওপরে নিলে তবেই দেখা যায়।"
+
+#: build/index.js:6
+msgid "Schedule"
+msgstr "সময়সূচি"
+
+#: build/index.js:6
+msgid "Showing the book only from a start date until an end date, with a message before and after and no link to the PDF outside those dates, is available in Pro."
+msgstr "বইটি শুধু শুরুর তারিখ থেকে শেষের তারিখ পর্যন্ত দেখানো, আগে ও পরে বার্তা দিয়ে এবং সেই সময়ের বাইরে PDF-এর কোনো লিংক ছাড়া, Pro-তে পাওয়া যায়।"

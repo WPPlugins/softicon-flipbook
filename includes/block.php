@@ -189,6 +189,7 @@ class block {
             'showContents'   => ! isset( $attributes['showContents'] ) || (bool) $attributes['showContents'],
             'toc'            => self::toc( $attributes ),
             'showLinks'      => ! isset( $attributes['showLinks'] ) || (bool) $attributes['showLinks'],
+            'markLinks'      => ! empty( $attributes['markLinks'] ),
             'showSearch'     => ! isset( $attributes['showSearch'] ) || (bool) $attributes['showSearch'],
             'showShare'      => ! empty( $attributes['showShare'] ),
             'flipSound'      => ! isset( $attributes['flipSound'] ) || (bool) $attributes['flipSound'],

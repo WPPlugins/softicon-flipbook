@@ -2,9 +2,9 @@
 Contributors: softiconai
 Tags: flipbook, pdf flipbook, flip book, pdf viewer, pdf embed
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.1
-Stable tag: 1.12.0
+Stable tag: 1.13.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -38,7 +38,7 @@ Video tutorials: [what's new](https://www.youtube.com/watch?v=9o7efHaG-YM&list=P
 * Open at any page, link to a page with #page=5, and printed page numbers (i, ii, iii)
 * Page slider, first/last page buttons and thumbnails
 * Turn the pages like a book or scroll them in one column
-* Links inside the PDF work
+* Links inside the PDF work, and can be marked softly so readers on phones see what to tap
 * Table of contents from the PDF's bookmarks or your own chapters
 * Search with the words marked on the page
 * Share, print, download and zoom (pinch on phones)
@@ -74,6 +74,9 @@ Everything above stays free, with no limits on books or pages. Pro is a separate
 * **Switch from another plugin** – DearFlip, 3D FlipBook, Real3D and other shortcodes show as SoftIcon flipbooks
 * **Share and embed** – the cover as featured image and link preview, the cover for emails, and an embed code for other websites
 * **The book in each reader's language** – a PDF per language and a Translate button
+* **Many books at once** – up to 50 PDFs become books, with covers, in one go
+* **Schedule** – a book shows only between a start and an end date
+* **Presets for categories** and **replace the PDF** keeping the book's link and statistics
 
 See [every Pro feature in one minute](https://www.youtube.com/watch?v=LtCj7-J2qXI&list=PLJEAefIarF4g). Pro replaces the free plugin when you activate it, and every book keeps working.
 
@@ -229,6 +232,11 @@ Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipboo
 9. The Flipbook dashboard with live demos, video tutorials and help.
 
 == Changelog ==
+
+= 1.13.0 =
+* New: Show where the links are. The links in the PDF are marked softly, so readers on phones see what they can tap. Under Links in the PDF.
+* New: a Schedule panel shows what Pro adds: the book only from a start date until an end date, with a message before and after.
+* New: All Flipbooks shows what Pro adds: Add books from PDFs makes up to 50 books at once.
 
 = 1.12.0 =
 * New: a "Have an idea?" card on the Flipbook dashboard. Request a feature, or upvote the ideas of other Flipbook users on our roadmap.
@@ -394,6 +402,9 @@ Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipboo
 * First release.
 
 == Upgrade Notice ==
+
+= 1.13.0 =
+The links in your PDF can be marked softly, so readers on phones see what they can tap.
 
 = 1.12.0 =
 The words you search for are marked on the page, and PDFs that a server sends wrong in parts now open.
