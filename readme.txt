@@ -4,7 +4,7 @@ Tags: flipbook, pdf flipbook, flip book, pdf viewer, pdf embed
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.1
-Stable tag: 1.13.0
+Stable tag: 1.13.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -233,6 +233,9 @@ Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipboo
 
 == Changelog ==
 
+= 1.13.1 =
+* New: the Christmas & New Year sale (23 December to 1 January): 30% off Pro, shown on the dashboard, in the menu and on the Pricing tab, with the code added at checkout. It goes away by itself after the sale and never shows when Pro is active.
+
 = 1.13.0 =
 * New: Show where the links are. The links in the PDF are marked softly, so readers on phones see what they can tap. Under Links in the PDF.
 * New: a Schedule panel shows what Pro adds: the book only from a start date until an end date, with a message before and after.
@@ -402,6 +405,9 @@ Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipboo
 * First release.
 
 == Upgrade Notice ==
+
+= 1.13.1 =
+The Christmas & New Year sale: 30% off Pro until 1 January.
 
 = 1.13.0 =
 The links in your PDF can be marked softly, so readers on phones see what they can tap.

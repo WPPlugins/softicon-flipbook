@@ -53,11 +53,11 @@ const saleOff = checkout => (checkout && checkout.coupon && checkout.off > 0 ? c
 const salePrice = (price, off) => Math.round((price - Math.round(price * off) / 100) * 100) / 100;
 
 // in a sale: the old price struck through, the sale's name and the price at checkout
-const Price = ({ price, off = 0 }) => <>
+const Price = ({ price, off = 0, sale = '' }) => <>
 	{off > 0 && <div className='alfb-price-was'>
 		<s>{symbol(price)}{amount(price.price)}</s>
-		{/* translators: %d: percent off, e.g. 40 */}
-		<span className='alfb-sale'>{sprintf(__('Black Friday: %d%% off', 'softicon-flipbook'), off)}</span>
+		{/* translators: 1: the sale's name, e.g. Christmas Sale, 2: percent off, e.g. 30 */}
+		<span className='alfb-sale'>{sprintf(__('%1$s: %2$d%% off', 'softicon-flipbook'), sale, off)}</span>
 	</div>}
 	<p className='alfb-price'>
 		<sup>{symbol(price)}</sup>
@@ -70,7 +70,7 @@ const Price = ({ price, off = 0 }) => <>
 const SaleNote = ({ checkout }) => <div className='alfb-sale-note'>
 	{createInterpolateElement(sprintf(
 		/* translators: %s: coupon code */
-		__('Code %s is applied at checkout. The sale ends on 5 December.', 'softicon-flipbook'),
+		__('Code %s is applied at checkout. The sale ends on 1 January.', 'softicon-flipbook'),
 		'<b>' + checkout.coupon + '</b>'
 	), { b: <strong /> })}
 </div>;
@@ -183,7 +183,7 @@ export const Pricing = ({ play }) => {
 			{plan.prices.map(price => <div className='alfb-plan' key={price.licenses}>
 				<span className='alfb-tag'>{sites(price.licenses)}</span>
 				<h3>{plan.title}</h3>
-				<Price price={price} off={off} />
+				<Price price={price} off={off} sale={data.checkout && data.checkout.sale} />
 				<ProButton checkout={data.checkout} plan={plan} price={price} className='alfb-btn-teal' />
 				{off > 0 && <SaleNote checkout={data.checkout} />}
 				<ul className='alfb-checks'>
@@ -246,7 +246,7 @@ export const Compare = ({ play }) => {
 				<span className='alfb-tag'>{__('Pro', 'softicon-flipbook')}</span>
 				<h3>{plan.title}</h3>
 				{plan.text && <p>{plan.text}</p>}
-				<Price price={plan.prices[0]} off={saleOff(data.checkout)} />
+				<Price price={plan.prices[0]} off={saleOff(data.checkout)} sale={data.checkout && data.checkout.sale} />
 				<ProButton checkout={data.checkout} plan={plan} price={plan.prices[0]} className='alfb-btn-light' />
 				{saleOff(data.checkout) > 0 && <SaleNote checkout={data.checkout} />}
 				{plan.trial > 0 && <TrialButton checkout={data.checkout} plan={plan} className='alfb-more-plans alfb-trial-link'>{trialLabel(plan)}</TrialButton>}

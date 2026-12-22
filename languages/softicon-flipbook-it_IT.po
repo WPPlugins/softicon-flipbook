@@ -2,9 +2,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: SoftIcon Flipbook\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
-"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/softicon-flipbook\n"
+"POT-Creation-Date: 2026-12-22T17:23:47+00:00\n"
+"PO-Revision-Date: 2026-12-23 10:00+0000\n"
 "Last-Translator: SoftIcon\n"
 "Language-Team: SoftIcon\n"
 "Language: it_IT\n"
@@ -38,7 +38,8 @@ msgstr "https://profiles.wordpress.org/softiconai/"
 msgid "Read the flipbook"
 msgstr "Leggi il flipbook"
 
-#: build/render.php:70 includes/dashboard.php:184 includes/shortcode.php:40 build/dashboard.js:1 build/dashboard.js:3 build/index.js:18 build/view.js:13
+#: build/render.php:70 includes/dashboard.php:184 includes/shortcode.php:40
+#: build/dashboard.js:1 build/dashboard.js:3 build/index.js:18 build/view.js:13
 msgid "Flipbook"
 msgstr "Flipbook"
 
@@ -46,57 +47,66 @@ msgstr "Flipbook"
 msgid "Open the PDF"
 msgstr "Apri il PDF"
 
-#: includes/black-friday.php:35 includes/dashboard.php:183 includes/dashboard.php:192 includes/dashboard.php:452
+#: includes/black-friday.php:39
+msgid "New Year Sale"
+msgstr "Saldi di Capodanno"
+
+#: includes/black-friday.php:39
+msgid "Christmas Sale"
+msgstr "Saldi di Natale"
+
+#: includes/black-friday.php:43 includes/dashboard.php:183
+#: includes/dashboard.php:192 includes/dashboard.php:454
 msgid "SoftIcon Flipbook"
 msgstr "SoftIcon Flipbook"
 
-#: includes/black-friday.php:39
+#: includes/black-friday.php:47
 msgid "Shelf of books"
 msgstr "Scaffale di libri"
 
-#: includes/black-friday.php:39 build/dashboard.js:10 build/index.js:6
+#: includes/black-friday.php:47 build/dashboard.js:10 build/index.js:6
 msgid "Lead capture"
 msgstr "Raccolta lead"
 
-#: includes/black-friday.php:39 build/dashboard.js:10
+#: includes/black-friday.php:47 build/dashboard.js:10
 msgid "Reading analytics"
 msgstr "Statistiche di lettura"
 
-#: includes/black-friday.php:39
+#: includes/black-friday.php:47
 msgid "PDF protection"
 msgstr "Protezione PDF"
 
-#. translators: %s: the discount, e.g. 40%
-#: includes/black-friday.php:51
+#. translators: 1: the sale's name, e.g. Christmas Sale, 2: the discount, e.g. 30%
+#: includes/black-friday.php:66
 #, php-format
-msgid "Black Friday: Save %s!"
-msgstr "Black Friday: risparmia %s!"
+msgid "%1$s: Save %2$s!"
+msgstr "%1$s: risparmia %2$s!"
 
-#. translators: 1: plugin name, 2: the discount, e.g. 40%
-#: includes/black-friday.php:91
+#. translators: 1: plugin name, 2: the sale's name, e.g. Christmas Sale, 3: the discount, e.g. 30%
+#: includes/black-friday.php:106
 #, php-format
-msgid "%1$s's Biggest Black Friday Sale is Live – %2$s OFF!"
-msgstr "È iniziata la più grande offerta Black Friday di %1$s: %2$s di sconto!"
+msgid "%1$s %2$s is Live – %3$s OFF!"
+msgstr "I %2$s di %1$s sono iniziati – %3$s di sconto!"
 
 #. translators: 1: plugin name, 2: the discount, 3: the coupon code
-#: includes/black-friday.php:95
+#: includes/black-friday.php:110
 #, php-format
-msgid "The biggest deal of the year: get %1$s Pro at %2$s off until 5 December with code %3$s, and unlock every Pro feature at the lowest price of the year."
-msgstr "L’offerta più conveniente dell’anno: ottieni %1$s Pro con il %2$s di sconto fino al 5 dicembre con il codice %3$s e sblocca tutte le funzionalità Pro al prezzo più basso dell’anno."
+msgid "Our holiday gift to you: get %1$s Pro at %2$s off until 1 January with code %3$s. Pay once and keep every Pro feature for life."
+msgstr "Il nostro regalo per le feste: ottieni %1$s Pro con il %2$s di sconto fino al 1° gennaio con il codice %3$s. Paghi una volta e tieni tutte le funzioni Pro per sempre."
 
-#: includes/black-friday.php:97
+#: includes/black-friday.php:112
 msgid "Unlock PRO Features →"
 msgstr "Sblocca le funzionalità PRO →"
 
-#: includes/black-friday.php:100
+#: includes/black-friday.php:115
 msgid "Pro features"
 msgstr "Funzionalità Pro"
 
-#: includes/black-friday.php:102
+#: includes/black-friday.php:117
 msgid "And much more →"
 msgstr "E molto altro →"
 
-#: includes/black-friday.php:104
+#: includes/black-friday.php:119
 msgid "Dismiss"
 msgstr "Ignora"
 
@@ -104,7 +114,8 @@ msgstr "Ignora"
 msgid "Overview in one minute"
 msgstr "Panoramica in un minuto"
 
-#: includes/dashboard.php:60 includes/shortcode.php:41 includes/shortcode.php:42 build/dashboard.js:3
+#: includes/dashboard.php:60 includes/shortcode.php:41
+#: includes/shortcode.php:42 build/dashboard.js:3
 msgid "Add a flipbook"
 msgstr "Aggiungi un flipbook"
 
@@ -208,7 +219,8 @@ msgstr "Bacheca"
 msgid "Free vs Pro"
 msgstr "Free e Pro a confronto"
 
-#: includes/dashboard.php:205 build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/index.js:2
+#: includes/dashboard.php:205 build/dashboard.js:1 build/dashboard.js:3
+#: build/dashboard.js:8 build/index.js:2
 msgid "Video tutorials"
 msgstr "Video tutorial"
 
@@ -268,11 +280,11 @@ msgstr "Aiuto"
 msgid "(no title)"
 msgstr "(nessun titolo)"
 
-#: includes/dashboard.php:452
+#: includes/dashboard.php:454
 msgid "SoftIcon Flipbook Pro"
 msgstr "SoftIcon Flipbook Pro"
 
-#: includes/dashboard.php:456
+#: includes/dashboard.php:458
 msgid "The Flipbook dashboard needs JavaScript."
 msgstr "La bacheca di Flipbook richiede JavaScript."
 
@@ -306,7 +318,8 @@ msgstr "Cerca flipbook"
 msgid "Flipbook shortcode: left out %s (a setting the shortcode cannot change, or a value it cannot take). Only people who can edit this flipbook see this note."
 msgstr "Shortcode del flipbook: ignorato %s (un'impostazione che lo shortcode non può modificare o un valore che non accetta). Questa nota la vede solo chi può modificare il flipbook."
 
-#: includes/shortcode.php:134 includes/shortcode.php:139 build/dashboard.js:3 build/index.js:6
+#: includes/shortcode.php:134 includes/shortcode.php:139 build/dashboard.js:3
+#: build/index.js:6
 msgid "Shortcode"
 msgstr "Shortcode"
 
@@ -314,9 +327,14 @@ msgstr "Shortcode"
 msgid "Click to copy"
 msgstr "Fai clic per copiare"
 
-#: includes/shortcode.php:149 build/dashboard.js:1 build/dashboard.js:9 build/index.js:6
+#: includes/shortcode.php:149 build/dashboard.js:1 build/dashboard.js:9
+#: build/index.js:6
 msgid "Copied"
 msgstr "Copiato"
+
+#: includes/shortcode.php:152
+msgid "Add books from PDFs (Pro)"
+msgstr "Aggiungi libri da PDF (Pro)"
 
 #: vendor/fs-lite/fs-lite.php:74 vendor/fs-lite/fs-lite.php:91
 msgid "Opt in"
@@ -606,7 +624,8 @@ msgstr "L'ho già fatto"
 msgid "This is a Pro feature."
 msgstr "Questa è una funzionalità Pro."
 
-#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/dashboard.js:10 build/index.js:6
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8
+#: build/dashboard.js:10 build/index.js:6
 msgid "Pro"
 msgstr "Pro"
 
@@ -622,7 +641,8 @@ msgstr "Stile"
 msgid "Auto"
 msgstr "Auto"
 
-#: build/dashboard.js:1 build/index.js:2 build/index.js:15 build/index.js:17 build/view.js:10 build/view.js:12
+#: build/dashboard.js:1 build/index.js:2 build/index.js:15 build/index.js:17
+#: build/view.js:10 build/view.js:12
 msgid "Two pages"
 msgstr "Due pagine"
 
@@ -642,7 +662,8 @@ msgstr "Immagini"
 msgid "Classic"
 msgstr "Classico"
 
-#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:9 build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:9
+#: build/index.js:2
 msgid "Hardcover"
 msgstr "Copertina rigida"
 
@@ -686,11 +707,13 @@ msgstr "Grande"
 msgid "Medium"
 msgstr "Media"
 
-#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6
+#: build/index.js:17 build/view.js:12
 msgid "Dark"
 msgstr "Scuro"
 
-#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6
+#: build/index.js:17 build/view.js:12
 msgid "Light"
 msgstr "Chiaro"
 
@@ -732,13 +755,11 @@ msgstr "I tuoi flipbook"
 
 #. translators: %s: flipbook title
 #: build/dashboard.js:2
-#, js-format
 msgid "Copy the shortcode of %s"
 msgstr "Copia lo shortcode di %s"
 
 #. translators: %d: number of flipbooks
 #: build/dashboard.js:3
-#, js-format
 msgid "See all %d flipbook"
 msgid_plural "See all %d flipbooks"
 msgstr[0] "Vedi tutti i flipbook (%d)"
@@ -989,6 +1010,22 @@ msgid "Details"
 msgstr "Dettagli"
 
 #: build/dashboard.js:3
+msgid "Missing something? Ask for it"
+msgstr "Ti manca qualcosa? Chiedilo"
+
+#: build/dashboard.js:3
+msgid "Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release."
+msgstr "Dicci quale funzione ti serve, oppure vota le idee degli altri utenti di Flipbook. Le più votate vengono realizzate per prime e puoi seguirle dalla valutazione al rilascio."
+
+#: build/dashboard.js:3
+msgid "Request a feature"
+msgstr "Richiedi una funzione"
+
+#: build/dashboard.js:3
+msgid "See the roadmap"
+msgstr "Vedi la roadmap"
+
+#: build/dashboard.js:3
 msgid "Turn any PDF into a book people enjoy reading"
 msgstr "Trasforma qualsiasi PDF in un libro piacevole da leggere"
 
@@ -999,6 +1036,10 @@ msgstr "Cataloghi, riviste, menu e brochure che si sfogliano come pagine vere, s
 #: build/dashboard.js:3
 msgid "Watch the video tutorials"
 msgstr "Guarda i video tutorial"
+
+#: build/dashboard.js:3
+msgid "Have an idea?"
+msgstr "Hai un’idea?"
 
 #: build/dashboard.js:3
 msgid "Something went wrong. Please try again."
@@ -1069,7 +1110,6 @@ msgid "Try Pro without risk"
 msgstr "Prova Pro senza rischi"
 
 #: build/dashboard.js:4
-#, js-format
 msgid "If Pro is not right for you, tell us within %d days and you get all your money back, no questions asked."
 msgstr "Se Pro non fa per te, comunicacelo entro %d giorni e ti rimborsiamo per intero, senza domande."
 
@@ -1078,7 +1118,6 @@ msgid "If Pro is not right for you, tell us and we will make it right."
 msgstr "Se Pro non fa per te, comunicacelo e troveremo una soluzione."
 
 #: build/dashboard.js:4
-#, js-format
 msgid "Any problem or question? Email us at %s, a real person from our team will help you."
 msgstr "Un problema o una domanda? Scrivici a %s, una persona vera del nostro team ti aiuterà."
 
@@ -1087,19 +1126,16 @@ msgid "We build SoftIcon Flipbook for the people who use it, and your satisfacti
 msgstr "Sviluppiamo SoftIcon Flipbook per chi lo usa, e la tua soddisfazione viene prima di tutto."
 
 #: build/dashboard.js:4
-#, js-format
 msgid "%d-day money-back guarantee"
 msgstr "Garanzia soddisfatti o rimborsati di %d giorni"
 
 #: build/dashboard.js:4
-#, js-format
 msgid "Questions? %s"
 msgstr "Domande? %s"
 
 #: build/dashboard.js:4
-#, js-format
-msgid "Black Friday: %d%% off"
-msgstr "Black Friday: %d%% di sconto"
+msgid "%1$s: %2$d%% off"
+msgstr "%1$s: %2$d%% di sconto"
 
 #: build/dashboard.js:4
 msgid "one-time"
@@ -1115,16 +1151,14 @@ msgstr "al mese"
 
 #. translators: %s: coupon code
 #: build/dashboard.js:5
-#, js-format
-msgid "Code %s is applied at checkout. The sale ends on 5 December."
-msgstr "Il codice %s viene applicato al pagamento. L’offerta termina il 5 dicembre."
+msgid "Code %s is applied at checkout. The sale ends on 1 January."
+msgstr "Il codice %s viene applicato al pagamento. I saldi terminano il 1° gennaio."
 
 #: build/dashboard.js:5
 msgid "Unlimited websites"
 msgstr "Siti illimitati"
 
 #: build/dashboard.js:6
-#, js-format
 msgid "%d website"
 msgid_plural "%d websites"
 msgstr[0] "%d sito"
@@ -1136,7 +1170,6 @@ msgstr "Ottieni Pro"
 
 #. translators: %d: number of days
 #: build/dashboard.js:7
-#, js-format
 msgid "Start %d-day free trial"
 msgid_plural "Start %d-day free trial"
 msgstr[0] "Inizia la prova gratuita di %d giorno"
@@ -1144,7 +1177,6 @@ msgstr[1] "Inizia la prova gratuita di %d giorni"
 
 #. translators: %d: number of days
 #: build/dashboard.js:8
-#, js-format
 msgid "Try Pro free for %d day"
 msgid_plural "Try Pro free for %d days"
 msgstr[0] "Prova Pro gratis per %d giorno"
@@ -1223,7 +1255,6 @@ msgid "Free vs Pro at a glance"
 msgstr "Free e Pro a colpo d'occhio"
 
 #: build/dashboard.js:8
-#, js-format
 msgid "See what you get when you upgrade. %s features are only in Pro."
 msgstr "Scopri cosa ottieni con l'upgrade. %s funzionalità sono solo in Pro."
 
@@ -1421,7 +1452,6 @@ msgstr "Risposte rapide"
 
 #. translators: %d: the number of answers that match the search
 #: build/dashboard.js:9
-#, js-format
 msgid "%d found"
 msgstr "%d trovate"
 
@@ -1667,7 +1697,6 @@ msgstr "Provalo"
 
 #. translators: %s: the Pro feature, such as Reading analytics
 #: build/dashboard.js:10
-#, js-format
 msgid "A working demo of %s with sample data. Click around; nothing is saved."
 msgstr "Una demo funzionante di %s con dati di esempio. Fai clic dove vuoi; non viene salvato nulla."
 
@@ -1800,7 +1829,6 @@ msgid "Reset"
 msgstr "Ripristina"
 
 #: build/index.js:2
-#, js-format
 msgid "%s color"
 msgstr "Colore: %s"
 
@@ -1838,7 +1866,6 @@ msgstr "Nella Libreria media"
 
 #. translators: %s: the website the PDF link points to
 #: build/index.js:3
-#, js-format
 msgid "Link to %s"
 msgstr "Link a %s"
 
@@ -1864,7 +1891,6 @@ msgstr "Un PDF su Google Drive? Guarda come, in un minuto"
 
 #. translators: %d: how many pages the book has
 #: build/index.js:4
-#, js-format
 msgid "%d page"
 msgid_plural "%d pages"
 msgstr[0] "%d pagina"
@@ -1880,7 +1906,6 @@ msgstr "Titolo del capitolo"
 
 #. translators: %d: the entry's number in the list
 #: build/index.js:5
-#, js-format
 msgid "Title of entry %d"
 msgstr "Titolo della voce %d"
 
@@ -1890,7 +1915,6 @@ msgstr "Pagina"
 
 #. translators: %d: the entry's number in the list
 #: build/index.js:6
-#, js-format
 msgid "Page of entry %d"
 msgstr "Pagina della voce %d"
 
@@ -1985,6 +2009,14 @@ msgstr "Link nel PDF"
 #: build/index.js:6
 msgid "Web, email and page links inside the PDF can be clicked. Web links open in a new tab, page links turn the book."
 msgstr "I link web, email e di pagina nel PDF sono cliccabili. I link web si aprono in una nuova scheda, quelli di pagina sfogliano il libro."
+
+#: build/index.js:6
+msgid "Show where the links are"
+msgstr "Mostra dove sono i link"
+
+#: build/index.js:6
+msgid "The links are always lightly marked, so readers see what they can click, also on phones. Without this they show when the mouse is over them."
+msgstr "I link sono sempre leggermente evidenziati, così i lettori vedono cosa possono cliccare, anche sul telefono. Senza questa opzione compaiono quando il mouse ci passa sopra."
 
 #: build/index.js:6
 msgid "Pages"
@@ -2251,6 +2283,14 @@ msgid "Watch hotspots in 45 seconds"
 msgstr "Guarda gli hotspot in 45 secondi"
 
 #: build/index.js:6
+msgid "Schedule"
+msgstr "Programmazione"
+
+#: build/index.js:6
+msgid "Showing the book only from a start date until an end date, with a message before and after and no link to the PDF outside those dates, is available in Pro."
+msgstr "Mostrare il libro solo da una data di inizio a una data di fine, con un messaggio prima e dopo e nessun link al PDF fuori da quelle date, è disponibile in Pro."
+
+#: build/index.js:6
 msgid "Preview and paywall"
 msgstr "Anteprima e paywall"
 
@@ -2301,6 +2341,14 @@ msgstr "Filigrana"
 #: build/index.js:6
 msgid "Your words or logo drawn into every page, with the reader's name or email if you like, is available in Pro."
 msgstr "Il tuo testo o il tuo logo disegnato in ogni pagina, con il nome o l'email del lettore se vuoi, è disponibile in Pro."
+
+#: build/index.js:6
+msgid "Share and embed"
+msgstr "Condividi e incorpora"
+
+#: build/index.js:6
+msgid "The book's cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro."
+msgstr "La copertina del libro come immagine in evidenza e nelle anteprime di Facebook e WhatsApp, la copertina con il link per le tue email e il libro su altri siti con un codice di incorporamento sono disponibili in Pro."
 
 #: build/index.js:6
 msgid "Display"
@@ -2539,7 +2587,6 @@ msgid "Searching…"
 msgstr "Ricerca in corso…"
 
 #: build/index.js:7 build/view.js:2
-#, js-format
 msgid "Found on %s page"
 msgid_plural "Found on %s pages"
 msgstr[0] "Trovato in %s pagina"
@@ -2575,25 +2622,21 @@ msgstr "Copia questo link"
 
 #. translators: %d: page number
 #: build/index.js:9 build/view.js:4
-#, js-format
 msgid "Page %d"
 msgstr "Pagina %d"
 
 #. translators: 1: visible page or pages, 2: total pages
 #: build/index.js:10 build/index.js:17 build/view.js:5 build/view.js:12
-#, js-format
 msgid "%1$s / %2$s"
 msgstr "%1$s / %2$s"
 
 #. translators: 1: page number, 2: total pages
 #: build/index.js:11 build/index.js:16 build/view.js:6 build/view.js:11
-#, js-format
 msgid "Page %1$s of %2$s"
 msgstr "Pagina %1$s di %2$s"
 
 #. translators: %d: page number
 #: build/index.js:13 build/view.js:8
-#, js-format
 msgid "Go to page %d"
 msgstr "Vai alla pagina %d"
 
@@ -2627,7 +2670,6 @@ msgstr "Ingrandisci"
 
 #. translators: 1: page being prepared, 2: number of pages
 #: build/index.js:15 build/view.js:10
-#, js-format
 msgid "Preparing pages %1$d / %2$d"
 msgstr "Preparazione delle pagine %1$d / %2$d"
 
@@ -2693,7 +2735,6 @@ msgstr "Alto contrasto"
 
 #. translators: %s: the look the book has now: Book colors, Light, Dark or High contrast
 #: build/index.js:18 build/view.js:13
-#, js-format
 msgid "Colors: %s"
 msgstr "Colori: %s"
 
@@ -2847,51 +2888,3 @@ msgstr "catalogo"
 msgctxt "block keyword"
 msgid "brochure"
 msgstr "brochure"
-
-#: build/index.js:6
-msgid "Share and embed"
-msgstr "Condividi e incorpora"
-
-#: build/index.js:6
-msgid "The book's cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro."
-msgstr "La copertina del libro come immagine in evidenza e nelle anteprime di Facebook e WhatsApp, la copertina con il link per le tue email e il libro su altri siti con un codice di incorporamento sono disponibili in Pro."
-
-#: build/dashboard.js:3
-msgid "Missing something? Ask for it"
-msgstr "Ti manca qualcosa? Chiedilo"
-
-#: build/dashboard.js:3
-msgid "Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release."
-msgstr "Dicci quale funzione ti serve, oppure vota le idee degli altri utenti di Flipbook. Le più votate vengono realizzate per prime e puoi seguirle dalla valutazione al rilascio."
-
-#: build/dashboard.js:3
-msgid "Request a feature"
-msgstr "Richiedi una funzione"
-
-#: build/dashboard.js:3
-msgid "See the roadmap"
-msgstr "Vedi la roadmap"
-
-#: build/dashboard.js:3
-msgid "Have an idea?"
-msgstr "Hai un’idea?"
-
-#: includes/shortcode.php:152
-msgid "Add books from PDFs (Pro)"
-msgstr "Aggiungi libri da PDF (Pro)"
-
-#: build/index.js:6
-msgid "Show where the links are"
-msgstr "Mostra dove sono i link"
-
-#: build/index.js:6
-msgid "The links are always lightly marked, so readers see what they can click, also on phones. Without this they show when the mouse is over them."
-msgstr "I link sono sempre leggermente evidenziati, così i lettori vedono cosa possono cliccare, anche sul telefono. Senza questa opzione compaiono quando il mouse ci passa sopra."
-
-#: build/index.js:6
-msgid "Schedule"
-msgstr "Programmazione"
-
-#: build/index.js:6
-msgid "Showing the book only from a start date until an end date, with a message before and after and no link to the PDF outside those dates, is available in Pro."
-msgstr "Mostrare il libro solo da una data di inizio a una data di fine, con un messaggio prima e dopo e nessun link al PDF fuori da quelle date, è disponibile in Pro."

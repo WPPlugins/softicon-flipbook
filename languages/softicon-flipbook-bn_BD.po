@@ -2,9 +2,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: SoftIcon Flipbook\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
-"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/softicon-flipbook\n"
+"POT-Creation-Date: 2026-12-22T17:23:47+00:00\n"
+"PO-Revision-Date: 2026-12-23 10:00+0000\n"
 "Last-Translator: SoftIcon\n"
 "Language-Team: SoftIcon\n"
 "Language: bn_BD\n"
@@ -38,7 +38,8 @@ msgstr "https://profiles.wordpress.org/softiconai/"
 msgid "Read the flipbook"
 msgstr "ফ্লিপবুকটি পড়ুন"
 
-#: build/render.php:70 includes/dashboard.php:184 includes/shortcode.php:40 build/dashboard.js:1 build/dashboard.js:3 build/index.js:18 build/view.js:13
+#: build/render.php:70 includes/dashboard.php:184 includes/shortcode.php:40
+#: build/dashboard.js:1 build/dashboard.js:3 build/index.js:18 build/view.js:13
 msgid "Flipbook"
 msgstr "Flipbook"
 
@@ -46,57 +47,66 @@ msgstr "Flipbook"
 msgid "Open the PDF"
 msgstr "PDF খুলুন"
 
-#: includes/black-friday.php:35 includes/dashboard.php:183 includes/dashboard.php:192 includes/dashboard.php:452
+#: includes/black-friday.php:39
+msgid "New Year Sale"
+msgstr "নববর্ষ সেল"
+
+#: includes/black-friday.php:39
+msgid "Christmas Sale"
+msgstr "ক্রিসমাস সেল"
+
+#: includes/black-friday.php:43 includes/dashboard.php:183
+#: includes/dashboard.php:192 includes/dashboard.php:454
 msgid "SoftIcon Flipbook"
 msgstr "SoftIcon Flipbook"
 
-#: includes/black-friday.php:39
+#: includes/black-friday.php:47
 msgid "Shelf of books"
 msgstr "বইয়ের তাক"
 
-#: includes/black-friday.php:39 build/dashboard.js:10 build/index.js:6
+#: includes/black-friday.php:47 build/dashboard.js:10 build/index.js:6
 msgid "Lead capture"
 msgstr "লিড সংগ্রহ"
 
-#: includes/black-friday.php:39 build/dashboard.js:10
+#: includes/black-friday.php:47 build/dashboard.js:10
 msgid "Reading analytics"
 msgstr "পড়ার অ্যানালিটিক্স"
 
-#: includes/black-friday.php:39
+#: includes/black-friday.php:47
 msgid "PDF protection"
 msgstr "PDF সুরক্ষা"
 
-#. translators: %s: the discount, e.g. 40%
-#: includes/black-friday.php:51
+#. translators: 1: the sale's name, e.g. Christmas Sale, 2: the discount, e.g. 30%
+#: includes/black-friday.php:66
 #, php-format
-msgid "Black Friday: Save %s!"
-msgstr "ব্ল্যাক ফ্রাইডে: %s সাশ্রয় করুন!"
+msgid "%1$s: Save %2$s!"
+msgstr "%1$s: %2$s সাশ্রয় করুন!"
 
-#. translators: 1: plugin name, 2: the discount, e.g. 40%
-#: includes/black-friday.php:91
+#. translators: 1: plugin name, 2: the sale's name, e.g. Christmas Sale, 3: the discount, e.g. 30%
+#: includes/black-friday.php:106
 #, php-format
-msgid "%1$s's Biggest Black Friday Sale is Live – %2$s OFF!"
-msgstr "%1$s-এর সবচেয়ে বড় ব্ল্যাক ফ্রাইডে সেল চলছে – %2$s ছাড়!"
+msgid "%1$s %2$s is Live – %3$s OFF!"
+msgstr "%1$s-এর %2$s চলছে – %3$s ছাড়!"
 
 #. translators: 1: plugin name, 2: the discount, 3: the coupon code
-#: includes/black-friday.php:95
+#: includes/black-friday.php:110
 #, php-format
-msgid "The biggest deal of the year: get %1$s Pro at %2$s off until 5 December with code %3$s, and unlock every Pro feature at the lowest price of the year."
-msgstr "বছরের সেরা অফার: 5 ডিসেম্বর পর্যন্ত %3$s কোড দিয়ে %1$s Pro নিন %2$s ছাড়ে, আর বছরের সবচেয়ে কম দামে সব Pro ফিচার চালু করুন।"
+msgid "Our holiday gift to you: get %1$s Pro at %2$s off until 1 January with code %3$s. Pay once and keep every Pro feature for life."
+msgstr "ছুটির দিনে আমাদের উপহার: %3$s কোড দিয়ে ১ জানুয়ারি পর্যন্ত %1$s Pro পান %2$s ছাড়ে। একবার পেমেন্ট করুন, সব Pro ফিচার আজীবন রাখুন।"
 
-#: includes/black-friday.php:97
+#: includes/black-friday.php:112
 msgid "Unlock PRO Features →"
 msgstr "PRO ফিচারগুলো আনলক করুন →"
 
-#: includes/black-friday.php:100
+#: includes/black-friday.php:115
 msgid "Pro features"
 msgstr "Pro ফিচার"
 
-#: includes/black-friday.php:102
+#: includes/black-friday.php:117
 msgid "And much more →"
 msgstr "আরও অনেক কিছু →"
 
-#: includes/black-friday.php:104
+#: includes/black-friday.php:119
 msgid "Dismiss"
 msgstr "উপেক্ষা করুন"
 
@@ -104,7 +114,8 @@ msgstr "উপেক্ষা করুন"
 msgid "Overview in one minute"
 msgstr "এক মিনিটে পরিচিতি"
 
-#: includes/dashboard.php:60 includes/shortcode.php:41 includes/shortcode.php:42 build/dashboard.js:3
+#: includes/dashboard.php:60 includes/shortcode.php:41
+#: includes/shortcode.php:42 build/dashboard.js:3
 msgid "Add a flipbook"
 msgstr "ফ্লিপবুক যোগ করুন"
 
@@ -208,7 +219,8 @@ msgstr "ড্যাশবোর্ড"
 msgid "Free vs Pro"
 msgstr "ফ্রি বনাম Pro"
 
-#: includes/dashboard.php:205 build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/index.js:2
+#: includes/dashboard.php:205 build/dashboard.js:1 build/dashboard.js:3
+#: build/dashboard.js:8 build/index.js:2
 msgid "Video tutorials"
 msgstr "ভিডিও টিউটোরিয়াল"
 
@@ -268,11 +280,11 @@ msgstr "সহায়তা"
 msgid "(no title)"
 msgstr "(শিরোনাম নেই)"
 
-#: includes/dashboard.php:452
+#: includes/dashboard.php:454
 msgid "SoftIcon Flipbook Pro"
 msgstr "SoftIcon Flipbook Pro"
 
-#: includes/dashboard.php:456
+#: includes/dashboard.php:458
 msgid "The Flipbook dashboard needs JavaScript."
 msgstr "Flipbook ড্যাশবোর্ডের জন্য JavaScript প্রয়োজন।"
 
@@ -306,7 +318,8 @@ msgstr "ফ্লিপবুক খুঁজুন"
 msgid "Flipbook shortcode: left out %s (a setting the shortcode cannot change, or a value it cannot take). Only people who can edit this flipbook see this note."
 msgstr "ফ্লিপবুক শর্টকোড: %s বাদ দেওয়া হয়েছে (এমন সেটিং যা শর্টকোড বদলাতে পারে না, বা এমন মান যা এটি নিতে পারে না)। শুধু যাঁরা এই ফ্লিপবুক সম্পাদনা করতে পারেন তাঁরাই এই নোটটি দেখেন।"
 
-#: includes/shortcode.php:134 includes/shortcode.php:139 build/dashboard.js:3 build/index.js:6
+#: includes/shortcode.php:134 includes/shortcode.php:139 build/dashboard.js:3
+#: build/index.js:6
 msgid "Shortcode"
 msgstr "শর্টকোড"
 
@@ -314,9 +327,14 @@ msgstr "শর্টকোড"
 msgid "Click to copy"
 msgstr "কপি করতে ক্লিক করুন"
 
-#: includes/shortcode.php:149 build/dashboard.js:1 build/dashboard.js:9 build/index.js:6
+#: includes/shortcode.php:149 build/dashboard.js:1 build/dashboard.js:9
+#: build/index.js:6
 msgid "Copied"
 msgstr "কপি হয়েছে"
+
+#: includes/shortcode.php:152
+msgid "Add books from PDFs (Pro)"
+msgstr "PDF থেকে বই যোগ করুন (Pro)"
 
 #: vendor/fs-lite/fs-lite.php:74 vendor/fs-lite/fs-lite.php:91
 msgid "Opt in"
@@ -606,7 +624,8 @@ msgstr "আমি আগেই দিয়েছি"
 msgid "This is a Pro feature."
 msgstr "এটি একটি Pro ফিচার।"
 
-#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/dashboard.js:10 build/index.js:6
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8
+#: build/dashboard.js:10 build/index.js:6
 msgid "Pro"
 msgstr "Pro"
 
@@ -622,7 +641,8 @@ msgstr "স্টাইল"
 msgid "Auto"
 msgstr "অটো"
 
-#: build/dashboard.js:1 build/index.js:2 build/index.js:15 build/index.js:17 build/view.js:10 build/view.js:12
+#: build/dashboard.js:1 build/index.js:2 build/index.js:15 build/index.js:17
+#: build/view.js:10 build/view.js:12
 msgid "Two pages"
 msgstr "দুই পাতা"
 
@@ -642,7 +662,8 @@ msgstr "ছবি"
 msgid "Classic"
 msgstr "ক্লাসিক"
 
-#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:9 build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:9
+#: build/index.js:2
 msgid "Hardcover"
 msgstr "হার্ডকভার"
 
@@ -686,11 +707,13 @@ msgstr "বড়"
 msgid "Medium"
 msgstr "মাঝারি"
 
-#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6
+#: build/index.js:17 build/view.js:12
 msgid "Dark"
 msgstr "ডার্ক"
 
-#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6
+#: build/index.js:17 build/view.js:12
 msgid "Light"
 msgstr "লাইট"
 
@@ -732,13 +755,11 @@ msgstr "আপনার ফ্লিপবুক"
 
 #. translators: %s: flipbook title
 #: build/dashboard.js:2
-#, js-format
 msgid "Copy the shortcode of %s"
 msgstr "%s-এর শর্টকোড কপি করুন"
 
 #. translators: %d: number of flipbooks
 #: build/dashboard.js:3
-#, js-format
 msgid "See all %d flipbook"
 msgid_plural "See all %d flipbooks"
 msgstr[0] "%dটি ফ্লিপবুক দেখুন"
@@ -989,6 +1010,22 @@ msgid "Details"
 msgstr "বিস্তারিত"
 
 #: build/dashboard.js:3
+msgid "Missing something? Ask for it"
+msgstr "কিছু কম মনে হচ্ছে? চেয়ে নিন"
+
+#: build/dashboard.js:3
+msgid "Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release."
+msgstr "আপনার কোন ফিচার দরকার আমাদের জানান, অথবা অন্য Flipbook ব্যবহারকারীদের আইডিয়ায় ভোট দিন। যেগুলোতে সবচেয়ে বেশি ভোট, সেগুলো আগে তৈরি হয়, আর রিভিউ থেকে রিলিজ পর্যন্ত প্রতিটির অগ্রগতি দেখতে পারবেন।"
+
+#: build/dashboard.js:3
+msgid "Request a feature"
+msgstr "ফিচার চেয়ে নিন"
+
+#: build/dashboard.js:3
+msgid "See the roadmap"
+msgstr "রোডম্যাপ দেখুন"
+
+#: build/dashboard.js:3
 msgid "Turn any PDF into a book people enjoy reading"
 msgstr "যেকোনো PDF-কে এমন বইয়ে পরিণত করুন যা পড়তে মানুষ উপভোগ করে"
 
@@ -999,6 +1036,10 @@ msgstr "ক্যাটালগ, ম্যাগাজিন, মেনু ও 
 #: build/dashboard.js:3
 msgid "Watch the video tutorials"
 msgstr "ভিডিও টিউটোরিয়াল দেখুন"
+
+#: build/dashboard.js:3
+msgid "Have an idea?"
+msgstr "কোনো আইডিয়া আছে?"
 
 #: build/dashboard.js:3
 msgid "Something went wrong. Please try again."
@@ -1069,7 +1110,6 @@ msgid "Try Pro without risk"
 msgstr "ঝুঁকি ছাড়াই Pro ব্যবহার করে দেখুন"
 
 #: build/dashboard.js:4
-#, js-format
 msgid "If Pro is not right for you, tell us within %d days and you get all your money back, no questions asked."
 msgstr "Pro আপনার জন্য উপযুক্ত না হলে %d দিনের মধ্যে আমাদের জানান, কোনো প্রশ্ন ছাড়াই আপনার পুরো টাকা ফেরত পাবেন।"
 
@@ -1078,7 +1118,6 @@ msgid "If Pro is not right for you, tell us and we will make it right."
 msgstr "Pro আপনার জন্য উপযুক্ত না হলে আমাদের জানান, আমরা বিষয়টি ঠিক করে দেব।"
 
 #: build/dashboard.js:4
-#, js-format
 msgid "Any problem or question? Email us at %s, a real person from our team will help you."
 msgstr "কোনো সমস্যা বা প্রশ্ন? %s-এ আমাদের ইমেইল করুন, আমাদের দলের একজন সত্যিকারের মানুষ আপনাকে সাহায্য করবেন।"
 
@@ -1087,19 +1126,16 @@ msgid "We build SoftIcon Flipbook for the people who use it, and your satisfacti
 msgstr "যাঁরা SoftIcon Flipbook ব্যবহার করেন, আমরা তাঁদের জন্যই এটি তৈরি করি, আর আপনার সন্তুষ্টিই আমাদের কাছে সবার আগে।"
 
 #: build/dashboard.js:4
-#, js-format
 msgid "%d-day money-back guarantee"
 msgstr "%d দিনের টাকা ফেরতের গ্যারান্টি"
 
 #: build/dashboard.js:4
-#, js-format
 msgid "Questions? %s"
 msgstr "প্রশ্ন আছে? %s"
 
 #: build/dashboard.js:4
-#, js-format
-msgid "Black Friday: %d%% off"
-msgstr "ব্ল্যাক ফ্রাইডে: %d%% ছাড়"
+msgid "%1$s: %2$d%% off"
+msgstr "%1$s: %2$d%% ছাড়"
 
 #: build/dashboard.js:4
 msgid "one-time"
@@ -1115,16 +1151,14 @@ msgstr "প্রতি মাস"
 
 #. translators: %s: coupon code
 #: build/dashboard.js:5
-#, js-format
-msgid "Code %s is applied at checkout. The sale ends on 5 December."
-msgstr "চেকআউটের সময় %s কোডটি প্রয়োগ হবে। সেল শেষ হবে 5 ডিসেম্বর।"
+msgid "Code %s is applied at checkout. The sale ends on 1 January."
+msgstr "চেকআউটে %s কোড নিজে থেকে বসে যাবে। সেল শেষ হবে ১ জানুয়ারি।"
 
 #: build/dashboard.js:5
 msgid "Unlimited websites"
 msgstr "আনলিমিটেড ওয়েবসাইট"
 
 #: build/dashboard.js:6
-#, js-format
 msgid "%d website"
 msgid_plural "%d websites"
 msgstr[0] "%dটি ওয়েবসাইট"
@@ -1136,7 +1170,6 @@ msgstr "Pro নিন"
 
 #. translators: %d: number of days
 #: build/dashboard.js:7
-#, js-format
 msgid "Start %d-day free trial"
 msgid_plural "Start %d-day free trial"
 msgstr[0] "%d দিনের ফ্রি ট্রায়াল শুরু করুন"
@@ -1144,7 +1177,6 @@ msgstr[1] "%d দিনের ফ্রি ট্রায়াল শুরু
 
 #. translators: %d: number of days
 #: build/dashboard.js:8
-#, js-format
 msgid "Try Pro free for %d day"
 msgid_plural "Try Pro free for %d days"
 msgstr[0] "%d দিন ফ্রিতে Pro ব্যবহার করে দেখুন"
@@ -1223,7 +1255,6 @@ msgid "Free vs Pro at a glance"
 msgstr "এক নজরে ফ্রি বনাম Pro"
 
 #: build/dashboard.js:8
-#, js-format
 msgid "See what you get when you upgrade. %s features are only in Pro."
 msgstr "আপগ্রেড করলে কী পাবেন দেখুন। %sটি ফিচার শুধু Pro-তে আছে।"
 
@@ -1421,7 +1452,6 @@ msgstr "দ্রুত উত্তর"
 
 #. translators: %d: the number of answers that match the search
 #: build/dashboard.js:9
-#, js-format
 msgid "%d found"
 msgstr "%dটি পাওয়া গেছে"
 
@@ -1667,7 +1697,6 @@ msgstr "চেষ্টা করুন"
 
 #. translators: %s: the Pro feature, such as Reading analytics
 #: build/dashboard.js:10
-#, js-format
 msgid "A working demo of %s with sample data. Click around; nothing is saved."
 msgstr "নমুনা ডেটাসহ %s-এর একটি সক্রিয় ডেমো। ঘুরে দেখুন; কিছুই সংরক্ষিত হয় না।"
 
@@ -1800,7 +1829,6 @@ msgid "Reset"
 msgstr "রিসেট"
 
 #: build/index.js:2
-#, js-format
 msgid "%s color"
 msgstr "%s রং"
 
@@ -1838,7 +1866,6 @@ msgstr "মিডিয়া লাইব্রেরিতে"
 
 #. translators: %s: the website the PDF link points to
 #: build/index.js:3
-#, js-format
 msgid "Link to %s"
 msgstr "%s-এর লিংক"
 
@@ -1864,7 +1891,6 @@ msgstr "Google Drive-এ PDF? কীভাবে করবেন, এক মি�
 
 #. translators: %d: how many pages the book has
 #: build/index.js:4
-#, js-format
 msgid "%d page"
 msgid_plural "%d pages"
 msgstr[0] "%d পাতা"
@@ -1880,7 +1906,6 @@ msgstr "অধ্যায়ের শিরোনাম"
 
 #. translators: %d: the entry's number in the list
 #: build/index.js:5
-#, js-format
 msgid "Title of entry %d"
 msgstr "এন্ট্রি %d-এর শিরোনাম"
 
@@ -1890,7 +1915,6 @@ msgstr "পাতা"
 
 #. translators: %d: the entry's number in the list
 #: build/index.js:6
-#, js-format
 msgid "Page of entry %d"
 msgstr "এন্ট্রি %d-এর পাতা"
 
@@ -1985,6 +2009,14 @@ msgstr "PDF-এর লিংক"
 #: build/index.js:6
 msgid "Web, email and page links inside the PDF can be clicked. Web links open in a new tab, page links turn the book."
 msgstr "PDF-এর ভেতরের ওয়েব, ইমেইল ও পাতার লিংকে ক্লিক করা যায়। ওয়েব লিংক নতুন ট্যাবে খোলে, পাতার লিংক বইয়ের পাতা উল্টায়।"
+
+#: build/index.js:6
+msgid "Show where the links are"
+msgstr "লিংক কোথায় আছে দেখান"
+
+#: build/index.js:6
+msgid "The links are always lightly marked, so readers see what they can click, also on phones. Without this they show when the mouse is over them."
+msgstr "লিংকগুলো সবসময় হালকা করে চিহ্নিত থাকে, তাই পাঠকেরা ফোনেও দেখতে পান কোথায় ক্লিক করা যায়। এটি বন্ধ থাকলে মাউস ওপরে নিলে তবেই দেখা যায়।"
 
 #: build/index.js:6
 msgid "Pages"
@@ -2251,6 +2283,14 @@ msgid "Watch hotspots in 45 seconds"
 msgstr "45 সেকেন্ডে হটস্পট দেখুন"
 
 #: build/index.js:6
+msgid "Schedule"
+msgstr "সময়সূচি"
+
+#: build/index.js:6
+msgid "Showing the book only from a start date until an end date, with a message before and after and no link to the PDF outside those dates, is available in Pro."
+msgstr "বইটি শুধু শুরুর তারিখ থেকে শেষের তারিখ পর্যন্ত দেখানো, আগে ও পরে বার্তা দিয়ে এবং সেই সময়ের বাইরে PDF-এর কোনো লিংক ছাড়া, Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
 msgid "Preview and paywall"
 msgstr "প্রিভিউ ও পেওয়াল"
 
@@ -2301,6 +2341,14 @@ msgstr "ওয়াটারমার্ক"
 #: build/index.js:6
 msgid "Your words or logo drawn into every page, with the reader's name or email if you like, is available in Pro."
 msgstr "প্রতিটি পাতায় আঁকা আপনার লেখা বা লোগো, চাইলে পাঠকের নাম বা ইমেইলসহ, Pro-তে পাওয়া যায়।"
+
+#: build/index.js:6
+msgid "Share and embed"
+msgstr "শেয়ার ও এমবেড"
+
+#: build/index.js:6
+msgid "The book's cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro."
+msgstr "বইয়ের কভারকে featured image আর Facebook ও WhatsApp-এর লিংক প্রিভিউতে দেখানো, ইমেইলের জন্য লিংকসহ কভার, আর এমবেড কোড দিয়ে অন্য ওয়েবসাইটে বই দেখানো Pro-তে পাওয়া যায়।"
 
 #: build/index.js:6
 msgid "Display"
@@ -2539,7 +2587,6 @@ msgid "Searching…"
 msgstr "খোঁজা হচ্ছে…"
 
 #: build/index.js:7 build/view.js:2
-#, js-format
 msgid "Found on %s page"
 msgid_plural "Found on %s pages"
 msgstr[0] "%s পাতায় পাওয়া গেছে"
@@ -2575,25 +2622,21 @@ msgstr "এই লিংকটি কপি করুন"
 
 #. translators: %d: page number
 #: build/index.js:9 build/view.js:4
-#, js-format
 msgid "Page %d"
 msgstr "পাতা %d"
 
 #. translators: 1: visible page or pages, 2: total pages
 #: build/index.js:10 build/index.js:17 build/view.js:5 build/view.js:12
-#, js-format
 msgid "%1$s / %2$s"
 msgstr "%1$s / %2$s"
 
 #. translators: 1: page number, 2: total pages
 #: build/index.js:11 build/index.js:16 build/view.js:6 build/view.js:11
-#, js-format
 msgid "Page %1$s of %2$s"
 msgstr "পাতা %1$s, মোট %2$s"
 
 #. translators: %d: page number
 #: build/index.js:13 build/view.js:8
-#, js-format
 msgid "Go to page %d"
 msgstr "পাতা %d-এ যান"
 
@@ -2627,7 +2670,6 @@ msgstr "বড় করুন"
 
 #. translators: 1: page being prepared, 2: number of pages
 #: build/index.js:15 build/view.js:10
-#, js-format
 msgid "Preparing pages %1$d / %2$d"
 msgstr "পাতা প্রস্তুত হচ্ছে %1$d / %2$d"
 
@@ -2693,7 +2735,6 @@ msgstr "হাই কনট্রাস্ট"
 
 #. translators: %s: the look the book has now: Book colors, Light, Dark or High contrast
 #: build/index.js:18 build/view.js:13
-#, js-format
 msgid "Colors: %s"
 msgstr "রং: %s"
 
@@ -2847,51 +2888,3 @@ msgstr "ক্যাটালগ"
 msgctxt "block keyword"
 msgid "brochure"
 msgstr "ব্রোশিওর"
-
-#: build/index.js:6
-msgid "Share and embed"
-msgstr "শেয়ার ও এমবেড"
-
-#: build/index.js:6
-msgid "The book's cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro."
-msgstr "বইয়ের কভারকে featured image আর Facebook ও WhatsApp-এর লিংক প্রিভিউতে দেখানো, ইমেইলের জন্য লিংকসহ কভার, আর এমবেড কোড দিয়ে অন্য ওয়েবসাইটে বই দেখানো Pro-তে পাওয়া যায়।"
-
-#: build/dashboard.js:3
-msgid "Missing something? Ask for it"
-msgstr "কিছু কম মনে হচ্ছে? চেয়ে নিন"
-
-#: build/dashboard.js:3
-msgid "Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release."
-msgstr "আপনার কোন ফিচার দরকার আমাদের জানান, অথবা অন্য Flipbook ব্যবহারকারীদের আইডিয়ায় ভোট দিন। যেগুলোতে সবচেয়ে বেশি ভোট, সেগুলো আগে তৈরি হয়, আর রিভিউ থেকে রিলিজ পর্যন্ত প্রতিটির অগ্রগতি দেখতে পারবেন।"
-
-#: build/dashboard.js:3
-msgid "Request a feature"
-msgstr "ফিচার চেয়ে নিন"
-
-#: build/dashboard.js:3
-msgid "See the roadmap"
-msgstr "রোডম্যাপ দেখুন"
-
-#: build/dashboard.js:3
-msgid "Have an idea?"
-msgstr "কোনো আইডিয়া আছে?"
-
-#: includes/shortcode.php:152
-msgid "Add books from PDFs (Pro)"
-msgstr "PDF থেকে বই যোগ করুন (Pro)"
-
-#: build/index.js:6
-msgid "Show where the links are"
-msgstr "লিংক কোথায় আছে দেখান"
-
-#: build/index.js:6
-msgid "The links are always lightly marked, so readers see what they can click, also on phones. Without this they show when the mouse is over them."
-msgstr "লিংকগুলো সবসময় হালকা করে চিহ্নিত থাকে, তাই পাঠকেরা ফোনেও দেখতে পান কোথায় ক্লিক করা যায়। এটি বন্ধ থাকলে মাউস ওপরে নিলে তবেই দেখা যায়।"
-
-#: build/index.js:6
-msgid "Schedule"
-msgstr "সময়সূচি"
-
-#: build/index.js:6
-msgid "Showing the book only from a start date until an end date, with a message before and after and no link to the PDF outside those dates, is available in Pro."
-msgstr "বইটি শুধু শুরুর তারিখ থেকে শেষের তারিখ পর্যন্ত দেখানো, আগে ও পরে বার্তা দিয়ে এবং সেই সময়ের বাইরে PDF-এর কোনো লিংক ছাড়া, Pro-তে পাওয়া যায়।"

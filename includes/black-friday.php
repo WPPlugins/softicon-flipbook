@@ -2,15 +2,17 @@
 namespace ALFB_Flipbook;
 if ( !defined('ABSPATH') ) { exit;}
 
-// Black Friday 2026 (site time): a banner on the dashboard and All Flipbooks, closed for good per person, and a Plugins list link
+// a sale (site time; now Christmas & New Year 2026): a banner on the dashboard and All Flipbooks, closed for good per person,
+// a menu item and a Plugins list link
 class black_friday {
 
-    const START   = '2026-11-26 00:00:00';
-    const END     = '2026-12-05 23:59:59';
+    const START   = '2026-12-23 00:00:00';
+    const NY      = '2026-12-27 00:00:00'; // Christmas Sale turns into New Year Sale
+    const END     = '2027-01-01 23:59:59';
     const URL     = 'https://softiconai.com/products/flipbook/pricing/';
-    const CODE    = 'FSBFCM2026';
-    const OFF     = '40%';
-    const KEY     = 'alfb_bfcm_2026';
+    const CODE    = 'XMAS2026';
+    const OFF     = '30%';
+    const KEY     = 'alfb_xmas_2026';
     const PRO     = 'ALFB_IS_PRO';
     const SCREENS = array( 'toplevel_page_softicon-flipbook', 'edit-alfb_book' );
 
@@ -21,6 +23,7 @@ class black_friday {
         }
         add_action('admin_enqueue_scripts', array( $this, 'assets' ));
         add_action('admin_notices', array( $this, 'banner' ));
+        add_action('admin_menu', array( $this, 'menu' ), 99);
         add_action('wp_ajax_' . self::KEY, array( $this, 'dismiss' ));
         add_filter('plugin_action_links_' . plugin_basename( ALFB_PLUGIN_PATH . 'softicon-flipbook.php' ), array( $this, 'link' ), 20);
     }
@@ -29,6 +32,11 @@ class black_friday {
     public static function coupon() {
         $tz = wp_timezone();
         return time() >= ( new \DateTime( self::START, $tz ) )->getTimestamp() && time() <= ( new \DateTime( self::END, $tz ) )->getTimestamp() ? self::CODE : '';
+    }
+
+    // the sale's name: Christmas Sale, then New Year Sale
+    public static function label() {
+        return time() >= ( new \DateTime( self::NY, wp_timezone() ) )->getTimestamp() ? __('New Year Sale', 'softicon-flipbook') : __('Christmas Sale', 'softicon-flipbook');
     }
 
     private static function name() {
@@ -44,11 +52,18 @@ class black_friday {
         return ! defined( self::PRO ) && $screen && in_array( $screen->id, self::SCREENS, true ) && current_user_can( 'manage_options' ) && ! get_user_meta( get_current_user_id(), self::KEY, true );
     }
 
+    // a menu item that goes to the pricing page
+    public function menu() {
+        if ( ! defined( self::PRO ) ) {
+            add_submenu_page( dashboard::PAGE, self::label(), '<span style="color:#f0b849;font-weight:700">' . esc_html( self::label() . ' ' . self::OFF ) . '</span>', 'manage_options', self::URL );
+        }
+    }
+
     public function link( $links ) {
         if ( ! defined( self::PRO ) ) {
             $links[] = '<a href="' . esc_url( self::URL ) . '" target="_blank" rel="noopener" style="color:#d63638;font-weight:700">' .
-                /* translators: %s: the discount, e.g. 40% */
-                esc_html( sprintf( __('Black Friday: Save %s!', 'softicon-flipbook'), self::OFF ) ) . '</a>';
+                /* translators: 1: the sale's name, e.g. Christmas Sale, 2: the discount, e.g. 30% */
+                esc_html( sprintf( __('%1$s: Save %2$s!', 'softicon-flipbook'), self::label(), self::OFF ) ) . '</a>';
         }
         return $links;
     }
@@ -87,12 +102,12 @@ class black_friday {
             </div>
             <div class="<?php echo esc_attr( $k ); ?>-body">
                 <h2><?php
-                    /* translators: 1: plugin name, 2: the discount, e.g. 40% */
-                    echo esc_html( sprintf( __('%1$s\'s Biggest Black Friday Sale is Live – %2$s OFF!', 'softicon-flipbook'), self::name(), self::OFF ) );
+                    /* translators: 1: plugin name, 2: the sale's name, e.g. Christmas Sale, 3: the discount, e.g. 30% */
+                    echo esc_html( sprintf( __('%1$s %2$s is Live – %3$s OFF!', 'softicon-flipbook'), self::name(), self::label(), self::OFF ) );
                 ?></h2>
                 <p><?php
                     /* translators: 1: plugin name, 2: the discount, 3: the coupon code */
-                    echo wp_kses( sprintf( __('The biggest deal of the year: get %1$s Pro at %2$s off until 5 December with code %3$s, and unlock every Pro feature at the lowest price of the year.', 'softicon-flipbook'), esc_html( self::name() ), esc_html( self::OFF ), '<code>' . esc_html( self::CODE ) . '</code>' ), array( 'code' => array() ) );
+                    echo wp_kses( sprintf( __('Our holiday gift to you: get %1$s Pro at %2$s off until 1 January with code %3$s. Pay once and keep every Pro feature for life.', 'softicon-flipbook'), esc_html( self::name() ), esc_html( self::OFF ), '<code>' . esc_html( self::CODE ) . '</code>' ), array( 'code' => array() ) );
                 ?></p>
                 <div class="<?php echo esc_attr( $k ); ?>-cta"><a href="<?php echo esc_url( self::URL ); ?>" target="_blank" rel="noopener"><?php esc_html_e('Unlock PRO Features →', 'softicon-flipbook'); ?></a></div>
             </div>

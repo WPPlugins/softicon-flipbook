@@ -2,9 +2,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: SoftIcon Flipbook\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07T16:33:04+00:00\n"
-"PO-Revision-Date: 2026-11-29 14:31+0000\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/softicon-flipbook\n"
+"POT-Creation-Date: 2026-12-22T17:23:47+00:00\n"
+"PO-Revision-Date: 2026-12-23 10:00+0000\n"
 "Last-Translator: SoftIcon\n"
 "Language-Team: SoftIcon\n"
 "Language: ja\n"
@@ -38,7 +38,8 @@ msgstr "https://profiles.wordpress.org/softiconai/"
 msgid "Read the flipbook"
 msgstr "フリップブックを読む"
 
-#: build/render.php:70 includes/dashboard.php:184 includes/shortcode.php:40 build/dashboard.js:1 build/dashboard.js:3 build/index.js:18 build/view.js:13
+#: build/render.php:70 includes/dashboard.php:184 includes/shortcode.php:40
+#: build/dashboard.js:1 build/dashboard.js:3 build/index.js:18 build/view.js:13
 msgid "Flipbook"
 msgstr "Flipbook"
 
@@ -46,57 +47,66 @@ msgstr "Flipbook"
 msgid "Open the PDF"
 msgstr "PDF を開く"
 
-#: includes/black-friday.php:35 includes/dashboard.php:183 includes/dashboard.php:192 includes/dashboard.php:452
+#: includes/black-friday.php:39
+msgid "New Year Sale"
+msgstr "新年セール"
+
+#: includes/black-friday.php:39
+msgid "Christmas Sale"
+msgstr "クリスマスセール"
+
+#: includes/black-friday.php:43 includes/dashboard.php:183
+#: includes/dashboard.php:192 includes/dashboard.php:454
 msgid "SoftIcon Flipbook"
 msgstr "SoftIcon Flipbook"
 
-#: includes/black-friday.php:39
+#: includes/black-friday.php:47
 msgid "Shelf of books"
 msgstr "ブックの本棚"
 
-#: includes/black-friday.php:39 build/dashboard.js:10 build/index.js:6
+#: includes/black-friday.php:47 build/dashboard.js:10 build/index.js:6
 msgid "Lead capture"
 msgstr "リード獲得"
 
-#: includes/black-friday.php:39 build/dashboard.js:10
+#: includes/black-friday.php:47 build/dashboard.js:10
 msgid "Reading analytics"
 msgstr "閲覧アナリティクス"
 
-#: includes/black-friday.php:39
+#: includes/black-friday.php:47
 msgid "PDF protection"
 msgstr "PDF の保護"
 
-#. translators: %s: the discount, e.g. 40%
-#: includes/black-friday.php:51
+#. translators: 1: the sale's name, e.g. Christmas Sale, 2: the discount, e.g. 30%
+#: includes/black-friday.php:66
 #, php-format
-msgid "Black Friday: Save %s!"
-msgstr "ブラックフライデー: %s お得!"
+msgid "%1$s: Save %2$s!"
+msgstr "%1$s: %2$s お得!"
 
-#. translators: 1: plugin name, 2: the discount, e.g. 40%
-#: includes/black-friday.php:91
+#. translators: 1: plugin name, 2: the sale's name, e.g. Christmas Sale, 3: the discount, e.g. 30%
+#: includes/black-friday.php:106
 #, php-format
-msgid "%1$s's Biggest Black Friday Sale is Live – %2$s OFF!"
-msgstr "%1$s 最大のブラックフライデーセール開催中 – %2$s オフ!"
+msgid "%1$s %2$s is Live – %3$s OFF!"
+msgstr "%1$s の%2$s開催中 – %3$s オフ!"
 
 #. translators: 1: plugin name, 2: the discount, 3: the coupon code
-#: includes/black-friday.php:95
+#: includes/black-friday.php:110
 #, php-format
-msgid "The biggest deal of the year: get %1$s Pro at %2$s off until 5 December with code %3$s, and unlock every Pro feature at the lowest price of the year."
-msgstr "今年いちばんのお得なチャンス: 12月5日までコード %3$s で %1$s Pro が %2$s オフ。今年の最安値ですべての Pro 機能を利用できます。"
+msgid "Our holiday gift to you: get %1$s Pro at %2$s off until 1 January with code %3$s. Pay once and keep every Pro feature for life."
+msgstr "ホリデーシーズンの贈り物: コード %3$s で、1月1日まで %1$s Pro が %2$s オフ。一度の支払いで、すべての Pro 機能をずっと使えます。"
 
-#: includes/black-friday.php:97
+#: includes/black-friday.php:112
 msgid "Unlock PRO Features →"
 msgstr "PRO 機能をアンロック →"
 
-#: includes/black-friday.php:100
+#: includes/black-friday.php:115
 msgid "Pro features"
 msgstr "Pro 機能"
 
-#: includes/black-friday.php:102
+#: includes/black-friday.php:117
 msgid "And much more →"
 msgstr "その他多数 →"
 
-#: includes/black-friday.php:104
+#: includes/black-friday.php:119
 msgid "Dismiss"
 msgstr "非表示"
 
@@ -104,7 +114,8 @@ msgstr "非表示"
 msgid "Overview in one minute"
 msgstr "1分でわかる概要"
 
-#: includes/dashboard.php:60 includes/shortcode.php:41 includes/shortcode.php:42 build/dashboard.js:3
+#: includes/dashboard.php:60 includes/shortcode.php:41
+#: includes/shortcode.php:42 build/dashboard.js:3
 msgid "Add a flipbook"
 msgstr "フリップブックを追加"
 
@@ -208,7 +219,8 @@ msgstr "ダッシュボード"
 msgid "Free vs Pro"
 msgstr "無料版と Pro 版の比較"
 
-#: includes/dashboard.php:205 build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/index.js:2
+#: includes/dashboard.php:205 build/dashboard.js:1 build/dashboard.js:3
+#: build/dashboard.js:8 build/index.js:2
 msgid "Video tutorials"
 msgstr "動画チュートリアル"
 
@@ -268,11 +280,11 @@ msgstr "ヘルプ"
 msgid "(no title)"
 msgstr "(タイトルなし)"
 
-#: includes/dashboard.php:452
+#: includes/dashboard.php:454
 msgid "SoftIcon Flipbook Pro"
 msgstr "SoftIcon Flipbook Pro"
 
-#: includes/dashboard.php:456
+#: includes/dashboard.php:458
 msgid "The Flipbook dashboard needs JavaScript."
 msgstr "Flipbook ダッシュボードには JavaScript が必要です。"
 
@@ -306,7 +318,8 @@ msgstr "フリップブックを検索"
 msgid "Flipbook shortcode: left out %s (a setting the shortcode cannot change, or a value it cannot take). Only people who can edit this flipbook see this note."
 msgstr "フリップブックのショートコード: %s を除外しました (ショートコードで変更できない設定、または受け付けられない値です)。この注意は、このフリップブックを編集できるユーザーにのみ表示されます。"
 
-#: includes/shortcode.php:134 includes/shortcode.php:139 build/dashboard.js:3 build/index.js:6
+#: includes/shortcode.php:134 includes/shortcode.php:139 build/dashboard.js:3
+#: build/index.js:6
 msgid "Shortcode"
 msgstr "ショートコード"
 
@@ -314,9 +327,14 @@ msgstr "ショートコード"
 msgid "Click to copy"
 msgstr "クリックしてコピー"
 
-#: includes/shortcode.php:149 build/dashboard.js:1 build/dashboard.js:9 build/index.js:6
+#: includes/shortcode.php:149 build/dashboard.js:1 build/dashboard.js:9
+#: build/index.js:6
 msgid "Copied"
 msgstr "コピーしました"
+
+#: includes/shortcode.php:152
+msgid "Add books from PDFs (Pro)"
+msgstr "PDF から本を追加（Pro）"
 
 #: vendor/fs-lite/fs-lite.php:74 vendor/fs-lite/fs-lite.php:91
 msgid "Opt in"
@@ -606,7 +624,8 @@ msgstr "すでにレビューしました"
 msgid "This is a Pro feature."
 msgstr "これは Pro 機能です。"
 
-#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8 build/dashboard.js:10 build/index.js:6
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:8
+#: build/dashboard.js:10 build/index.js:6
 msgid "Pro"
 msgstr "Pro"
 
@@ -622,7 +641,8 @@ msgstr "スタイル"
 msgid "Auto"
 msgstr "自動"
 
-#: build/dashboard.js:1 build/index.js:2 build/index.js:15 build/index.js:17 build/view.js:10 build/view.js:12
+#: build/dashboard.js:1 build/index.js:2 build/index.js:15 build/index.js:17
+#: build/view.js:10 build/view.js:12
 msgid "Two pages"
 msgstr "見開き"
 
@@ -642,7 +662,8 @@ msgstr "画像"
 msgid "Classic"
 msgstr "クラシック"
 
-#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:9 build/index.js:2
+#: build/dashboard.js:1 build/dashboard.js:3 build/dashboard.js:9
+#: build/index.js:2
 msgid "Hardcover"
 msgstr "ハードカバー"
 
@@ -686,11 +707,13 @@ msgstr "大"
 msgid "Medium"
 msgstr "中"
 
-#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6
+#: build/index.js:17 build/view.js:12
 msgid "Dark"
 msgstr "ダーク"
 
-#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6 build/index.js:17 build/view.js:12
+#: build/dashboard.js:1 build/dashboard.js:9 build/index.js:2 build/index.js:6
+#: build/index.js:17 build/view.js:12
 msgid "Light"
 msgstr "ライト"
 
@@ -732,13 +755,11 @@ msgstr "あなたのフリップブック"
 
 #. translators: %s: flipbook title
 #: build/dashboard.js:2
-#, js-format
 msgid "Copy the shortcode of %s"
 msgstr "%s のショートコードをコピー"
 
 #. translators: %d: number of flipbooks
 #: build/dashboard.js:3
-#, js-format
 msgid "See all %d flipbook"
 msgid_plural "See all %d flipbooks"
 msgstr[0] "%d 件のフリップブックをすべて表示"
@@ -988,6 +1009,22 @@ msgid "Details"
 msgstr "詳細"
 
 #: build/dashboard.js:3
+msgid "Missing something? Ask for it"
+msgstr "足りない機能はありませんか？リクエストしてください"
+
+#: build/dashboard.js:3
+msgid "Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release."
+msgstr "必要な機能を教えてください。ほかの Flipbook ユーザーのアイデアに投票することもできます。投票の多いものから開発し、検討からリリースまでの進み具合を確認できます。"
+
+#: build/dashboard.js:3
+msgid "Request a feature"
+msgstr "機能をリクエスト"
+
+#: build/dashboard.js:3
+msgid "See the roadmap"
+msgstr "ロードマップを見る"
+
+#: build/dashboard.js:3
 msgid "Turn any PDF into a book people enjoy reading"
 msgstr "どんな PDF も、楽しく読めるブックに"
 
@@ -998,6 +1035,10 @@ msgstr "カタログ、雑誌、メニュー、パンフレットを、本物の
 #: build/dashboard.js:3
 msgid "Watch the video tutorials"
 msgstr "動画チュートリアルを見る"
+
+#: build/dashboard.js:3
+msgid "Have an idea?"
+msgstr "アイデアはありますか？"
 
 #: build/dashboard.js:3
 msgid "Something went wrong. Please try again."
@@ -1068,7 +1109,6 @@ msgid "Try Pro without risk"
 msgstr "Pro をリスクなしで試す"
 
 #: build/dashboard.js:4
-#, js-format
 msgid "If Pro is not right for you, tell us within %d days and you get all your money back, no questions asked."
 msgstr "Pro が合わなかった場合は、%d日以内にご連絡いただければ、理由を問わず全額返金します。"
 
@@ -1077,7 +1117,6 @@ msgid "If Pro is not right for you, tell us and we will make it right."
 msgstr "Pro が合わなかった場合はご連絡ください。必ず対応します。"
 
 #: build/dashboard.js:4
-#, js-format
 msgid "Any problem or question? Email us at %s, a real person from our team will help you."
 msgstr "問題や質問がありましたら、%s までメールでお問い合わせください。チームのスタッフが対応します。"
 
@@ -1086,19 +1125,16 @@ msgid "We build SoftIcon Flipbook for the people who use it, and your satisfacti
 msgstr "私たちは SoftIcon Flipbook を使う方々のために開発しており、お客様の満足を最優先にしています。"
 
 #: build/dashboard.js:4
-#, js-format
 msgid "%d-day money-back guarantee"
 msgstr "%d日間返金保証"
 
 #: build/dashboard.js:4
-#, js-format
 msgid "Questions? %s"
 msgstr "ご質問は %s まで"
 
 #: build/dashboard.js:4
-#, js-format
-msgid "Black Friday: %d%% off"
-msgstr "ブラックフライデー: %d%% オフ"
+msgid "%1$s: %2$d%% off"
+msgstr "%1$s: %2$d%% オフ"
 
 #: build/dashboard.js:4
 msgid "one-time"
@@ -1114,16 +1150,14 @@ msgstr "月額"
 
 #. translators: %s: coupon code
 #: build/dashboard.js:5
-#, js-format
-msgid "Code %s is applied at checkout. The sale ends on 5 December."
-msgstr "コード %s はチェックアウト時に適用されます。セールは12月5日に終了します。"
+msgid "Code %s is applied at checkout. The sale ends on 1 January."
+msgstr "コード %s はチェックアウト時に適用されます。セールは1月1日に終了します。"
 
 #: build/dashboard.js:5
 msgid "Unlimited websites"
 msgstr "サイト数無制限"
 
 #: build/dashboard.js:6
-#, js-format
 msgid "%d website"
 msgid_plural "%d websites"
 msgstr[0] "%dサイト"
@@ -1134,14 +1168,12 @@ msgstr "Pro を入手"
 
 #. translators: %d: number of days
 #: build/dashboard.js:7
-#, js-format
 msgid "Start %d-day free trial"
 msgid_plural "Start %d-day free trial"
 msgstr[0] "%d日間の無料トライアルを開始"
 
 #. translators: %d: number of days
 #: build/dashboard.js:8
-#, js-format
 msgid "Try Pro free for %d day"
 msgid_plural "Try Pro free for %d days"
 msgstr[0] "Pro を%d日間無料で試す"
@@ -1219,7 +1251,6 @@ msgid "Free vs Pro at a glance"
 msgstr "無料版と Pro 版の比較一覧"
 
 #: build/dashboard.js:8
-#, js-format
 msgid "See what you get when you upgrade. %s features are only in Pro."
 msgstr "アップグレードで得られるものをご確認ください。%s 個の機能は Pro 版のみです。"
 
@@ -1417,7 +1448,6 @@ msgstr "クイック回答"
 
 #. translators: %d: the number of answers that match the search
 #: build/dashboard.js:9
-#, js-format
 msgid "%d found"
 msgstr "%d 件見つかりました"
 
@@ -1663,7 +1693,6 @@ msgstr "試してみる"
 
 #. translators: %s: the Pro feature, such as Reading analytics
 #: build/dashboard.js:10
-#, js-format
 msgid "A working demo of %s with sample data. Click around; nothing is saved."
 msgstr "サンプルデータを使った %s の動作デモです。自由にクリックしてください。何も保存されません。"
 
@@ -1796,7 +1825,6 @@ msgid "Reset"
 msgstr "リセット"
 
 #: build/index.js:2
-#, js-format
 msgid "%s color"
 msgstr "%s の色"
 
@@ -1834,7 +1862,6 @@ msgstr "メディアライブラリ内"
 
 #. translators: %s: the website the PDF link points to
 #: build/index.js:3
-#, js-format
 msgid "Link to %s"
 msgstr "%s へのリンク"
 
@@ -1860,7 +1887,6 @@ msgstr "Google ドライブの PDF？ 1 分で使い方を見る"
 
 #. translators: %d: how many pages the book has
 #: build/index.js:4
-#, js-format
 msgid "%d page"
 msgid_plural "%d pages"
 msgstr[0] "%d ページ"
@@ -1875,7 +1901,6 @@ msgstr "章のタイトル"
 
 #. translators: %d: the entry's number in the list
 #: build/index.js:5
-#, js-format
 msgid "Title of entry %d"
 msgstr "項目 %d のタイトル"
 
@@ -1885,7 +1910,6 @@ msgstr "ページ"
 
 #. translators: %d: the entry's number in the list
 #: build/index.js:6
-#, js-format
 msgid "Page of entry %d"
 msgstr "項目 %d のページ"
 
@@ -1980,6 +2004,14 @@ msgstr "PDF 内のリンク"
 #: build/index.js:6
 msgid "Web, email and page links inside the PDF can be clicked. Web links open in a new tab, page links turn the book."
 msgstr "PDF 内のウェブ、メール、ページへのリンクをクリックできます。ウェブリンクは新しいタブで開き、ページリンクはブックをそのページにめくります。"
+
+#: build/index.js:6
+msgid "Show where the links are"
+msgstr "リンクの場所を表示"
+
+#: build/index.js:6
+msgid "The links are always lightly marked, so readers see what they can click, also on phones. Without this they show when the mouse is over them."
+msgstr "リンクは常に薄く強調表示されるため、スマートフォンでも読者はどこをクリックできるか分かります。オフのときはマウスを重ねたときだけ表示されます。"
 
 #: build/index.js:6
 msgid "Pages"
@@ -2246,6 +2278,14 @@ msgid "Watch hotspots in 45 seconds"
 msgstr "45秒でホットスポットを見る"
 
 #: build/index.js:6
+msgid "Schedule"
+msgstr "公開期間"
+
+#: build/index.js:6
+msgid "Showing the book only from a start date until an end date, with a message before and after and no link to the PDF outside those dates, is available in Pro."
+msgstr "開始日から終了日までだけ本を表示し、前後にメッセージを出して期間外は PDF へのリンクを出さない機能は Pro で利用できます。"
+
+#: build/index.js:6
 msgid "Preview and paywall"
 msgstr "プレビューとペイウォール"
 
@@ -2296,6 +2336,14 @@ msgstr "透かし"
 #: build/index.js:6
 msgid "Your words or logo drawn into every page, with the reader's name or email if you like, is available in Pro."
 msgstr "すべてのページにテキストやロゴを描画し、必要に応じて読者の名前やメールアドレスも入れる機能は Pro で利用できます。"
+
+#: build/index.js:6
+msgid "Share and embed"
+msgstr "共有と埋め込み"
+
+#: build/index.js:6
+msgid "The book's cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro."
+msgstr "本の表紙をアイキャッチ画像や Facebook・WhatsApp のリンクプレビューに使うこと、メール用のリンク付き表紙、埋め込みコードでほかのサイトに本を表示することは Pro で使えます。"
 
 #: build/index.js:6
 msgid "Display"
@@ -2534,7 +2582,6 @@ msgid "Searching…"
 msgstr "検索中…"
 
 #: build/index.js:7 build/view.js:2
-#, js-format
 msgid "Found on %s page"
 msgid_plural "Found on %s pages"
 msgstr[0] "%s ページで見つかりました"
@@ -2569,25 +2616,21 @@ msgstr "このリンクをコピー"
 
 #. translators: %d: page number
 #: build/index.js:9 build/view.js:4
-#, js-format
 msgid "Page %d"
 msgstr "%d ページ"
 
 #. translators: 1: visible page or pages, 2: total pages
 #: build/index.js:10 build/index.js:17 build/view.js:5 build/view.js:12
-#, js-format
 msgid "%1$s / %2$s"
 msgstr "%1$s / %2$s"
 
 #. translators: 1: page number, 2: total pages
 #: build/index.js:11 build/index.js:16 build/view.js:6 build/view.js:11
-#, js-format
 msgid "Page %1$s of %2$s"
 msgstr "%1$s / %2$s ページ"
 
 #. translators: %d: page number
 #: build/index.js:13 build/view.js:8
-#, js-format
 msgid "Go to page %d"
 msgstr "%d ページへ移動"
 
@@ -2621,7 +2664,6 @@ msgstr "拡大"
 
 #. translators: 1: page being prepared, 2: number of pages
 #: build/index.js:15 build/view.js:10
-#, js-format
 msgid "Preparing pages %1$d / %2$d"
 msgstr "ページを準備中 %1$d / %2$d"
 
@@ -2687,7 +2729,6 @@ msgstr "ハイコントラスト"
 
 #. translators: %s: the look the book has now: Book colors, Light, Dark or High contrast
 #: build/index.js:18 build/view.js:13
-#, js-format
 msgid "Colors: %s"
 msgstr "色: %s"
 
@@ -2841,51 +2882,3 @@ msgstr "カタログ"
 msgctxt "block keyword"
 msgid "brochure"
 msgstr "パンフレット"
-
-#: build/index.js:6
-msgid "Share and embed"
-msgstr "共有と埋め込み"
-
-#: build/index.js:6
-msgid "The book's cover as the featured image and in link previews on Facebook and WhatsApp, the cover with its link for your emails, and the book on other websites with an embed code, are available in Pro."
-msgstr "本の表紙をアイキャッチ画像や Facebook・WhatsApp のリンクプレビューに使うこと、メール用のリンク付き表紙、埋め込みコードでほかのサイトに本を表示することは Pro で使えます。"
-
-#: build/dashboard.js:3
-msgid "Missing something? Ask for it"
-msgstr "足りない機能はありませんか？リクエストしてください"
-
-#: build/dashboard.js:3
-msgid "Tell us the feature you need, or upvote the ideas of other Flipbook users. The ones with the most votes are built first, and you can follow each one from review to release."
-msgstr "必要な機能を教えてください。ほかの Flipbook ユーザーのアイデアに投票することもできます。投票の多いものから開発し、検討からリリースまでの進み具合を確認できます。"
-
-#: build/dashboard.js:3
-msgid "Request a feature"
-msgstr "機能をリクエスト"
-
-#: build/dashboard.js:3
-msgid "See the roadmap"
-msgstr "ロードマップを見る"
-
-#: build/dashboard.js:3
-msgid "Have an idea?"
-msgstr "アイデアはありますか？"
-
-#: includes/shortcode.php:152
-msgid "Add books from PDFs (Pro)"
-msgstr "PDF から本を追加（Pro）"
-
-#: build/index.js:6
-msgid "Show where the links are"
-msgstr "リンクの場所を表示"
-
-#: build/index.js:6
-msgid "The links are always lightly marked, so readers see what they can click, also on phones. Without this they show when the mouse is over them."
-msgstr "リンクは常に薄く強調表示されるため、スマートフォンでも読者はどこをクリックできるか分かります。オフのときはマウスを重ねたときだけ表示されます。"
-
-#: build/index.js:6
-msgid "Schedule"
-msgstr "公開期間"
-
-#: build/index.js:6
-msgid "Showing the book only from a start date until an end date, with a message before and after and no link to the PDF outside those dates, is available in Pro."
-msgstr "開始日から終了日までだけ本を表示し、前後にメッセージを出して期間外は PDF へのリンクを出さない機能は Pro で利用できます。"
